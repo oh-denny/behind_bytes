@@ -4,10 +4,12 @@ project:
 
 website:
   title: "RNA bytes"
-  description: "Notícias e análises de bioinformática aplicada à imunologia e às doenças infecciosas."
+  description: "News and analysis on bioinformatics applied to immunology and infectious diseases."
   site-url: "https://oh-denny.github.io/rna-bytes"
   favicon: favicon.svg
   open-graph: true
+  twitter-card: true
+  image: posts/2026-12-casr-autoantibodies/capa.png
   search:
     location: navbar
     type: textbox
@@ -16,40 +18,47 @@ website:
     logo-alt: "RNA bytes"
     title: false
     left:
-      - text: "NOTÍCIAS"
+      - text: "NEWS"
         href: index.qmd
       - text: "SCRNA-SEQ"
         href: "index.qmd#category=scRNA-seq"
-      - text: "DOENÇAS INFECCIOSAS"
-        href: "index.qmd#category=Doenças infecciosas"
-      - text: "MÉTODOS"
-        href: "index.qmd#category=Métodos"
-      - text: "SOBRE"
-        href: sobre.qmd
+      - text: "INFECTIOUS DISEASES"
+        href: "index.qmd#category=Infectious diseases"
+      - text: "METHODS"
+        href: "index.qmd#category=Methods"
+      - text: "ABOUT"
+        href: about.qmd
     right:
-      - text: "PT"
-        href: index.qmd
       - text: "EN"
-        href: en/index.qmd
+        href: index.qmd
+      - text: "PT"
+        href: pt/index.qmd
   page-footer:
     left: |
-      **RNA bytes** — bioinformática aplicada à imunologia e às doenças infecciosas,
-      para quem quer entender o dado e não só rodar o código.
+      **RNA bytes** — bioinformatics applied to immunology and infectious diseases,
+      for people who want to understand the data, not just run the code.
     right: "© 2026 RNA bytes · [RSS](/index.xml)"
 
-lang: pt
+lang: en
 
 format:
   html:
     theme: [cosmo, rna.scss]
     toc: true
-    toc-title: "Nesta matéria"
+    toc-title: "In this story"
     code-copy: true
     code-fold: show
     highlight-style: github
     fig-format: svg
     title-block-banner: "#0B1430"
     title-block-banner-color: "#FFFFFF"
+    # TODO GoatCounter: crie a conta em https://www.goatcounter.com, depois troque
+    # SEU-CODIGO pelo seu código, salve o trecho abaixo como goatcounter.html
+    # e descomente as duas linhas de include-after-body.
+    #   <script data-goatcounter="https://SEU-CODIGO.goatcounter.com/count"
+    #           async src="//gc.zgo.at/count.js"></script>
+    # include-after-body:
+    #   - goatcounter.html
 
 execute:
   freeze: auto

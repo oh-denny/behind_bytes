@@ -4,7 +4,11 @@ description: "A German study measured autoantibodies against the receptor that s
 date: 2026-12-21
 categories: ["Immunology", "Autoantibodies"]
 destaque: true
+aliases:
+  - /en/posts/2026-12-casr-autoantibodies/index.html
 ---
+
+[🇧🇷 Leia em português](../../pt/posts/2026-12-casr-autoanticorpos/index.qmd)
 
 ::: {.callout-tip title="In one sentence"}
 Dialysis patients with cardiovascular disease had **fewer** antibodies against the receptor that senses calcium. But in the lab, these same antibodies pushed blood vessel cells down a path similar to forming bone.

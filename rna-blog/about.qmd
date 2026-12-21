@@ -1,6 +1,8 @@
 ---
 title: "About RNA bytes"
 toc: false
+aliases:
+  - /en/about.html
 ---
 
 **RNA bytes** discusses bioinformatics findings applied to immunology and infectious diseases, with a focus on scRNA-seq.

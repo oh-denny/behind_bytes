@@ -1,33 +1,37 @@
 ---
-title: "O que as células bystander revelam sobre a infecção por Leishmania"
-description: "Nem toda célula alterada na lesão está infectada. Como separar, no scRNA-seq, o efeito direto do parasita da resposta do tecido ao redor."
+title: "What bystander cells reveal about Leishmania infection"
+description: "Not every altered cell in the lesion is infected. How to tell, in scRNA-seq, the parasite's direct effect from the surrounding tissue's response."
 date: 2026-12-20
-categories: ["scRNA-seq", "Doenças infecciosas"]
+categories: ["scRNA-seq", "Infectious diseases"]
 draft: true
+aliases:
+  - /en/posts/2026-12-celulas-bystander/index.html
 ---
 
-## A pergunta
+[🇧🇷 Leia em português](../../pt/posts/2026-12-celulas-bystander/index.qmd)
 
-[Qual pergunta imunológica o estudo queria responder, e por que ela importa?]
+## The question
 
-## O dado
+[Which immunological question did the study want to answer, and why does it matter?]
 
-::: {.callout-note title="De onde vem"}
+## The data
+
+::: {.callout-note title="Where it comes from"}
 - **Accession:** [GSE......]
-- **Tecnologia:** [10x Genomics, Smart-seq2...]
-- **Amostras:** [quantos doadores/animais, quais condições]
+- **Technology:** [10x Genomics, Smart-seq2...]
+- **Samples:** [how many donors/animals, which conditions]
 :::
 
-[Explique como o dado foi gerado, o que cada linha e coluna representa e quais vieses ele carrega: batch, profundidade, composição celular.]
+[Explain how the data was generated, what each row and column represents and which biases it carries: batch, depth, cell composition.]
 
-## A estatística
+## The statistics
 
-[Por que esse teste? O que o p-valor e o fold change dizem, e o que *não* dizem? Qual é a unidade de replicação de verdade?]
+[Why this test? What do the p-value and fold change say, and what do they *not* say? What is the real unit of replication?]
 
-## A biologia
+## The biology
 
-[O que o resultado significa para a resposta imune? Separe o que é evidência do que é hipótese.]
+[What does the result mean for the immune response? Separate evidence from hypothesis.]
 
-## Sua vez
+## Your turn
 
-O dado é público. **O que você olharia diferente?** Responda nos comentários ou por e-mail.
+The data is public. **What would you look at differently?** Reply in the comments or by e-mail.

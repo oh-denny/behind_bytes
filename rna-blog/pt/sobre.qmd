@@ -1,6 +1,8 @@
 ---
 title: "Sobre o RNA bytes"
 toc: false
+aliases:
+  - /sobre.html
 ---
 
 O **RNA bytes** discute achados de bioinformática aplicada à imunologia e às doenças infecciosas, com foco em scRNA-seq.

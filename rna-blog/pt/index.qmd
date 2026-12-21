@@ -3,6 +3,7 @@ title: "RNA bytes"
 page-layout: full
 body-classes: home
 toc: false
+date-format: "D [de] MMMM [de] YYYY"
 listing:
   - id: destaque
     contents: "posts/*/index.qmd"
@@ -25,20 +26,20 @@ listing:
 :::
 
 ::: {.rb-section-title .column-page}
-Latest news
+Últimas notícias
 :::
 
 ::: {#noticias .column-page}
 :::
 
 ::: {.newsletter .column-page}
-## RNA bytes in your inbox
+## RNA bytes no seu e-mail
 
-One finding a week, dissected: the data, the statistics and the immunological reading.
+Um achado por semana, dissecado: o dado, a estatística e a interpretação imunológica.
 
-<!-- Replace this form with the Buttondown or Substack embed code -->
+<!-- Troque este formulário pelo código de incorporação do Buttondown ou do Substack -->
 <form>
-<input type="email" placeholder="you@email.com" aria-label="E-mail">
-<button type="button">Sign me up</button>
+<input type="email" placeholder="seu@email.com" aria-label="E-mail">
+<button type="button">Quero receber</button>
 </form>
 :::

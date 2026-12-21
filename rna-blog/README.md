@@ -19,6 +19,6 @@
 3. O site fica em `https://SEU-USUARIO.github.io/rna-blog`.
 
 ## Escrever um post novo
-Copie a pasta de um post em `posts/`, troque o nome da pasta, edite o `index.qmd` e a `capa.svg` (ou coloque uma `capa.png`).
+Copie a pasta de um post em `posts/` (inglês, idioma padrão) ou `pt/posts/` (português), troque o nome da pasta, edite o `index.qmd` e a `capa.svg`, e gere a `capa.png` de 1200x630 usada nas prévias de redes sociais.
 Para destacar na capa, use `destaque: true` no cabeçalho (só um post por vez).
-A versão em inglês fica em `en/posts/`.
+O inglês fica na raiz (`posts/`) e o português em `pt/posts/`. No topo de cada post há um link para a tradução.
