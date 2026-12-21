@@ -5,7 +5,7 @@ project:
 website:
   title: "RNA."
   description: "Bioinformática aplicada à imunologia e às doenças infecciosas."
-  site-url: "https://github.com/oh-denny/behind_bytes"   # troque pelo seu endereço
+  site-url: "https://oh-denny.github.io/behind_bytes"
   favicon: logo.svg
   open-graph: true
   navbar:
