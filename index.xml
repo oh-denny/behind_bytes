@@ -20,7 +20,7 @@
 <lastBuildDate>Mon, 21 Dec 2026 03:00:00 GMT</lastBuildDate>
 <item>
   <title>Can AI name your cells? A local chatbot takes on the classic tools in single-cell RNA-seq</title>
-  <dc:creator>[YOUR NAME]</dc:creator>
+  <dc:creator>oh-denny </dc:creator>
   <link>https://oh-denny.github.io/rna-bytes/posts/2026-12-celltypeai/</link>
   <description><![CDATA[ 
 
@@ -105,8 +105,8 @@
 <li><strong>The reference book is incomplete.</strong> The marker database does not cover every cell type.</li>
 </ul>
 </section>
-<section id="why-this-matters-1" class="level2">
-<h2 class="anchored" data-anchor-id="why-this-matters-1">Why this matters</h2>
+<section id="the-big-picture" class="level2">
+<h2 class="anchored" data-anchor-id="the-big-picture">The big picture</h2>
 <p>Annotation is one of the most time-consuming and subjective steps in single-cell analysis. A tool that runs locally, costs nothing per use and keeps patient data in-house could make good annotation available to labs without big budgets or bioinformatics teams. And because the marker database can be edited, experts can improve it over time.</p>
 <p>But the AI’s answer is a <strong>draft, not a verdict</strong>: someone who understands the biology still needs to check it, especially for rare or closely related cell types.</p>
 </section>
@@ -128,7 +128,7 @@
 </item>
 <item>
   <title>Antibodies against the calcium sensor: what do they have to do with the hearts of dialysis patients?</title>
-  <dc:creator>[YOUR NAME]</dc:creator>
+  <dc:creator>oh-denny </dc:creator>
   <link>https://oh-denny.github.io/rna-bytes/posts/2026-12-casr-autoantibodies/</link>
   <description><![CDATA[ 
 
@@ -237,7 +237,7 @@
 </item>
 <item>
   <title>What p &lt; 0.05 doesn’t tell you about your cells</title>
-  <dc:creator>[YOUR NAME]</dc:creator>
+  <dc:creator>oh-denny </dc:creator>
   <link>https://oh-denny.github.io/rna-bytes/posts/2026-12-p-valor/</link>
   <description><![CDATA[ 
 

@@ -20,7 +20,7 @@
 <lastBuildDate>Mon, 21 Dec 2026 03:00:00 GMT</lastBuildDate>
 <item>
   <title>A IA consegue dar nome às suas células? Um modelo local contra as ferramentas clássicas no scRNA-seq</title>
-  <dc:creator>[SEU NOME]</dc:creator>
+  <dc:creator>oh-denny </dc:creator>
   <link>https://oh-denny.github.io/rna-bytes/pt/posts/2026-12-celltypeai/</link>
   <description><![CDATA[ 
 
@@ -105,8 +105,8 @@
 <li><strong>O livro de referência está incompleto.</strong> O banco de marcadores não cobre todos os tipos celulares.</li>
 </ul>
 </section>
-<section id="por-que-isso-importa-1" class="level2">
-<h2 class="anchored" data-anchor-id="por-que-isso-importa-1">Por que isso importa</h2>
+<section id="o-quadro-geral" class="level2">
+<h2 class="anchored" data-anchor-id="o-quadro-geral">O quadro geral</h2>
 <p>A anotação é uma das etapas mais demoradas e subjetivas da análise de célula única. Uma ferramenta que roda localmente, não custa nada por uso e mantém os dados dos pacientes dentro da instituição pode levar uma boa anotação a laboratórios sem grandes orçamentos ou equipes de bioinformática. E como o banco de marcadores pode ser editado, especialistas podem melhorá-lo com o tempo.</p>
 <p>Mas a resposta da IA é um <strong>rascunho, não um veredito</strong>: alguém que entende a biologia ainda precisa conferir, principalmente no caso de tipos celulares raros ou muito parecidos.</p>
 </section>
@@ -128,7 +128,7 @@
 </item>
 <item>
   <title>Anticorpos contra o sensor de cálcio: o que eles têm a ver com o coração de quem faz diálise?</title>
-  <dc:creator>[SEU NOME]</dc:creator>
+  <dc:creator>oh-denny </dc:creator>
   <link>https://oh-denny.github.io/rna-bytes/pt/posts/2026-12-casr-autoanticorpos/</link>
   <description><![CDATA[ 
 
@@ -237,7 +237,7 @@
 </item>
 <item>
   <title>O que o p &lt; 0,05 não diz sobre a sua célula</title>
-  <dc:creator>[SEU NOME]</dc:creator>
+  <dc:creator>oh-denny </dc:creator>
   <link>https://oh-denny.github.io/rna-bytes/pt/posts/2026-12-p-valor/</link>
   <description><![CDATA[ 
 
