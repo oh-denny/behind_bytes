@@ -2,6 +2,7 @@
   {
     "listing": "/pt/index.html",
     "items": [
+      "/pt/posts/2026-12-celltypeai/index.html",
       "/pt/posts/2026-12-casr-autoanticorpos/index.html",
       "/pt/posts/2026-12-p-valor/index.html"
     ]
@@ -9,6 +10,7 @@
   {
     "listing": "/index.html",
     "items": [
+      "/posts/2026-12-celltypeai/index.html",
       "/posts/2026-12-casr-autoantibodies/index.html",
       "/posts/2026-12-p-valor/index.html"
     ]
