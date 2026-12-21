@@ -1,0 +1,310 @@
+[
+  {
+    "objectID": "en/about.html",
+    "href": "en/about.html",
+    "title": "About RNA.",
+    "section": "",
+    "text": "RNA. discusses bioinformatics findings applied to immunology and infectious diseases, with a focus on scRNA-seq.\nNobody here just runs the code. Every post walks through three steps:"
+  },
+  {
+    "objectID": "en/about.html#who-writes-it",
+    "href": "en/about.html#who-writes-it",
+    "title": "About RNA.",
+    "section": "Who writes it",
+    "text": "Who writes it\n[YOUR NAME] is a bioinformatician with a PhD in bioinformatics. [Add your background, research lines and contact.]"
+  },
+  {
+    "objectID": "en/posts/2026-12-celulas-bystander/index.html",
+    "href": "en/posts/2026-12-celulas-bystander/index.html",
+    "title": "What bystander cells reveal about Leishmania infection",
+    "section": "",
+    "text": "[Which immunological question did the study want to answer, and why does it matter?]"
+  },
+  {
+    "objectID": "en/posts/2026-12-celulas-bystander/index.html#the-question",
+    "href": "en/posts/2026-12-celulas-bystander/index.html#the-question",
+    "title": "What bystander cells reveal about Leishmania infection",
+    "section": "",
+    "text": "[Which immunological question did the study want to answer, and why does it matter?]"
+  },
+  {
+    "objectID": "en/posts/2026-12-celulas-bystander/index.html#the-data",
+    "href": "en/posts/2026-12-celulas-bystander/index.html#the-data",
+    "title": "What bystander cells reveal about Leishmania infection",
+    "section": "The data",
+    "text": "The data\n\n\n\n\n\n\nNoteWhere it comes from\n\n\n\n\nAccession: [GSE……]\nTechnology: [10x Genomics, Smart-seq2…]\nSamples: [how many donors/animals, which conditions]\n\n\n\n[Explain how the data was generated, what each row and column represents and which biases it carries: batch, depth, cell composition.]"
+  },
+  {
+    "objectID": "en/posts/2026-12-celulas-bystander/index.html#the-statistics",
+    "href": "en/posts/2026-12-celulas-bystander/index.html#the-statistics",
+    "title": "What bystander cells reveal about Leishmania infection",
+    "section": "The statistics",
+    "text": "The statistics\n[Why this test? What do the p-value and fold change say, and what do they not say? What is the real unit of replication?]"
+  },
+  {
+    "objectID": "en/posts/2026-12-celulas-bystander/index.html#the-biology",
+    "href": "en/posts/2026-12-celulas-bystander/index.html#the-biology",
+    "title": "What bystander cells reveal about Leishmania infection",
+    "section": "The biology",
+    "text": "The biology\n[What does the result mean for the immune response? Separate evidence from hypothesis.]"
+  },
+  {
+    "objectID": "en/posts/2026-12-celulas-bystander/index.html#your-turn",
+    "href": "en/posts/2026-12-celulas-bystander/index.html#your-turn",
+    "title": "What bystander cells reveal about Leishmania infection",
+    "section": "Your turn",
+    "text": "Your turn\nThe data is public. What would you look at differently? Reply in the comments or by e-mail."
+  },
+  {
+    "objectID": "en/posts/2026-12-p-valor/index.html",
+    "href": "en/posts/2026-12-p-valor/index.html",
+    "title": "What p < 0.05 doesn’t tell you about your cells",
+    "section": "",
+    "text": "You compared a gene’s expression between infected and control samples and got p = 0.03. What exactly does that mean?"
+  },
+  {
+    "objectID": "en/posts/2026-12-p-valor/index.html#the-question",
+    "href": "en/posts/2026-12-p-valor/index.html#the-question",
+    "title": "What p < 0.05 doesn’t tell you about your cells",
+    "section": "",
+    "text": "You compared a gene’s expression between infected and control samples and got p = 0.03. What exactly does that mean?"
+  },
+  {
+    "objectID": "en/posts/2026-12-p-valor/index.html#the-data",
+    "href": "en/posts/2026-12-p-valor/index.html#the-data",
+    "title": "What p < 0.05 doesn’t tell you about your cells",
+    "section": "The data",
+    "text": "The data\nHere the data is simulated on purpose, so we know the truth. We generate two groups of 5 samples with no real difference between them and repeat the experiment 10,000 times.\n\n\nCode\nset.seed(42)\np &lt;- replicate(10000, {\n  control  &lt;- rnorm(5, mean = 10, sd = 2)\n  infected &lt;- rnorm(5, mean = 10, sd = 2)   # same mean: no real effect\n  t.test(control, infected, var.equal = TRUE)$p.value\n})\n\npar(bg = \"#0A0E13\", fg = \"#C9D3DD\", col.axis = \"#C9D3DD\", col.lab = \"#C9D3DD\", col.main = \"#E9EEF3\")\nhist(p, breaks = 20, col = \"#3DD9C1\", border = \"#0A0E13\",\n     main = \"\", xlab = \"p-value\", ylab = \"Number of experiments\")\nabline(v = 0.05, col = \"#FF7A66\", lwd = 2, lty = 2)\n\nmean(p &lt; 0.05)\n\n\n[1] 0.0467\n\n\n\n\n\n\n\n\nFigure 1: Distribution of p-values when there is no real difference between groups."
+  },
+  {
+    "objectID": "en/posts/2026-12-p-valor/index.html#the-statistics",
+    "href": "en/posts/2026-12-p-valor/index.html#the-statistics",
+    "title": "What p < 0.05 doesn’t tell you about your cells",
+    "section": "The statistics",
+    "text": "The statistics\nWith no real effect, p-values spread evenly between 0 and 1, and about 5% of experiments give p &lt; 0.05 by pure chance. That is exactly what the 0.05 threshold promises: being wrong 5% of the time when there is nothing there.\nNow imagine testing 20,000 genes in a differential expression experiment. Even if none truly changed, around 1,000 would pass p &lt; 0.05. That is why we correct for multiple testing (FDR, Benjamini-Hochberg) and look at effect size, not just the p-value."
+  },
+  {
+    "objectID": "en/posts/2026-12-p-valor/index.html#the-biology",
+    "href": "en/posts/2026-12-p-valor/index.html#the-biology",
+    "title": "What p < 0.05 doesn’t tell you about your cells",
+    "section": "The biology",
+    "text": "The biology\nA small p-value says the data would be unlikely if there were no effect. It does not say whether the effect is large, whether it matters for the immune response or whether it will replicate in another cohort. Those are biological questions, and statistics alone cannot answer them."
+  },
+  {
+    "objectID": "en/posts/2026-12-p-valor/index.html#your-turn",
+    "href": "en/posts/2026-12-p-valor/index.html#your-turn",
+    "title": "What p < 0.05 doesn’t tell you about your cells",
+    "section": "Your turn",
+    "text": "Your turn\nChange the infected group’s mean = 10 to mean = 12 and run it again. What happens to the distribution? And with 3 samples per group instead of 5?"
+  },
+  {
+    "objectID": "sobre.html",
+    "href": "sobre.html",
+    "title": "Sobre o RNA.",
+    "section": "",
+    "text": "O RNA. discute achados de bioinformática aplicada à imunologia e às doenças infecciosas, com foco em scRNA-seq.\nAqui ninguém só roda o código. Cada post percorre três passos:"
+  },
+  {
+    "objectID": "sobre.html#quem-escreve",
+    "href": "sobre.html#quem-escreve",
+    "title": "Sobre o RNA.",
+    "section": "Quem escreve",
+    "text": "Quem escreve\n[SEU NOME] é bioinformata, doutor em bioinformática. [Complete com sua trajetória, linhas de pesquisa e contato.]"
+  },
+  {
+    "objectID": "posts/2026-12-anotar-clusters/index.html",
+    "href": "posts/2026-12-anotar-clusters/index.html",
+    "title": "Anotar clusters não é dar nome a cores",
+    "section": "",
+    "text": "[Qual pergunta imunológica o estudo queria responder, e por que ela importa?]"
+  },
+  {
+    "objectID": "posts/2026-12-anotar-clusters/index.html#a-pergunta",
+    "href": "posts/2026-12-anotar-clusters/index.html#a-pergunta",
+    "title": "Anotar clusters não é dar nome a cores",
+    "section": "",
+    "text": "[Qual pergunta imunológica o estudo queria responder, e por que ela importa?]"
+  },
+  {
+    "objectID": "posts/2026-12-anotar-clusters/index.html#o-dado",
+    "href": "posts/2026-12-anotar-clusters/index.html#o-dado",
+    "title": "Anotar clusters não é dar nome a cores",
+    "section": "O dado",
+    "text": "O dado\n\n\n\n\n\n\nNotaDe onde vem\n\n\n\n\nAccession: [GSE……]\nTecnologia: [10x Genomics, Smart-seq2…]\nAmostras: [quantos doadores/animais, quais condições]\n\n\n\n[Explique como o dado foi gerado, o que cada linha e coluna representa e quais vieses ele carrega: batch, profundidade, composição celular.]"
+  },
+  {
+    "objectID": "posts/2026-12-anotar-clusters/index.html#a-estatística",
+    "href": "posts/2026-12-anotar-clusters/index.html#a-estatística",
+    "title": "Anotar clusters não é dar nome a cores",
+    "section": "A estatística",
+    "text": "A estatística\n[Por que esse teste? O que o p-valor e o fold change dizem, e o que não dizem? Qual é a unidade de replicação de verdade?]"
+  },
+  {
+    "objectID": "posts/2026-12-anotar-clusters/index.html#a-biologia",
+    "href": "posts/2026-12-anotar-clusters/index.html#a-biologia",
+    "title": "Anotar clusters não é dar nome a cores",
+    "section": "A biologia",
+    "text": "A biologia\n[O que o resultado significa para a resposta imune? Separe o que é evidência do que é hipótese.]"
+  },
+  {
+    "objectID": "posts/2026-12-anotar-clusters/index.html#sua-vez",
+    "href": "posts/2026-12-anotar-clusters/index.html#sua-vez",
+    "title": "Anotar clusters não é dar nome a cores",
+    "section": "Sua vez",
+    "text": "Sua vez\nO dado é público. O que você olharia diferente? Responda nos comentários ou por e-mail."
+  },
+  {
+    "objectID": "posts/2026-12-p-valor/index.html",
+    "href": "posts/2026-12-p-valor/index.html",
+    "title": "O que o p < 0,05 não diz sobre a sua célula",
+    "section": "",
+    "text": "Você comparou a expressão de um gene entre infectados e controles e obteve p = 0,03. O que exatamente isso quer dizer?"
+  },
+  {
+    "objectID": "posts/2026-12-p-valor/index.html#a-pergunta",
+    "href": "posts/2026-12-p-valor/index.html#a-pergunta",
+    "title": "O que o p < 0,05 não diz sobre a sua célula",
+    "section": "",
+    "text": "Você comparou a expressão de um gene entre infectados e controles e obteve p = 0,03. O que exatamente isso quer dizer?"
+  },
+  {
+    "objectID": "posts/2026-12-p-valor/index.html#o-dado",
+    "href": "posts/2026-12-p-valor/index.html#o-dado",
+    "title": "O que o p < 0,05 não diz sobre a sua célula",
+    "section": "O dado",
+    "text": "O dado\nAqui o dado é simulado de propósito: assim sabemos a verdade. Vamos gerar dois grupos de 5 amostras sem nenhuma diferença real entre eles e repetir o experimento 10 000 vezes.\n\n\nCódigo\nset.seed(42)\np &lt;- replicate(10000, {\n  controle  &lt;- rnorm(5, mean = 10, sd = 2)\n  infectado &lt;- rnorm(5, mean = 10, sd = 2)   # mesma média: nenhum efeito real\n  t.test(controle, infectado, var.equal = TRUE)$p.value\n})\n\npar(bg = \"#0A0E13\", fg = \"#C9D3DD\", col.axis = \"#C9D3DD\", col.lab = \"#C9D3DD\", col.main = \"#E9EEF3\")\nhist(p, breaks = 20, col = \"#3DD9C1\", border = \"#0A0E13\",\n     main = \"\", xlab = \"p-valor\", ylab = \"Número de experimentos\")\nabline(v = 0.05, col = \"#FF7A66\", lwd = 2, lty = 2)\n\nmean(p &lt; 0.05)\n\n\n[1] 0.0467\n\n\n\n\n\n\n\n\nFigura 1: Distribuição dos p-valores quando não existe diferença real entre os grupos."
+  },
+  {
+    "objectID": "posts/2026-12-p-valor/index.html#a-estatística",
+    "href": "posts/2026-12-p-valor/index.html#a-estatística",
+    "title": "O que o p < 0,05 não diz sobre a sua célula",
+    "section": "A estatística",
+    "text": "A estatística\nSem nenhum efeito real, os p-valores se espalham de forma uniforme entre 0 e 1, e cerca de 5% dos experimentos dão p &lt; 0,05 por puro acaso. É exatamente isso que o limiar de 0,05 promete: errar 5% das vezes quando não há nada.\nAgora imagine testar 20 000 genes num experimento de expressão diferencial. Se nenhum deles mudasse de verdade, ainda assim uns 1 000 passariam do p &lt; 0,05. É por isso que corrigimos para testes múltiplos (FDR, Benjamini-Hochberg) e olhamos o tamanho do efeito, não só o p-valor."
+  },
+  {
+    "objectID": "posts/2026-12-p-valor/index.html#a-biologia",
+    "href": "posts/2026-12-p-valor/index.html#a-biologia",
+    "title": "O que o p < 0,05 não diz sobre a sua célula",
+    "section": "A biologia",
+    "text": "A biologia\nUm p-valor pequeno diz que o dado seria improvável se não houvesse efeito. Ele não diz se o efeito é grande, se importa para a resposta imune ou se vai se repetir em outra coorte. Essas perguntas são biológicas, e a estatística sozinha não responde."
+  },
+  {
+    "objectID": "posts/2026-12-p-valor/index.html#sua-vez",
+    "href": "posts/2026-12-p-valor/index.html#sua-vez",
+    "title": "O que o p < 0,05 não diz sobre a sua célula",
+    "section": "Sua vez",
+    "text": "Sua vez\nMude mean = 10 do grupo infectado para mean = 12 e rode de novo. O que acontece com a distribuição? E se você usar 3 amostras por grupo em vez de 5?"
+  },
+  {
+    "objectID": "posts/2026-12-celulas-bystander/index.html",
+    "href": "posts/2026-12-celulas-bystander/index.html",
+    "title": "O que as células bystander revelam sobre a infecção por Leishmania",
+    "section": "",
+    "text": "[Qual pergunta imunológica o estudo queria responder, e por que ela importa?]"
+  },
+  {
+    "objectID": "posts/2026-12-celulas-bystander/index.html#a-pergunta",
+    "href": "posts/2026-12-celulas-bystander/index.html#a-pergunta",
+    "title": "O que as células bystander revelam sobre a infecção por Leishmania",
+    "section": "",
+    "text": "[Qual pergunta imunológica o estudo queria responder, e por que ela importa?]"
+  },
+  {
+    "objectID": "posts/2026-12-celulas-bystander/index.html#o-dado",
+    "href": "posts/2026-12-celulas-bystander/index.html#o-dado",
+    "title": "O que as células bystander revelam sobre a infecção por Leishmania",
+    "section": "O dado",
+    "text": "O dado\n\n\n\n\n\n\nNotaDe onde vem\n\n\n\n\nAccession: [GSE……]\nTecnologia: [10x Genomics, Smart-seq2…]\nAmostras: [quantos doadores/animais, quais condições]\n\n\n\n[Explique como o dado foi gerado, o que cada linha e coluna representa e quais vieses ele carrega: batch, profundidade, composição celular.]"
+  },
+  {
+    "objectID": "posts/2026-12-celulas-bystander/index.html#a-estatística",
+    "href": "posts/2026-12-celulas-bystander/index.html#a-estatística",
+    "title": "O que as células bystander revelam sobre a infecção por Leishmania",
+    "section": "A estatística",
+    "text": "A estatística\n[Por que esse teste? O que o p-valor e o fold change dizem, e o que não dizem? Qual é a unidade de replicação de verdade?]"
+  },
+  {
+    "objectID": "posts/2026-12-celulas-bystander/index.html#a-biologia",
+    "href": "posts/2026-12-celulas-bystander/index.html#a-biologia",
+    "title": "O que as células bystander revelam sobre a infecção por Leishmania",
+    "section": "A biologia",
+    "text": "A biologia\n[O que o resultado significa para a resposta imune? Separe o que é evidência do que é hipótese.]"
+  },
+  {
+    "objectID": "posts/2026-12-celulas-bystander/index.html#sua-vez",
+    "href": "posts/2026-12-celulas-bystander/index.html#sua-vez",
+    "title": "O que as células bystander revelam sobre a infecção por Leishmania",
+    "section": "Sua vez",
+    "text": "Sua vez\nO dado é público. O que você olharia diferente? Responda nos comentários ou por e-mail."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "RNA.",
+    "section": "",
+    "text": "scRNA-seq\n\nDoenças infecciosas\n\n\n\n\nNem toda célula alterada na lesão está infectada. Como separar, no scRNA-seq, o efeito direto do parasita da resposta do tecido ao redor.\n\n\n\n\n\n\n20 de dez. de 2026\n\n\n\n\n\nNenhum item correspondente"
+  },
+  {
+    "objectID": "index.html#um-achado-por-semana-dissecado",
+    "href": "index.html#um-achado-por-semana-dissecado",
+    "title": "RNA.",
+    "section": "Um achado por semana, dissecado",
+    "text": "Um achado por semana, dissecado\nO dado, a estatística e a interpretação imunológica, direto no seu e-mail.\n\n\n Quero receber"
+  },
+  {
+    "objectID": "en/posts/2026-12-anotar-clusters/index.html",
+    "href": "en/posts/2026-12-anotar-clusters/index.html",
+    "title": "Annotating clusters is not naming colors",
+    "section": "",
+    "text": "[Which immunological question did the study want to answer, and why does it matter?]"
+  },
+  {
+    "objectID": "en/posts/2026-12-anotar-clusters/index.html#the-question",
+    "href": "en/posts/2026-12-anotar-clusters/index.html#the-question",
+    "title": "Annotating clusters is not naming colors",
+    "section": "",
+    "text": "[Which immunological question did the study want to answer, and why does it matter?]"
+  },
+  {
+    "objectID": "en/posts/2026-12-anotar-clusters/index.html#the-data",
+    "href": "en/posts/2026-12-anotar-clusters/index.html#the-data",
+    "title": "Annotating clusters is not naming colors",
+    "section": "The data",
+    "text": "The data\n\n\n\n\n\n\nNoteWhere it comes from\n\n\n\n\nAccession: [GSE……]\nTechnology: [10x Genomics, Smart-seq2…]\nSamples: [how many donors/animals, which conditions]\n\n\n\n[Explain how the data was generated, what each row and column represents and which biases it carries: batch, depth, cell composition.]"
+  },
+  {
+    "objectID": "en/posts/2026-12-anotar-clusters/index.html#the-statistics",
+    "href": "en/posts/2026-12-anotar-clusters/index.html#the-statistics",
+    "title": "Annotating clusters is not naming colors",
+    "section": "The statistics",
+    "text": "The statistics\n[Why this test? What do the p-value and fold change say, and what do they not say? What is the real unit of replication?]"
+  },
+  {
+    "objectID": "en/posts/2026-12-anotar-clusters/index.html#the-biology",
+    "href": "en/posts/2026-12-anotar-clusters/index.html#the-biology",
+    "title": "Annotating clusters is not naming colors",
+    "section": "The biology",
+    "text": "The biology\n[What does the result mean for the immune response? Separate evidence from hypothesis.]"
+  },
+  {
+    "objectID": "en/posts/2026-12-anotar-clusters/index.html#your-turn",
+    "href": "en/posts/2026-12-anotar-clusters/index.html#your-turn",
+    "title": "Annotating clusters is not naming colors",
+    "section": "Your turn",
+    "text": "Your turn\nThe data is public. What would you look at differently? Reply in the comments or by e-mail."
+  },
+  {
+    "objectID": "en/index.html",
+    "href": "en/index.html",
+    "title": "RNA.",
+    "section": "",
+    "text": "scRNA-seq\n\nInfectious diseases\n\n\n\n\nNot every altered cell in the lesion is infected. How to tell, in scRNA-seq, the parasite’s direct effect from the surrounding tissue’s response.\n\n\n\n\n\n\nDec 20, 2026\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "en/index.html#one-finding-a-week-dissected",
+    "href": "en/index.html#one-finding-a-week-dissected",
+    "title": "RNA.",
+    "section": "One finding a week, dissected",
+    "text": "One finding a week, dissected\nThe data, the statistics and the immunological reading, straight to your inbox.\n\n\n Sign me up"
+  }
+]

@@ -1,0 +1,320 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss  xmlns:atom="http://www.w3.org/2005/Atom" 
+      xmlns:media="http://search.yahoo.com/mrss/" 
+      xmlns:content="http://purl.org/rss/1.0/modules/content/" 
+      xmlns:dc="http://purl.org/dc/elements/1.1/" 
+      version="2.0">
+<channel>
+<title>RNA.</title>
+<link>https://oh-denny.github.io/behind_bytes/</link>
+<atom:link href="https://oh-denny.github.io/behind_bytes/index.xml" rel="self" type="application/rss+xml"/>
+<description>Bioinformática aplicada à imunologia e às doenças infecciosas.</description>
+<generator>quarto-1.11.10</generator>
+<lastBuildDate>Sun, 20 Dec 2026 03:00:00 GMT</lastBuildDate>
+<item>
+  <title>O que as células bystander revelam sobre a infecção por Leishmania</title>
+  <dc:creator>[SEU NOME]</dc:creator>
+  <link>https://oh-denny.github.io/behind_bytes/posts/2026-12-celulas-bystander/</link>
+  <description><![CDATA[ 
+
+
+
+
+<section id="a-pergunta" class="level2">
+<h2 class="anchored" data-anchor-id="a-pergunta">A pergunta</h2>
+<p>[Qual pergunta imunológica o estudo queria responder, e por que ela importa?]</p>
+</section>
+<section id="o-dado" class="level2">
+<h2 class="anchored" data-anchor-id="o-dado">O dado</h2>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Nota</span>De onde vem
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ul>
+<li><strong>Accession:</strong> [GSE……]</li>
+<li><strong>Tecnologia:</strong> [10x Genomics, Smart-seq2…]</li>
+<li><strong>Amostras:</strong> [quantos doadores/animais, quais condições]</li>
+</ul>
+</div>
+</div>
+<p>[Explique como o dado foi gerado, o que cada linha e coluna representa e quais vieses ele carrega: batch, profundidade, composição celular.]</p>
+</section>
+<section id="a-estatística" class="level2">
+<h2 class="anchored" data-anchor-id="a-estatística">A estatística</h2>
+<p>[Por que esse teste? O que o p-valor e o fold change dizem, e o que <em>não</em> dizem? Qual é a unidade de replicação de verdade?]</p>
+</section>
+<section id="a-biologia" class="level2">
+<h2 class="anchored" data-anchor-id="a-biologia">A biologia</h2>
+<p>[O que o resultado significa para a resposta imune? Separe o que é evidência do que é hipótese.]</p>
+</section>
+<section id="sua-vez" class="level2">
+<h2 class="anchored" data-anchor-id="sua-vez">Sua vez</h2>
+<p>O dado é público. <strong>O que você olharia diferente?</strong> Responda nos comentários ou por e-mail.</p>
+
+
+</section>
+
+ ]]></description>
+  <category>scRNA-seq</category>
+  <category>Doenças infecciosas</category>
+  <guid>https://oh-denny.github.io/behind_bytes/posts/2026-12-celulas-bystander/</guid>
+  <pubDate>Sun, 20 Dec 2026 03:00:00 GMT</pubDate>
+  <media:content url="https://oh-denny.github.io/behind_bytes/posts/2026-12-celulas-bystander/capa.svg" medium="image" type="image/svg+xml"/>
+</item>
+<item>
+  <title>O que o p &lt; 0,05 não diz sobre a sua célula</title>
+  <dc:creator>[SEU NOME]</dc:creator>
+  <link>https://oh-denny.github.io/behind_bytes/posts/2026-12-p-valor/</link>
+  <description><![CDATA[ 
+
+
+
+
+<section id="a-pergunta" class="level2">
+<h2 class="anchored" data-anchor-id="a-pergunta">A pergunta</h2>
+<p>Você comparou a expressão de um gene entre infectados e controles e obteve <strong>p = 0,03</strong>. O que exatamente isso quer dizer?</p>
+</section>
+<section id="o-dado" class="level2">
+<h2 class="anchored" data-anchor-id="o-dado">O dado</h2>
+<p>Aqui o dado é simulado de propósito: assim sabemos a verdade. Vamos gerar dois grupos de 5 amostras <strong>sem nenhuma diferença real</strong> entre eles e repetir o experimento 10 000 vezes.</p>
+<div class="cell">
+<details open="" class="code-fold">
+<summary>Código</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">set.seed</span>(<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">42</span>)</span>
+<span id="cb1-2">p <span class="ot" style="color: #003B4F;
+background-color: null;
+font-style: inherit;">&lt;-</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">replicate</span>(<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">10000</span>, {</span>
+<span id="cb1-3">  controle  <span class="ot" style="color: #003B4F;
+background-color: null;
+font-style: inherit;">&lt;-</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">rnorm</span>(<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">5</span>, <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">mean =</span> <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">10</span>, <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">sd =</span> <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2</span>)</span>
+<span id="cb1-4">  infectado <span class="ot" style="color: #003B4F;
+background-color: null;
+font-style: inherit;">&lt;-</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">rnorm</span>(<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">5</span>, <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">mean =</span> <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">10</span>, <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">sd =</span> <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2</span>)   <span class="co" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;"># mesma média: nenhum efeito real</span></span>
+<span id="cb1-5">  <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">t.test</span>(controle, infectado, <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">var.equal =</span> <span class="cn" style="color: #8f5902;
+background-color: null;
+font-style: inherit;">TRUE</span>)<span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">$</span>p.value</span>
+<span id="cb1-6">})</span>
+<span id="cb1-7"></span>
+<span id="cb1-8"><span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">par</span>(<span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">bg =</span> <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"#0A0E13"</span>, <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">fg =</span> <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"#C9D3DD"</span>, <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">col.axis =</span> <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"#C9D3DD"</span>, <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">col.lab =</span> <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"#C9D3DD"</span>, <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">col.main =</span> <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"#E9EEF3"</span>)</span>
+<span id="cb1-9"><span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">hist</span>(p, <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">breaks =</span> <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">20</span>, <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">col =</span> <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"#3DD9C1"</span>, <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">border =</span> <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"#0A0E13"</span>,</span>
+<span id="cb1-10">     <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">main =</span> <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">""</span>, <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">xlab =</span> <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"p-valor"</span>, <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">ylab =</span> <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Número de experimentos"</span>)</span>
+<span id="cb1-11"><span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">abline</span>(<span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">v =</span> <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0.05</span>, <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">col =</span> <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"#FF7A66"</span>, <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">lwd =</span> <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2</span>, <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">lty =</span> <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2</span>)</span>
+<span id="cb1-12"></span>
+<span id="cb1-13"><span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">mean</span>(p <span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">&lt;</span> <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0.05</span>)</span></code></pre></div></div>
+</details>
+<div class="cell-output cell-output-stdout">
+<pre><code>[1] 0.0467</code></pre>
+</div>
+<div class="cell-output-display">
+<div id="fig-nulo" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-nulo-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="https://oh-denny.github.io/behind_bytes/posts/2026-12-p-valor/index_files/figure-html/fig-nulo-1.svg" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-nulo-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figura&nbsp;1: Distribuição dos p-valores quando não existe diferença real entre os grupos.
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</section>
+<section id="a-estatística" class="level2">
+<h2 class="anchored" data-anchor-id="a-estatística">A estatística</h2>
+<p>Sem nenhum efeito real, os p-valores se espalham de forma uniforme entre 0 e 1, e cerca de <strong>5% dos experimentos dão p &lt; 0,05 por puro acaso</strong>. É exatamente isso que o limiar de 0,05 promete: errar 5% das vezes quando não há nada.</p>
+<p>Agora imagine testar <strong>20 000 genes</strong> num experimento de expressão diferencial. Se nenhum deles mudasse de verdade, ainda assim uns 1 000 passariam do p &lt; 0,05. É por isso que corrigimos para testes múltiplos (FDR, Benjamini-Hochberg) e olhamos o tamanho do efeito, não só o p-valor.</p>
+</section>
+<section id="a-biologia" class="level2">
+<h2 class="anchored" data-anchor-id="a-biologia">A biologia</h2>
+<p>Um p-valor pequeno diz que o dado seria improvável <em>se não houvesse efeito</em>. Ele não diz se o efeito é grande, se importa para a resposta imune ou se vai se repetir em outra coorte. Essas perguntas são biológicas, e a estatística sozinha não responde.</p>
+</section>
+<section id="sua-vez" class="level2">
+<h2 class="anchored" data-anchor-id="sua-vez">Sua vez</h2>
+<p>Mude <code>mean = 10</code> do grupo infectado para <code>mean = 12</code> e rode de novo. O que acontece com a distribuição? E se você usar 3 amostras por grupo em vez de 5?</p>
+
+
+</section>
+
+ ]]></description>
+  <category>Estatística</category>
+  <category>Métodos</category>
+  <guid>https://oh-denny.github.io/behind_bytes/posts/2026-12-p-valor/</guid>
+  <pubDate>Sat, 19 Dec 2026 03:00:00 GMT</pubDate>
+  <media:content url="https://oh-denny.github.io/behind_bytes/posts/2026-12-p-valor/capa.svg" medium="image" type="image/svg+xml"/>
+</item>
+<item>
+  <title>Anotar clusters não é dar nome a cores</title>
+  <dc:creator>[SEU NOME]</dc:creator>
+  <link>https://oh-denny.github.io/behind_bytes/posts/2026-12-anotar-clusters/</link>
+  <description><![CDATA[ 
+
+
+
+
+<section id="a-pergunta" class="level2">
+<h2 class="anchored" data-anchor-id="a-pergunta">A pergunta</h2>
+<p>[Qual pergunta imunológica o estudo queria responder, e por que ela importa?]</p>
+</section>
+<section id="o-dado" class="level2">
+<h2 class="anchored" data-anchor-id="o-dado">O dado</h2>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Nota</span>De onde vem
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ul>
+<li><strong>Accession:</strong> [GSE……]</li>
+<li><strong>Tecnologia:</strong> [10x Genomics, Smart-seq2…]</li>
+<li><strong>Amostras:</strong> [quantos doadores/animais, quais condições]</li>
+</ul>
+</div>
+</div>
+<p>[Explique como o dado foi gerado, o que cada linha e coluna representa e quais vieses ele carrega: batch, profundidade, composição celular.]</p>
+</section>
+<section id="a-estatística" class="level2">
+<h2 class="anchored" data-anchor-id="a-estatística">A estatística</h2>
+<p>[Por que esse teste? O que o p-valor e o fold change dizem, e o que <em>não</em> dizem? Qual é a unidade de replicação de verdade?]</p>
+</section>
+<section id="a-biologia" class="level2">
+<h2 class="anchored" data-anchor-id="a-biologia">A biologia</h2>
+<p>[O que o resultado significa para a resposta imune? Separe o que é evidência do que é hipótese.]</p>
+</section>
+<section id="sua-vez" class="level2">
+<h2 class="anchored" data-anchor-id="sua-vez">Sua vez</h2>
+<p>O dado é público. <strong>O que você olharia diferente?</strong> Responda nos comentários ou por e-mail.</p>
+
+
+</section>
+
+ ]]></description>
+  <category>scRNA-seq</category>
+  <category>Métodos</category>
+  <guid>https://oh-denny.github.io/behind_bytes/posts/2026-12-anotar-clusters/</guid>
+  <pubDate>Fri, 18 Dec 2026 03:00:00 GMT</pubDate>
+  <media:content url="https://oh-denny.github.io/behind_bytes/posts/2026-12-anotar-clusters/capa.svg" medium="image" type="image/svg+xml"/>
+</item>
+</channel>
+</rss>
