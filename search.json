@@ -4,7 +4,7 @@
     "href": "pt/index.html",
     "title": "RNA bytes",
     "section": "",
-    "text": "scRNA-seq\n\n\nUma nova ferramenta de código aberto pede a modelos de IA rodando no seu próprio computador que identifiquem os tipos celulares. Na maioria dos testes, ela superou as ferramentas padrão e um modelo comercial na nuvem.\n\n21 de dezembro de 2026\n\n\nNenhum item correspondente"
+    "text": "Doenças infecciosas\n\n\nBastidores do artigo: juntamos corações de pacientes com COVID-19, dados públicos de expressão gênica e exames de sangue para mapear os microRNAs que podem direcionar o dano ao coração na COVID-19.\n\n21 de dezembro de 2026\n\n\nNenhum item correspondente"
   },
   {
     "objectID": "pt/index.html#rna-bytes-no-seu-e-mail",
@@ -84,81 +84,109 @@
     "text": "Sua vez\nSe você fosse desenhar o próximo estudo, o que mediria junto com os anticorpos para testar se eles têm a ver com a calcificação dentro dos pacientes? E como separaria o efeito dos remédios do efeito da doença? Responda por e-mail ou nos comentários.\n\nArtigo original: Moll G, Adu-Gyamfi M, Luecht C et al. Calcium sensing receptor GPCR-autoantibody signaling and mechanistic studies of calcium-homeostasis in hemodialysis and kidney transplant patients. Frontiers in Immunology, 2026. doi:10.3389/fimmu.2026.1717199"
   },
   {
-    "objectID": "pt/posts/2026-12-celltypeai/index.html",
-    "href": "pt/posts/2026-12-celltypeai/index.html",
-    "title": "A IA consegue dar nome às suas células? Um modelo local contra as ferramentas clássicas no scRNA-seq",
+    "objectID": "pt/posts/2026-12-p-valor/index.html",
+    "href": "pt/posts/2026-12-p-valor/index.html",
+    "title": "O que o p < 0,05 não diz sobre a sua célula",
     "section": "",
     "text": "🇬🇧 Read in English"
   },
   {
-    "objectID": "pt/posts/2026-12-celltypeai/index.html#por-que-isso-importa",
-    "href": "pt/posts/2026-12-celltypeai/index.html#por-que-isso-importa",
-    "title": "A IA consegue dar nome às suas células? Um modelo local contra as ferramentas clássicas no scRNA-seq",
-    "section": "Por que isso importa",
-    "text": "Por que isso importa\nUm experimento de RNA-seq de célula única (scRNA-seq) mede quais genes estão ligados em milhares de células, uma por uma. Programas de computador conseguem separar essas células em grupos (clusters) parecidos entre si. Mas um cluster é só um número: alguém ainda precisa dizer o que ele é: uma célula T, um monócito, uma célula do fígado.\nEssa etapa, chamada anotação celular, costuma ser feita à mão. O pesquisador olha os genes que marcam cada cluster e compara com o que se conhece da literatura. É demorado, depende da experiência de quem faz, e dois especialistas podem discordar. Existem ferramentas automáticas, mas elas erram com frequência, principalmente em tecidos ou doenças para os quais não foram feitas."
+    "objectID": "pt/posts/2026-12-p-valor/index.html#a-pergunta",
+    "href": "pt/posts/2026-12-p-valor/index.html#a-pergunta",
+    "title": "O que o p < 0,05 não diz sobre a sua célula",
+    "section": "A pergunta",
+    "text": "A pergunta\nVocê comparou a expressão de um gene entre infectados e controles e obteve p = 0,03. O que exatamente isso quer dizer?"
   },
   {
-    "objectID": "pt/posts/2026-12-celltypeai/index.html#o-tipo-de-ia",
-    "href": "pt/posts/2026-12-celltypeai/index.html#o-tipo-de-ia",
-    "title": "A IA consegue dar nome às suas células? Um modelo local contra as ferramentas clássicas no scRNA-seq",
-    "section": "O tipo de IA",
-    "text": "O tipo de IA\nO estudo testa grandes modelos de linguagem (LLMs, na sigla em inglês), o mesmo tipo de IA que está por trás dos chatbots, como anotadores de células. Duas escolhas tornam essa ferramenta diferente:\n\nEla roda localmente. Os modelos rodam na máquina do próprio pesquisador (por meio de um programa gratuito chamado Ollama), e não na nuvem de uma empresa. Os dados dos pacientes nunca saem do laboratório, não há cobrança por uso, e o mesmo modelo pode ser usado de novo mais tarde, o que ajuda na reprodutibilidade.\nEla consulta antes de responder. A ferramenta usa uma técnica chamada RAG (geração aumentada por recuperação, na sigla em inglês): antes de responder, o modelo consulta um banco de genes marcadores conhecidos, que o usuário pode editar. É como deixar a IA consultar um livro de referência em vez de responder de memória.\n\nA ferramenta se chama CellTypeAI."
+    "objectID": "pt/posts/2026-12-p-valor/index.html#o-dado",
+    "href": "pt/posts/2026-12-p-valor/index.html#o-dado",
+    "title": "O que o p < 0,05 não diz sobre a sua célula",
+    "section": "O dado",
+    "text": "O dado\nAqui o dado é simulado de propósito: assim sabemos a verdade. Vamos gerar dois grupos de 5 amostras sem nenhuma diferença real entre eles e repetir o experimento 10 000 vezes.\n\n\nCódigo\nset.seed(42)\np &lt;- replicate(10000, {\n  controle  &lt;- rnorm(5, mean = 10, sd = 2)\n  infectado &lt;- rnorm(5, mean = 10, sd = 2)   # mesma média: nenhum efeito real\n  t.test(controle, infectado, var.equal = TRUE)$p.value\n})\n\npar(bg = \"white\", fg = \"#334155\", col.axis = \"#334155\", col.lab = \"#334155\")\nhist(p, breaks = 20, col = \"#0E8C7C\", border = \"white\",\n     main = \"\", xlab = \"p-valor\", ylab = \"Número de experimentos\")\nabline(v = 0.05, col = \"#D9472F\", lwd = 2, lty = 2)\n\nmean(p &lt; 0.05)\n\n\n[1] 0.0467\n\n\n\n\n\n\n\n\nFigura 1: Distribuição dos p-valores quando não existe diferença real entre os grupos."
   },
   {
-    "objectID": "pt/posts/2026-12-celltypeai/index.html#como-eles-testaram",
-    "href": "pt/posts/2026-12-celltypeai/index.html#como-eles-testaram",
-    "title": "A IA consegue dar nome às suas células? Um modelo local contra as ferramentas clássicas no scRNA-seq",
-    "section": "Como eles testaram",
-    "text": "Como eles testaram\nOs autores deram os mesmos clusters para vários anotadores e compararam as respostas com rótulos feitos por especialistas humanos:\n\nModelos de IA locais: Phi4 (14 bilhões de parâmetros), Qwen3 (32 bilhões) e Qwen3 (235 bilhões).\nUm modelo de IA na nuvem: o Gemini 2.5 Pro, do Google.\nFerramentas clássicas: ScType e CellTypist.\n\nOs dados vieram de várias fontes: um conjunto clássico de células imunes do sangue (PBMC3K), fígado, pulmão e intestino delgado do atlas Tabula Sapiens, e células do sangue de 2 pacientes com AVC sequenciadas pela própria equipe.\nCada resposta valia pontos: 3 para acerto exato, 2 para a categoria ampla certa, 1 para uma linhagem relacionada, 0 para erro. Cada teste foi rodado três vezes e tirou-se a média.\n\n\n\n\n\n\nNotaO que quer dizer ‘94% de acerto’ aqui?\n\n\n\nNão quer dizer “94% das células identificadas corretamente”. É a fração do máximo de pontos possível, somando todos os clusters. Uma resposta parcialmente certa (por exemplo, “célula T” em vez de “célula T CD8+”) ainda ganha alguns pontos."
+    "objectID": "pt/posts/2026-12-p-valor/index.html#a-estatística",
+    "href": "pt/posts/2026-12-p-valor/index.html#a-estatística",
+    "title": "O que o p < 0,05 não diz sobre a sua célula",
+    "section": "A estatística",
+    "text": "A estatística\nSem nenhum efeito real, os p-valores se espalham de forma uniforme entre 0 e 1, e cerca de 5% dos experimentos dão p &lt; 0,05 por puro acaso. É exatamente isso que o limiar de 0,05 promete: errar 5% das vezes quando não há nada.\nAgora imagine testar 20 000 genes num experimento de expressão diferencial. Se nenhum deles mudasse de verdade, ainda assim uns 1 000 passariam do p &lt; 0,05. É por isso que corrigimos para testes múltiplos (FDR, Benjamini-Hochberg) e olhamos o tamanho do efeito, não só o p-valor."
   },
   {
-    "objectID": "pt/posts/2026-12-celltypeai/index.html#o-que-eles-encontraram",
-    "href": "pt/posts/2026-12-celltypeai/index.html#o-que-eles-encontraram",
-    "title": "A IA consegue dar nome às suas células? Um modelo local contra as ferramentas clássicas no scRNA-seq",
-    "section": "O que eles encontraram",
-    "text": "O que eles encontraram\nNas células do sangue (PBMC3K), o maior modelo local, o Qwen3 235b, fez 94,4%. O Gemini 2.5 Pro fez 86,6%, o CellTypist 70,8% e o ScType 54,2%.\nNos tecidos de órgãos, o mesmo modelo liderou de novo: 87,0% no fígado, 87,9% no pulmão e 83,3% no intestino delgado, o melhor resultado entre todos os métodos testados.\nNo sangue dos pacientes com AVC, uma surpresa: o menor modelo, o Phi4, ficou em primeiro (89,6%), logo à frente do Qwen3 235b (88,9%), do Gemini (84,0%) e do ScType (79,2%). Maior nem sempre é melhor.\nA cola faz diferença. Quando os autores desligaram o banco de marcadores (teste feito no fígado), o acerto caiu de 10 a 15 pontos percentuais."
+    "objectID": "pt/posts/2026-12-p-valor/index.html#a-biologia",
+    "href": "pt/posts/2026-12-p-valor/index.html#a-biologia",
+    "title": "O que o p < 0,05 não diz sobre a sua célula",
+    "section": "A biologia",
+    "text": "A biologia\nUm p-valor pequeno diz que o dado seria improvável se não houvesse efeito. Ele não diz se o efeito é grande, se importa para a resposta imune ou se vai se repetir em outra coorte. Essas perguntas são biológicas, e a estatística sozinha não responde."
   },
   {
-    "objectID": "pt/posts/2026-12-celltypeai/index.html#onde-ela-tropeça",
-    "href": "pt/posts/2026-12-celltypeai/index.html#onde-ela-tropeça",
-    "title": "A IA consegue dar nome às suas células? Um modelo local contra as ferramentas clássicas no scRNA-seq",
-    "section": "Onde ela tropeça",
-    "text": "Onde ela tropeça\n\nParentes próximos. A maioria dos erros aconteceu entre linhagens celulares aparentadas. As células T gama-delta foram um problema constante: o Phi4 as chamou de células T CD8+.\nEspecífica demais. Quando o rótulo do especialista era amplo (“célula T”), a IA muitas vezes dava um subtipo preciso. Em geral é a família certa, mas é um palpite além do que os especialistas escreveram.\nLenta. O CellTypeAI foi o método mais lento: até 8 minutos por pergunta nos dados do PBMC3K, num computador da Apple. O modelo funcionou melhor quando recebeu mais de 100 genes por cluster."
-  },
-  {
-    "objectID": "pt/posts/2026-12-celltypeai/index.html#o-que-não-dá-para-concluir",
-    "href": "pt/posts/2026-12-celltypeai/index.html#o-que-não-dá-para-concluir",
-    "title": "A IA consegue dar nome às suas células? Um modelo local contra as ferramentas clássicas no scRNA-seq",
-    "section": "O que não dá para concluir",
-    "text": "O que não dá para concluir\n\nA IA pode ter visto as respostas. Os conjuntos de dados públicos usados aqui são famosos e podem ter feito parte do treinamento dos modelos, o que pode fazer as notas parecerem melhores do que seriam com dados novos.\nA “verdade” é humana. Os rótulos de referência foram feitos por especialistas, e o sistema de pontuação envolve decisões de julgamento.\nTeste pequeno com dados reais. O conjunto de dados próprio, de AVC, veio de apenas 2 pacientes.\nUm só tipo de computador. As velocidades foram medidas em equipamentos da Apple; outras configurações (como placas de vídeo NVIDIA) podem ser diferentes. Versões menores e comprimidas (“quantizadas”) dos modelos, que rodariam em computadores mais fracos, não foram testadas.\nO livro de referência está incompleto. O banco de marcadores não cobre todos os tipos celulares."
-  },
-  {
-    "objectID": "pt/posts/2026-12-celltypeai/index.html#o-quadro-geral",
-    "href": "pt/posts/2026-12-celltypeai/index.html#o-quadro-geral",
-    "title": "A IA consegue dar nome às suas células? Um modelo local contra as ferramentas clássicas no scRNA-seq",
-    "section": "O quadro geral",
-    "text": "O quadro geral\nA anotação é uma das etapas mais demoradas e subjetivas da análise de célula única. Uma ferramenta que roda localmente, não custa nada por uso e mantém os dados dos pacientes dentro da instituição pode levar uma boa anotação a laboratórios sem grandes orçamentos ou equipes de bioinformática. E como o banco de marcadores pode ser editado, especialistas podem melhorá-lo com o tempo.\nMas a resposta da IA é um rascunho, não um veredito: alguém que entende a biologia ainda precisa conferir, principalmente no caso de tipos celulares raros ou muito parecidos."
-  },
-  {
-    "objectID": "pt/posts/2026-12-celltypeai/index.html#sua-vez",
-    "href": "pt/posts/2026-12-celltypeai/index.html#sua-vez",
-    "title": "A IA consegue dar nome às suas células? Um modelo local contra as ferramentas clássicas no scRNA-seq",
+    "objectID": "pt/posts/2026-12-p-valor/index.html#sua-vez",
+    "href": "pt/posts/2026-12-p-valor/index.html#sua-vez",
+    "title": "O que o p < 0,05 não diz sobre a sua célula",
     "section": "Sua vez",
-    "text": "Sua vez\nSe você usasse uma ferramenta assim nos seus próprios dados, como verificaria se a IA acertou? Em quais tipos celulares do seu tecido você confiaria menos nela? Responda por e-mail ou nos comentários.\n\nArtigo original: Daw RH, … Grainger JR. CellTypeAI: cell annotation for scRNA-seq using local generative-AI. Bioinformatics, 2026. doi:10.1093/bioinformatics/btag425"
+    "text": "Sua vez\nMude mean = 10 do grupo infectado para mean = 12 e rode de novo. O que acontece com a distribuição? E se você usar 3 amostras por grupo em vez de 5?"
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "RNA bytes",
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About RNA bytes",
     "section": "",
-    "text": "scRNA-seq\n\n\nA new open-source tool asks AI models running on your own computer to label cell types. In most tests, it beat the standard tools and a commercial cloud model.\n\nDec 21, 2026\n\n\nNo matching items"
+    "text": "RNA bytes discusses bioinformatics findings applied to immunology and infectious diseases, with a focus on scRNA-seq.\nNobody here just runs the code. Every post walks through three steps:"
   },
   {
-    "objectID": "index.html#rna-bytes-in-your-inbox",
-    "href": "index.html#rna-bytes-in-your-inbox",
-    "title": "RNA bytes",
-    "section": "RNA bytes in your inbox",
-    "text": "RNA bytes in your inbox\nOne finding a week, dissected: the data, the statistics and the immunological reading.\n\n\n Sign me up"
+    "objectID": "about.html#who-writes-it",
+    "href": "about.html#who-writes-it",
+    "title": "About RNA bytes",
+    "section": "Who writes it",
+    "text": "Who writes it\noh-denny is a bioinformatician with a PhD in bioinformatics. [Add your background, research lines and contact.]"
+  },
+  {
+    "objectID": "posts/2026-12-covid-heart-mirna/index.html",
+    "href": "posts/2026-12-covid-heart-mirna/index.html",
+    "title": "How SARS-CoV-2 rewires the heart: tiny RNAs behind inflammation, scarring and weaker beats",
+    "section": "",
+    "text": "🇧🇷 Leia em português"
+  },
+  {
+    "objectID": "posts/2026-12-covid-heart-mirna/index.html#why-study-this",
+    "href": "posts/2026-12-covid-heart-mirna/index.html#why-study-this",
+    "title": "How SARS-CoV-2 rewires the heart: tiny RNAs behind inflammation, scarring and weaker beats",
+    "section": "Why study this",
+    "text": "Why study this\nCOVID-19 is not only a lung disease. Many patients develop heart problems: inflammation of the heart muscle, rhythm problems and lasting damage. But how the virus disturbs heart cells at the molecular level was still poorly understood.\nWe focused on microRNAs (miRNAs). They are very short pieces of RNA that do not make proteins. Instead, they act like dimmer switches: each one can turn down dozens of genes at once. That makes them good candidates for “master regulators”, and possibly for blood tests or treatments."
+  },
+  {
+    "objectID": "posts/2026-12-covid-heart-mirna/index.html#how-we-studied-it",
+    "href": "posts/2026-12-covid-heart-mirna/index.html#how-we-studied-it",
+    "title": "How SARS-CoV-2 rewires the heart: tiny RNAs behind inflammation, scarring and weaker beats",
+    "section": "How we studied it",
+    "text": "How we studied it\nThe study combines three kinds of evidence, each answering a different question:\n1. What does the damaged heart look like? We examined heart tissue from 29 people who died of COVID-19 in Brazil during the first wave of the pandemic (2020).\n2. Which genes change when heart cells are infected? We pooled four public datasets from the GEO database, in which heart muscle cells (cardiomyocytes) were infected with SARS-CoV-2 in the lab: 42 infected and 36 uninfected samples in total. Then we asked which genes went up or down at least twofold, with a correction for testing thousands of genes at once.\n3. Which microRNAs could be controlling those genes, and do they show up in patients? We searched a database of experimentally confirmed miRNA–gene interactions (miRTarBase) and then measured hundreds of miRNAs in blood from healthy people, COVID-19 patients outside the ICU and patients in the ICU."
+  },
+  {
+    "objectID": "posts/2026-12-covid-heart-mirna/index.html#what-we-found",
+    "href": "posts/2026-12-covid-heart-mirna/index.html#what-we-found",
+    "title": "How SARS-CoV-2 rewires the heart: tiny RNAs behind inflammation, scarring and weaker beats",
+    "section": "What we found",
+    "text": "What we found\nIn the hearts: dead heart muscle cells surrounded by immune cells, swelling around the cell nuclei and scar tissue (fibrosis) between the muscle fibres.\nIn the infected cells: more than 800 genes changed. The picture was consistent:\n\nInflammation switched on: interferon and interleukin signalling, and sensors that detect viral RNA.\nScarring genes up: collagens and other genes that build and stiffen the tissue around cells (such as COL1A1, TGFB2, LOX and POSTN).\nContraction genes down: genes that make the heart muscle contract and handle calcium were reduced.\nClotting signals up: platelet activation and fibrin formation.\n\nThe microRNA layer: the database pointed to 331 miRNAs that could regulate these genes. Some stood out as hubs: the miR-29 family (linked to scarring), miR-145 (inflammation) and miR-199a (heart muscle).\nIn patients’ blood: of 34 predicted miRNAs we could measure, 11 (about one in three) were significantly altered in COVID-19 patients. miR-29a was lower, which fits with more scarring, since miR-29 normally holds collagen genes in check. miR-199a was reduced in patients both inside and outside the ICU.\n\n\n\n\n\n\nNoteWhy a lower microRNA can mean more damage\n\n\n\nmiR-29 acts as a brake on collagen genes. If there is less of it, the brake is weaker, and the genes that build scar tissue can run more freely. That is a hypothesis this kind of data supports, not something it proves."
+  },
+  {
+    "objectID": "posts/2026-12-covid-heart-mirna/index.html#what-we-cant-conclude",
+    "href": "posts/2026-12-covid-heart-mirna/index.html#what-we-cant-conclude",
+    "title": "How SARS-CoV-2 rewires the heart: tiny RNAs behind inflammation, scarring and weaker beats",
+    "section": "What we can’t conclude",
+    "text": "What we can’t conclude\n\nSmall validation group: only 4 people per group in the blood tests.\nNo comparison hearts: we did not have heart tissue from people without COVID-19 to compare.\nLab cells, not hearts: the gene data came from cells infected in a dish, which do not capture everything a real heart goes through.\nPredicted, not proven links: the miRNA–gene connections come from a database. We did not show that these miRNAs directly cause the changes in COVID-19 hearts, and we did not measure the proteins.\nPost-mortem tissue can have degraded RNA."
+  },
+  {
+    "objectID": "posts/2026-12-covid-heart-mirna/index.html#the-big-picture",
+    "href": "posts/2026-12-covid-heart-mirna/index.html#the-big-picture",
+    "title": "How SARS-CoV-2 rewires the heart: tiny RNAs behind inflammation, scarring and weaker beats",
+    "section": "The big picture",
+    "text": "The big picture\nThe study puts together a map: the virus triggers inflammation, scarring and weaker contraction in heart cells, and a handful of microRNAs sit at the crossroads of these processes. Because microRNAs circulate in the blood, some of them could one day help flag patients at risk of heart damage, or even become targets for RNA-based treatments. But that will need larger studies and direct experiments."
+  },
+  {
+    "objectID": "posts/2026-12-covid-heart-mirna/index.html#your-turn",
+    "href": "posts/2026-12-covid-heart-mirna/index.html#your-turn",
+    "title": "How SARS-CoV-2 rewires the heart: tiny RNAs behind inflammation, scarring and weaker beats",
+    "section": "Your turn",
+    "text": "Your turn\nThe gene-expression data are public: GSE150392, GSE151879, GSE156754 and GSE162736. If you re-analysed them, what would you look at first? Reply by e-mail or in the comments.\n\nOriginal article: Freire PP, Fonseca DLM, Lopes LO et al. Systems biology analysis reveals miRNA–mRNA networks associated with cardiomyocyte responses to SARS-CoV-2 infection. npj Systems Biology and Applications, 2026. doi:10.1038/s41540-026-00795-z"
   },
   {
     "objectID": "posts/2026-12-p-valor/index.html",
@@ -336,60 +364,130 @@
     "text": "Your turn\nIf you were designing the next study, what would you measure alongside the antibodies to test whether they are linked to calcification inside patients? And how would you separate the effect of the drugs from the effect of the disease? Reply by email or in the comments.\n\nOriginal article: Moll G, Adu-Gyamfi M, Luecht C et al. Calcium sensing receptor GPCR-autoantibody signaling and mechanistic studies of calcium-homeostasis in hemodialysis and kidney transplant patients. Frontiers in Immunology, 2026. doi:10.3389/fimmu.2026.1717199"
   },
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About RNA bytes",
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "RNA bytes",
     "section": "",
-    "text": "RNA bytes discusses bioinformatics findings applied to immunology and infectious diseases, with a focus on scRNA-seq.\nNobody here just runs the code. Every post walks through three steps:"
+    "text": "Infectious diseases\n\n\nBehind the paper: we combined hearts from COVID-19 patients, public gene-expression data and blood tests to map the microRNAs that may steer heart damage in COVID-19.\n\nDec 21, 2026\n\n\nNo matching items"
   },
   {
-    "objectID": "about.html#who-writes-it",
-    "href": "about.html#who-writes-it",
-    "title": "About RNA bytes",
-    "section": "Who writes it",
-    "text": "Who writes it\noh-denny is a bioinformatician with a PhD in bioinformatics. [Add your background, research lines and contact.]"
+    "objectID": "index.html#rna-bytes-in-your-inbox",
+    "href": "index.html#rna-bytes-in-your-inbox",
+    "title": "RNA bytes",
+    "section": "RNA bytes in your inbox",
+    "text": "RNA bytes in your inbox\nOne finding a week, dissected: the data, the statistics and the immunological reading.\n\n\n Sign me up"
   },
   {
-    "objectID": "pt/posts/2026-12-p-valor/index.html",
-    "href": "pt/posts/2026-12-p-valor/index.html",
-    "title": "O que o p < 0,05 não diz sobre a sua célula",
+    "objectID": "pt/posts/2026-12-celltypeai/index.html",
+    "href": "pt/posts/2026-12-celltypeai/index.html",
+    "title": "A IA consegue dar nome às suas células? Um modelo local contra as ferramentas clássicas no scRNA-seq",
     "section": "",
     "text": "🇬🇧 Read in English"
   },
   {
-    "objectID": "pt/posts/2026-12-p-valor/index.html#a-pergunta",
-    "href": "pt/posts/2026-12-p-valor/index.html#a-pergunta",
-    "title": "O que o p < 0,05 não diz sobre a sua célula",
-    "section": "A pergunta",
-    "text": "A pergunta\nVocê comparou a expressão de um gene entre infectados e controles e obteve p = 0,03. O que exatamente isso quer dizer?"
+    "objectID": "pt/posts/2026-12-celltypeai/index.html#por-que-isso-importa",
+    "href": "pt/posts/2026-12-celltypeai/index.html#por-que-isso-importa",
+    "title": "A IA consegue dar nome às suas células? Um modelo local contra as ferramentas clássicas no scRNA-seq",
+    "section": "Por que isso importa",
+    "text": "Por que isso importa\nUm experimento de RNA-seq de célula única (scRNA-seq) mede quais genes estão ligados em milhares de células, uma por uma. Programas de computador conseguem separar essas células em grupos (clusters) parecidos entre si. Mas um cluster é só um número: alguém ainda precisa dizer o que ele é: uma célula T, um monócito, uma célula do fígado.\nEssa etapa, chamada anotação celular, costuma ser feita à mão. O pesquisador olha os genes que marcam cada cluster e compara com o que se conhece da literatura. É demorado, depende da experiência de quem faz, e dois especialistas podem discordar. Existem ferramentas automáticas, mas elas erram com frequência, principalmente em tecidos ou doenças para os quais não foram feitas."
   },
   {
-    "objectID": "pt/posts/2026-12-p-valor/index.html#o-dado",
-    "href": "pt/posts/2026-12-p-valor/index.html#o-dado",
-    "title": "O que o p < 0,05 não diz sobre a sua célula",
-    "section": "O dado",
-    "text": "O dado\nAqui o dado é simulado de propósito: assim sabemos a verdade. Vamos gerar dois grupos de 5 amostras sem nenhuma diferença real entre eles e repetir o experimento 10 000 vezes.\n\n\nCódigo\nset.seed(42)\np &lt;- replicate(10000, {\n  controle  &lt;- rnorm(5, mean = 10, sd = 2)\n  infectado &lt;- rnorm(5, mean = 10, sd = 2)   # mesma média: nenhum efeito real\n  t.test(controle, infectado, var.equal = TRUE)$p.value\n})\n\npar(bg = \"white\", fg = \"#334155\", col.axis = \"#334155\", col.lab = \"#334155\")\nhist(p, breaks = 20, col = \"#0E8C7C\", border = \"white\",\n     main = \"\", xlab = \"p-valor\", ylab = \"Número de experimentos\")\nabline(v = 0.05, col = \"#D9472F\", lwd = 2, lty = 2)\n\nmean(p &lt; 0.05)\n\n\n[1] 0.0467\n\n\n\n\n\n\n\n\nFigura 1: Distribuição dos p-valores quando não existe diferença real entre os grupos."
+    "objectID": "pt/posts/2026-12-celltypeai/index.html#o-tipo-de-ia",
+    "href": "pt/posts/2026-12-celltypeai/index.html#o-tipo-de-ia",
+    "title": "A IA consegue dar nome às suas células? Um modelo local contra as ferramentas clássicas no scRNA-seq",
+    "section": "O tipo de IA",
+    "text": "O tipo de IA\nO estudo testa grandes modelos de linguagem (LLMs, na sigla em inglês), o mesmo tipo de IA que está por trás dos chatbots, como anotadores de células. Duas escolhas tornam essa ferramenta diferente:\n\nEla roda localmente. Os modelos rodam na máquina do próprio pesquisador (por meio de um programa gratuito chamado Ollama), e não na nuvem de uma empresa. Os dados dos pacientes nunca saem do laboratório, não há cobrança por uso, e o mesmo modelo pode ser usado de novo mais tarde, o que ajuda na reprodutibilidade.\nEla consulta antes de responder. A ferramenta usa uma técnica chamada RAG (geração aumentada por recuperação, na sigla em inglês): antes de responder, o modelo consulta um banco de genes marcadores conhecidos, que o usuário pode editar. É como deixar a IA consultar um livro de referência em vez de responder de memória.\n\nA ferramenta se chama CellTypeAI."
   },
   {
-    "objectID": "pt/posts/2026-12-p-valor/index.html#a-estatística",
-    "href": "pt/posts/2026-12-p-valor/index.html#a-estatística",
-    "title": "O que o p < 0,05 não diz sobre a sua célula",
-    "section": "A estatística",
-    "text": "A estatística\nSem nenhum efeito real, os p-valores se espalham de forma uniforme entre 0 e 1, e cerca de 5% dos experimentos dão p &lt; 0,05 por puro acaso. É exatamente isso que o limiar de 0,05 promete: errar 5% das vezes quando não há nada.\nAgora imagine testar 20 000 genes num experimento de expressão diferencial. Se nenhum deles mudasse de verdade, ainda assim uns 1 000 passariam do p &lt; 0,05. É por isso que corrigimos para testes múltiplos (FDR, Benjamini-Hochberg) e olhamos o tamanho do efeito, não só o p-valor."
+    "objectID": "pt/posts/2026-12-celltypeai/index.html#como-eles-testaram",
+    "href": "pt/posts/2026-12-celltypeai/index.html#como-eles-testaram",
+    "title": "A IA consegue dar nome às suas células? Um modelo local contra as ferramentas clássicas no scRNA-seq",
+    "section": "Como eles testaram",
+    "text": "Como eles testaram\nOs autores deram os mesmos clusters para vários anotadores e compararam as respostas com rótulos feitos por especialistas humanos:\n\nModelos de IA locais: Phi4 (14 bilhões de parâmetros), Qwen3 (32 bilhões) e Qwen3 (235 bilhões).\nUm modelo de IA na nuvem: o Gemini 2.5 Pro, do Google.\nFerramentas clássicas: ScType e CellTypist.\n\nOs dados vieram de várias fontes: um conjunto clássico de células imunes do sangue (PBMC3K), fígado, pulmão e intestino delgado do atlas Tabula Sapiens, e células do sangue de 2 pacientes com AVC sequenciadas pela própria equipe.\nCada resposta valia pontos: 3 para acerto exato, 2 para a categoria ampla certa, 1 para uma linhagem relacionada, 0 para erro. Cada teste foi rodado três vezes e tirou-se a média.\n\n\n\n\n\n\nNotaO que quer dizer ‘94% de acerto’ aqui?\n\n\n\nNão quer dizer “94% das células identificadas corretamente”. É a fração do máximo de pontos possível, somando todos os clusters. Uma resposta parcialmente certa (por exemplo, “célula T” em vez de “célula T CD8+”) ainda ganha alguns pontos."
   },
   {
-    "objectID": "pt/posts/2026-12-p-valor/index.html#a-biologia",
-    "href": "pt/posts/2026-12-p-valor/index.html#a-biologia",
-    "title": "O que o p < 0,05 não diz sobre a sua célula",
-    "section": "A biologia",
-    "text": "A biologia\nUm p-valor pequeno diz que o dado seria improvável se não houvesse efeito. Ele não diz se o efeito é grande, se importa para a resposta imune ou se vai se repetir em outra coorte. Essas perguntas são biológicas, e a estatística sozinha não responde."
+    "objectID": "pt/posts/2026-12-celltypeai/index.html#o-que-eles-encontraram",
+    "href": "pt/posts/2026-12-celltypeai/index.html#o-que-eles-encontraram",
+    "title": "A IA consegue dar nome às suas células? Um modelo local contra as ferramentas clássicas no scRNA-seq",
+    "section": "O que eles encontraram",
+    "text": "O que eles encontraram\nNas células do sangue (PBMC3K), o maior modelo local, o Qwen3 235b, fez 94,4%. O Gemini 2.5 Pro fez 86,6%, o CellTypist 70,8% e o ScType 54,2%.\nNos tecidos de órgãos, o mesmo modelo liderou de novo: 87,0% no fígado, 87,9% no pulmão e 83,3% no intestino delgado, o melhor resultado entre todos os métodos testados.\nNo sangue dos pacientes com AVC, uma surpresa: o menor modelo, o Phi4, ficou em primeiro (89,6%), logo à frente do Qwen3 235b (88,9%), do Gemini (84,0%) e do ScType (79,2%). Maior nem sempre é melhor.\nA cola faz diferença. Quando os autores desligaram o banco de marcadores (teste feito no fígado), o acerto caiu de 10 a 15 pontos percentuais."
   },
   {
-    "objectID": "pt/posts/2026-12-p-valor/index.html#sua-vez",
-    "href": "pt/posts/2026-12-p-valor/index.html#sua-vez",
-    "title": "O que o p < 0,05 não diz sobre a sua célula",
+    "objectID": "pt/posts/2026-12-celltypeai/index.html#onde-ela-tropeça",
+    "href": "pt/posts/2026-12-celltypeai/index.html#onde-ela-tropeça",
+    "title": "A IA consegue dar nome às suas células? Um modelo local contra as ferramentas clássicas no scRNA-seq",
+    "section": "Onde ela tropeça",
+    "text": "Onde ela tropeça\n\nParentes próximos. A maioria dos erros aconteceu entre linhagens celulares aparentadas. As células T gama-delta foram um problema constante: o Phi4 as chamou de células T CD8+.\nEspecífica demais. Quando o rótulo do especialista era amplo (“célula T”), a IA muitas vezes dava um subtipo preciso. Em geral é a família certa, mas é um palpite além do que os especialistas escreveram.\nLenta. O CellTypeAI foi o método mais lento: até 8 minutos por pergunta nos dados do PBMC3K, num computador da Apple. O modelo funcionou melhor quando recebeu mais de 100 genes por cluster."
+  },
+  {
+    "objectID": "pt/posts/2026-12-celltypeai/index.html#o-que-não-dá-para-concluir",
+    "href": "pt/posts/2026-12-celltypeai/index.html#o-que-não-dá-para-concluir",
+    "title": "A IA consegue dar nome às suas células? Um modelo local contra as ferramentas clássicas no scRNA-seq",
+    "section": "O que não dá para concluir",
+    "text": "O que não dá para concluir\n\nA IA pode ter visto as respostas. Os conjuntos de dados públicos usados aqui são famosos e podem ter feito parte do treinamento dos modelos, o que pode fazer as notas parecerem melhores do que seriam com dados novos.\nA “verdade” é humana. Os rótulos de referência foram feitos por especialistas, e o sistema de pontuação envolve decisões de julgamento.\nTeste pequeno com dados reais. O conjunto de dados próprio, de AVC, veio de apenas 2 pacientes.\nUm só tipo de computador. As velocidades foram medidas em equipamentos da Apple; outras configurações (como placas de vídeo NVIDIA) podem ser diferentes. Versões menores e comprimidas (“quantizadas”) dos modelos, que rodariam em computadores mais fracos, não foram testadas.\nO livro de referência está incompleto. O banco de marcadores não cobre todos os tipos celulares."
+  },
+  {
+    "objectID": "pt/posts/2026-12-celltypeai/index.html#o-quadro-geral",
+    "href": "pt/posts/2026-12-celltypeai/index.html#o-quadro-geral",
+    "title": "A IA consegue dar nome às suas células? Um modelo local contra as ferramentas clássicas no scRNA-seq",
+    "section": "O quadro geral",
+    "text": "O quadro geral\nA anotação é uma das etapas mais demoradas e subjetivas da análise de célula única. Uma ferramenta que roda localmente, não custa nada por uso e mantém os dados dos pacientes dentro da instituição pode levar uma boa anotação a laboratórios sem grandes orçamentos ou equipes de bioinformática. E como o banco de marcadores pode ser editado, especialistas podem melhorá-lo com o tempo.\nMas a resposta da IA é um rascunho, não um veredito: alguém que entende a biologia ainda precisa conferir, principalmente no caso de tipos celulares raros ou muito parecidos."
+  },
+  {
+    "objectID": "pt/posts/2026-12-celltypeai/index.html#sua-vez",
+    "href": "pt/posts/2026-12-celltypeai/index.html#sua-vez",
+    "title": "A IA consegue dar nome às suas células? Um modelo local contra as ferramentas clássicas no scRNA-seq",
     "section": "Sua vez",
-    "text": "Sua vez\nMude mean = 10 do grupo infectado para mean = 12 e rode de novo. O que acontece com a distribuição? E se você usar 3 amostras por grupo em vez de 5?"
+    "text": "Sua vez\nSe você usasse uma ferramenta assim nos seus próprios dados, como verificaria se a IA acertou? Em quais tipos celulares do seu tecido você confiaria menos nela? Responda por e-mail ou nos comentários.\n\nArtigo original: Daw RH, … Grainger JR. CellTypeAI: cell annotation for scRNA-seq using local generative-AI. Bioinformatics, 2026. doi:10.1093/bioinformatics/btag425"
+  },
+  {
+    "objectID": "pt/posts/2026-12-covid-heart-mirna/index.html",
+    "href": "pt/posts/2026-12-covid-heart-mirna/index.html",
+    "title": "Como o SARS-CoV-2 reprograma o coração: os pequenos RNAs por trás da inflamação, da cicatriz e do coração mais fraco",
+    "section": "",
+    "text": "🇬🇧 Read in English"
+  },
+  {
+    "objectID": "pt/posts/2026-12-covid-heart-mirna/index.html#por-que-estudar-isso",
+    "href": "pt/posts/2026-12-covid-heart-mirna/index.html#por-que-estudar-isso",
+    "title": "Como o SARS-CoV-2 reprograma o coração: os pequenos RNAs por trás da inflamação, da cicatriz e do coração mais fraco",
+    "section": "Por que estudar isso",
+    "text": "Por que estudar isso\nA COVID-19 não é só uma doença do pulmão. Muitos pacientes têm problemas no coração: inflamação do músculo cardíaco, alterações do ritmo e danos duradouros. Mas como o vírus perturba as células do coração no nível molecular ainda era pouco entendido.\nNós nos concentramos nos microRNAs (miRNAs). Eles são pedaços muito curtos de RNA que não produzem proteínas. Em vez disso, funcionam como reguladores de intensidade de uma lâmpada: cada um pode diminuir dezenas de genes ao mesmo tempo. Isso os torna bons candidatos a “reguladores mestres”, e talvez a exames de sangue ou tratamentos."
+  },
+  {
+    "objectID": "pt/posts/2026-12-covid-heart-mirna/index.html#como-estudamos",
+    "href": "pt/posts/2026-12-covid-heart-mirna/index.html#como-estudamos",
+    "title": "Como o SARS-CoV-2 reprograma o coração: os pequenos RNAs por trás da inflamação, da cicatriz e do coração mais fraco",
+    "section": "Como estudamos",
+    "text": "Como estudamos\nO estudo junta três tipos de evidência, e cada um responde a uma pergunta diferente:\n1. Como é o coração danificado? Examinamos tecido do coração de 29 pessoas que morreram de COVID-19 no Brasil durante a primeira onda da pandemia (2020).\n2. Quais genes mudam quando as células do coração são infectadas? Reunimos quatro conjuntos de dados públicos do banco GEO, em que células do músculo do coração (cardiomiócitos) foram infectadas com SARS-CoV-2 em laboratório: 42 amostras infectadas e 36 não infectadas no total. Depois, procuramos os genes que subiram ou caíram pelo menos duas vezes, com uma correção por testar milhares de genes ao mesmo tempo.\n3. Quais microRNAs poderiam estar controlando esses genes, e eles aparecem nos pacientes? Consultamos um banco de interações entre miRNAs e genes confirmadas em experimentos (miRTarBase) e depois medimos centenas de miRNAs no sangue de pessoas saudáveis, de pacientes com COVID-19 fora da UTI e de pacientes na UTI."
+  },
+  {
+    "objectID": "pt/posts/2026-12-covid-heart-mirna/index.html#o-que-encontramos",
+    "href": "pt/posts/2026-12-covid-heart-mirna/index.html#o-que-encontramos",
+    "title": "Como o SARS-CoV-2 reprograma o coração: os pequenos RNAs por trás da inflamação, da cicatriz e do coração mais fraco",
+    "section": "O que encontramos",
+    "text": "O que encontramos\nNos corações: células mortas do músculo cardíaco cercadas por células imunes, inchaço ao redor dos núcleos das células e tecido de cicatriz (fibrose) entre as fibras musculares.\nNas células infectadas: mais de 800 genes mudaram. O quadro foi coerente:\n\nInflamação ligada: sinalização de interferon e de interleucinas, e sensores que detectam RNA de vírus.\nGenes de cicatriz em alta: colágenos e outros genes que constroem e endurecem o tecido ao redor das células (como COL1A1, TGFB2, LOX e POSTN).\nGenes de contração em baixa: os genes que fazem o músculo do coração contrair e que lidam com o cálcio diminuíram.\nSinais de coagulação em alta: ativação de plaquetas e formação de fibrina.\n\nA camada dos microRNAs: o banco apontou 331 miRNAs que poderiam regular esses genes. Alguns se destacaram como pontos centrais: a família miR-29 (ligada à cicatriz), o miR-145 (inflamação) e o miR-199a (músculo do coração).\nNo sangue dos pacientes: dos 34 miRNAs previstos que conseguimos medir, 11 (cerca de um em cada três) estavam significativamente alterados nos pacientes com COVID-19. O miR-29a estava mais baixo, o que combina com mais cicatriz, já que o miR-29 normalmente segura os genes de colágeno. O miR-199a estava reduzido nos pacientes dentro e fora da UTI.\n\n\n\n\n\n\nNotaPor que menos microRNA pode significar mais dano\n\n\n\nO miR-29 funciona como um freio para os genes de colágeno. Se há menos dele, o freio fica mais fraco, e os genes que constroem o tecido de cicatriz ficam mais livres. Essa é uma hipótese que esse tipo de dado apoia, não algo que ele prova."
+  },
+  {
+    "objectID": "pt/posts/2026-12-covid-heart-mirna/index.html#o-que-não-dá-para-concluir",
+    "href": "pt/posts/2026-12-covid-heart-mirna/index.html#o-que-não-dá-para-concluir",
+    "title": "Como o SARS-CoV-2 reprograma o coração: os pequenos RNAs por trás da inflamação, da cicatriz e do coração mais fraco",
+    "section": "O que não dá para concluir",
+    "text": "O que não dá para concluir\n\nGrupo de validação pequeno: só 4 pessoas por grupo nos exames de sangue.\nSem corações para comparar: não tínhamos tecido do coração de pessoas sem COVID-19 para comparação.\nCélulas de laboratório, não corações: os dados de genes vieram de células infectadas numa placa, que não reproduzem tudo o que um coração de verdade passa.\nLigações previstas, não comprovadas: as conexões entre miRNAs e genes vêm de um banco de dados. Não mostramos que esses miRNAs causam diretamente as mudanças nos corações com COVID-19, e não medimos as proteínas.\nTecido post mortem pode ter o RNA degradado."
+  },
+  {
+    "objectID": "pt/posts/2026-12-covid-heart-mirna/index.html#o-quadro-geral",
+    "href": "pt/posts/2026-12-covid-heart-mirna/index.html#o-quadro-geral",
+    "title": "Como o SARS-CoV-2 reprograma o coração: os pequenos RNAs por trás da inflamação, da cicatriz e do coração mais fraco",
+    "section": "O quadro geral",
+    "text": "O quadro geral\nO estudo monta um mapa: o vírus provoca inflamação, cicatriz e contração mais fraca nas células do coração, e um punhado de microRNAs fica no cruzamento desses processos. Como os microRNAs circulam no sangue, alguns deles poderiam um dia ajudar a identificar pacientes com risco de dano ao coração, ou até virar alvos de tratamentos baseados em RNA. Mas isso vai exigir estudos maiores e experimentos diretos."
+  },
+  {
+    "objectID": "pt/posts/2026-12-covid-heart-mirna/index.html#sua-vez",
+    "href": "pt/posts/2026-12-covid-heart-mirna/index.html#sua-vez",
+    "title": "Como o SARS-CoV-2 reprograma o coração: os pequenos RNAs por trás da inflamação, da cicatriz e do coração mais fraco",
+    "section": "Sua vez",
+    "text": "Sua vez\nOs dados de expressão gênica são públicos: GSE150392, GSE151879, GSE156754 e GSE162736. Se você os analisasse de novo, o que olharia primeiro? Responda por e-mail ou nos comentários.\n\nArtigo original: Freire PP, Fonseca DLM, Lopes LO et al. Systems biology analysis reveals miRNA–mRNA networks associated with cardiomyocyte responses to SARS-CoV-2 infection. npj Systems Biology and Applications, 2026. doi:10.1038/s41540-026-00795-z"
   },
   {
     "objectID": "pt/sobre.html",

@@ -19,16 +19,29 @@
 <generator>quarto-1.11.10</generator>
 <lastBuildDate>Mon, 21 Dec 2026 03:00:00 GMT</lastBuildDate>
 <item>
-  <title>A IA consegue dar nome às suas células? Um modelo local contra as ferramentas clássicas no scRNA-seq</title>
+  <title>Como o SARS-CoV-2 reprograma o coração: os pequenos RNAs por trás da inflamação, da cicatriz e do coração mais fraco</title>
   <dc:creator>oh-denny </dc:creator>
-  <link>https://oh-denny.github.io/rna-bytes/pt/posts/2026-12-celltypeai/</link>
+  <link>https://oh-denny.github.io/rna-bytes/pt/posts/2026-12-covid-heart-mirna/</link>
   <description><![CDATA[ 
 
 
 
 
 
-<p><a href="../../../posts/2026-12-celltypeai/index.html">🇬🇧 Read in English</a></p>
+<p><a href="../../../posts/2026-12-covid-heart-mirna/index.html">🇬🇧 Read in English</a></p>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Importante</span>Bastidores do artigo
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>oh-denny é coautor deste estudo. Este post explica o nosso próprio trabalho em linguagem simples. Leia com isso em mente e confira o artigo original, cujo link está no fim.</p>
+</div>
+</div>
 <div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -39,92 +52,76 @@
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Modelos de linguagem de IA rodando no computador do próprio pesquisador, com uma “cola” de genes marcadores, identificaram tipos celulares em dados de célula única com mais acerto do que as ferramentas de costume, mas eles são lentos e ainda confundem parentes próximos do sistema imune.</p>
+<p>Na COVID-19, o vírus pode empurrar as células do músculo do coração para a inflamação, a cicatriz e uma contração mais fraca, e um pequeno grupo de microRNAs (RNAs minúsculos que diminuem a atividade de genes) parece ajudar a direcionar essa mudança.</p>
 </div>
 </div>
-<section id="por-que-isso-importa" class="level2">
-<h2 class="anchored" data-anchor-id="por-que-isso-importa">Por que isso importa</h2>
-<p>Um experimento de RNA-seq de célula única (scRNA-seq) mede quais genes estão ligados em milhares de células, uma por uma. Programas de computador conseguem separar essas células em grupos (clusters) parecidos entre si. Mas um cluster é só um número: alguém ainda precisa dizer <em>o que</em> ele é: uma célula T, um monócito, uma célula do fígado.</p>
-<p>Essa etapa, chamada <strong>anotação celular</strong>, costuma ser feita à mão. O pesquisador olha os genes que marcam cada cluster e compara com o que se conhece da literatura. É demorado, depende da experiência de quem faz, e dois especialistas podem discordar. Existem ferramentas automáticas, mas elas erram com frequência, principalmente em tecidos ou doenças para os quais não foram feitas.</p>
+<section id="por-que-estudar-isso" class="level2">
+<h2 class="anchored" data-anchor-id="por-que-estudar-isso">Por que estudar isso</h2>
+<p>A COVID-19 não é só uma doença do pulmão. Muitos pacientes têm problemas no coração: inflamação do músculo cardíaco, alterações do ritmo e danos duradouros. Mas <em>como</em> o vírus perturba as células do coração no nível molecular ainda era pouco entendido.</p>
+<p>Nós nos concentramos nos <strong>microRNAs</strong> (miRNAs). Eles são pedaços muito curtos de RNA que não produzem proteínas. Em vez disso, funcionam como reguladores de intensidade de uma lâmpada: cada um pode diminuir dezenas de genes ao mesmo tempo. Isso os torna bons candidatos a “reguladores mestres”, e talvez a exames de sangue ou tratamentos.</p>
 </section>
-<section id="o-tipo-de-ia" class="level2">
-<h2 class="anchored" data-anchor-id="o-tipo-de-ia">O tipo de IA</h2>
-<p>O estudo testa <strong>grandes modelos de linguagem</strong> (LLMs, na sigla em inglês), o mesmo tipo de IA que está por trás dos chatbots, como anotadores de células. Duas escolhas tornam essa ferramenta diferente:</p>
-<ul>
-<li><strong>Ela roda localmente.</strong> Os modelos rodam na máquina do próprio pesquisador (por meio de um programa gratuito chamado Ollama), e não na nuvem de uma empresa. Os dados dos pacientes nunca saem do laboratório, não há cobrança por uso, e o mesmo modelo pode ser usado de novo mais tarde, o que ajuda na reprodutibilidade.</li>
-<li><strong>Ela consulta antes de responder.</strong> A ferramenta usa uma técnica chamada <strong>RAG</strong> (geração aumentada por recuperação, na sigla em inglês): antes de responder, o modelo consulta um banco de genes marcadores conhecidos, que o usuário pode editar. É como deixar a IA consultar um livro de referência em vez de responder de memória.</li>
-</ul>
-<p>A ferramenta se chama <strong>CellTypeAI</strong>.</p>
+<section id="como-estudamos" class="level2">
+<h2 class="anchored" data-anchor-id="como-estudamos">Como estudamos</h2>
+<p>O estudo junta três tipos de evidência, e cada um responde a uma pergunta diferente:</p>
+<p><strong>1. Como é o coração danificado?</strong> Examinamos tecido do coração de <strong>29 pessoas que morreram de COVID-19</strong> no Brasil durante a primeira onda da pandemia (2020).</p>
+<p><strong>2. Quais genes mudam quando as células do coração são infectadas?</strong> Reunimos <strong>quatro conjuntos de dados públicos</strong> do banco GEO, em que células do músculo do coração (cardiomiócitos) foram infectadas com SARS-CoV-2 em laboratório: 42 amostras infectadas e 36 não infectadas no total. Depois, procuramos os genes que subiram ou caíram pelo menos duas vezes, com uma correção por testar milhares de genes ao mesmo tempo.</p>
+<p><strong>3. Quais microRNAs poderiam estar controlando esses genes, e eles aparecem nos pacientes?</strong> Consultamos um banco de interações entre miRNAs e genes confirmadas em experimentos (miRTarBase) e depois medimos centenas de miRNAs no sangue de pessoas saudáveis, de pacientes com COVID-19 fora da UTI e de pacientes na UTI.</p>
 </section>
-<section id="como-eles-testaram" class="level2">
-<h2 class="anchored" data-anchor-id="como-eles-testaram">Como eles testaram</h2>
-<p>Os autores deram os mesmos clusters para vários anotadores e compararam as respostas com rótulos feitos por especialistas humanos:</p>
+<section id="o-que-encontramos" class="level2">
+<h2 class="anchored" data-anchor-id="o-que-encontramos">O que encontramos</h2>
+<p><strong>Nos corações:</strong> células mortas do músculo cardíaco cercadas por células imunes, inchaço ao redor dos núcleos das células e tecido de cicatriz (fibrose) entre as fibras musculares.</p>
+<p><strong>Nas células infectadas:</strong> mais de 800 genes mudaram. O quadro foi coerente:</p>
 <ul>
-<li><strong>Modelos de IA locais:</strong> Phi4 (14 bilhões de parâmetros), Qwen3 (32 bilhões) e Qwen3 (235 bilhões).</li>
-<li><strong>Um modelo de IA na nuvem:</strong> o Gemini 2.5 Pro, do Google.</li>
-<li><strong>Ferramentas clássicas:</strong> ScType e CellTypist.</li>
+<li><strong>Inflamação ligada:</strong> sinalização de interferon e de interleucinas, e sensores que detectam RNA de vírus.</li>
+<li><strong>Genes de cicatriz em alta:</strong> colágenos e outros genes que constroem e endurecem o tecido ao redor das células (como COL1A1, TGFB2, LOX e POSTN).</li>
+<li><strong>Genes de contração em baixa:</strong> os genes que fazem o músculo do coração contrair e que lidam com o cálcio diminuíram.</li>
+<li><strong>Sinais de coagulação em alta:</strong> ativação de plaquetas e formação de fibrina.</li>
 </ul>
-<p>Os dados vieram de várias fontes: um conjunto clássico de células imunes do sangue (PBMC3K), fígado, pulmão e intestino delgado do atlas Tabula Sapiens, e células do sangue de 2 pacientes com AVC sequenciadas pela própria equipe.</p>
-<p>Cada resposta valia pontos: 3 para acerto exato, 2 para a categoria ampla certa, 1 para uma linhagem relacionada, 0 para erro. Cada teste foi rodado três vezes e tirou-se a média.</p>
+<p><strong>A camada dos microRNAs:</strong> o banco apontou 331 miRNAs que poderiam regular esses genes. Alguns se destacaram como pontos centrais: a <strong>família miR-29</strong> (ligada à cicatriz), o <strong>miR-145</strong> (inflamação) e o <strong>miR-199a</strong> (músculo do coração).</p>
+<p><strong>No sangue dos pacientes:</strong> dos 34 miRNAs previstos que conseguimos medir, <strong>11 (cerca de um em cada três)</strong> estavam significativamente alterados nos pacientes com COVID-19. O <strong>miR-29a</strong> estava mais baixo, o que combina com mais cicatriz, já que o miR-29 normalmente segura os genes de colágeno. O <strong>miR-199a</strong> estava reduzido nos pacientes dentro e fora da UTI.</p>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Nota</span>O que quer dizer ‘94% de acerto’ aqui?
+<span class="screen-reader-only">Nota</span>Por que menos microRNA pode significar mais dano
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Não quer dizer “94% das células identificadas corretamente”. É a fração do máximo de pontos possível, somando todos os clusters. Uma resposta parcialmente certa (por exemplo, “célula T” em vez de “célula T CD8+”) ainda ganha alguns pontos.</p>
+<p>O miR-29 funciona como um freio para os genes de colágeno. Se há menos dele, o freio fica mais fraco, e os genes que constroem o tecido de cicatriz ficam mais livres. Essa é uma hipótese que esse tipo de dado apoia, não algo que ele prova.</p>
 </div>
 </div>
-</section>
-<section id="o-que-eles-encontraram" class="level2">
-<h2 class="anchored" data-anchor-id="o-que-eles-encontraram">O que eles encontraram</h2>
-<p><strong>Nas células do sangue (PBMC3K),</strong> o maior modelo local, o Qwen3 235b, fez <strong>94,4%</strong>. O Gemini 2.5 Pro fez 86,6%, o CellTypist 70,8% e o ScType 54,2%.</p>
-<p><strong>Nos tecidos de órgãos,</strong> o mesmo modelo liderou de novo: <strong>87,0%</strong> no fígado, <strong>87,9%</strong> no pulmão e <strong>83,3%</strong> no intestino delgado, o melhor resultado entre todos os métodos testados.</p>
-<p><strong>No sangue dos pacientes com AVC,</strong> uma surpresa: o <em>menor</em> modelo, o Phi4, ficou em primeiro (89,6%), logo à frente do Qwen3 235b (88,9%), do Gemini (84,0%) e do ScType (79,2%). Maior nem sempre é melhor.</p>
-<p><strong>A cola faz diferença.</strong> Quando os autores desligaram o banco de marcadores (teste feito no fígado), o acerto caiu de 10 a 15 pontos percentuais.</p>
-</section>
-<section id="onde-ela-tropeça" class="level2">
-<h2 class="anchored" data-anchor-id="onde-ela-tropeça">Onde ela tropeça</h2>
-<ul>
-<li><strong>Parentes próximos.</strong> A maioria dos erros aconteceu entre linhagens celulares aparentadas. As células T gama-delta foram um problema constante: o Phi4 as chamou de células T CD8+.</li>
-<li><strong>Específica demais.</strong> Quando o rótulo do especialista era amplo (“célula T”), a IA muitas vezes dava um subtipo preciso. Em geral é a família certa, mas é um palpite além do que os especialistas escreveram.</li>
-<li><strong>Lenta.</strong> O CellTypeAI foi o método mais lento: até 8 minutos por pergunta nos dados do PBMC3K, num computador da Apple. O modelo funcionou melhor quando recebeu mais de 100 genes por cluster.</li>
-</ul>
 </section>
 <section id="o-que-não-dá-para-concluir" class="level2">
 <h2 class="anchored" data-anchor-id="o-que-não-dá-para-concluir">O que não dá para concluir</h2>
 <ul>
-<li><strong>A IA pode ter visto as respostas.</strong> Os conjuntos de dados públicos usados aqui são famosos e podem ter feito parte do treinamento dos modelos, o que pode fazer as notas parecerem melhores do que seriam com dados novos.</li>
-<li><strong>A “verdade” é humana.</strong> Os rótulos de referência foram feitos por especialistas, e o sistema de pontuação envolve decisões de julgamento.</li>
-<li><strong>Teste pequeno com dados reais.</strong> O conjunto de dados próprio, de AVC, veio de apenas 2 pacientes.</li>
-<li><strong>Um só tipo de computador.</strong> As velocidades foram medidas em equipamentos da Apple; outras configurações (como placas de vídeo NVIDIA) podem ser diferentes. Versões menores e comprimidas (“quantizadas”) dos modelos, que rodariam em computadores mais fracos, não foram testadas.</li>
-<li><strong>O livro de referência está incompleto.</strong> O banco de marcadores não cobre todos os tipos celulares.</li>
+<li><strong>Grupo de validação pequeno:</strong> só 4 pessoas por grupo nos exames de sangue.</li>
+<li><strong>Sem corações para comparar:</strong> não tínhamos tecido do coração de pessoas sem COVID-19 para comparação.</li>
+<li><strong>Células de laboratório, não corações:</strong> os dados de genes vieram de células infectadas numa placa, que não reproduzem tudo o que um coração de verdade passa.</li>
+<li><strong>Ligações previstas, não comprovadas:</strong> as conexões entre miRNAs e genes vêm de um banco de dados. Não mostramos que esses miRNAs causam diretamente as mudanças nos corações com COVID-19, e não medimos as proteínas.</li>
+<li><strong>Tecido post mortem</strong> pode ter o RNA degradado.</li>
 </ul>
 </section>
 <section id="o-quadro-geral" class="level2">
 <h2 class="anchored" data-anchor-id="o-quadro-geral">O quadro geral</h2>
-<p>A anotação é uma das etapas mais demoradas e subjetivas da análise de célula única. Uma ferramenta que roda localmente, não custa nada por uso e mantém os dados dos pacientes dentro da instituição pode levar uma boa anotação a laboratórios sem grandes orçamentos ou equipes de bioinformática. E como o banco de marcadores pode ser editado, especialistas podem melhorá-lo com o tempo.</p>
-<p>Mas a resposta da IA é um <strong>rascunho, não um veredito</strong>: alguém que entende a biologia ainda precisa conferir, principalmente no caso de tipos celulares raros ou muito parecidos.</p>
+<p>O estudo monta um mapa: o vírus provoca inflamação, cicatriz e contração mais fraca nas células do coração, e um punhado de microRNAs fica no cruzamento desses processos. Como os microRNAs circulam no sangue, alguns deles poderiam um dia ajudar a identificar pacientes com risco de dano ao coração, ou até virar alvos de tratamentos baseados em RNA. Mas isso vai exigir estudos maiores e experimentos diretos.</p>
 </section>
 <section id="sua-vez" class="level2">
 <h2 class="anchored" data-anchor-id="sua-vez">Sua vez</h2>
-<p>Se você usasse uma ferramenta assim nos seus próprios dados, como verificaria se a IA acertou? Em quais tipos celulares do seu tecido você confiaria menos nela? Responda por e-mail ou nos comentários.</p>
+<p>Os dados de expressão gênica são públicos: GSE150392, GSE151879, GSE156754 e GSE162736. Se você os analisasse de novo, o que olharia primeiro? Responda por e-mail ou nos comentários.</p>
 <hr>
-<p><strong>Artigo original:</strong> Daw RH, … Grainger JR. CellTypeAI: cell annotation for scRNA-seq using local generative-AI. <em>Bioinformatics</em>, 2026. <a href="https://doi.org/10.1093/bioinformatics/btag425">doi:10.1093/bioinformatics/btag425</a></p>
+<p><strong>Artigo original:</strong> Freire PP, Fonseca DLM, Lopes LO <em>et al.</em> Systems biology analysis reveals miRNA–mRNA networks associated with cardiomyocyte responses to SARS-CoV-2 infection. <em>npj Systems Biology and Applications</em>, 2026. <a href="https://doi.org/10.1038/s41540-026-00795-z">doi:10.1038/s41540-026-00795-z</a></p>
 
 
 </section>
 
  ]]></description>
-  <category>scRNA-seq</category>
-  <category>Métodos</category>
-  <guid>https://oh-denny.github.io/rna-bytes/pt/posts/2026-12-celltypeai/</guid>
+  <category>Doenças infecciosas</category>
+  <category>Transcriptômica</category>
+  <guid>https://oh-denny.github.io/rna-bytes/pt/posts/2026-12-covid-heart-mirna/</guid>
   <pubDate>Mon, 21 Dec 2026 03:00:00 GMT</pubDate>
-  <media:content url="https://oh-denny.github.io/rna-bytes/pt/posts/2026-12-celltypeai/capa.png" medium="image" type="image/png" height="76" width="144"/>
+  <media:content url="https://oh-denny.github.io/rna-bytes/pt/posts/2026-12-covid-heart-mirna/capa.png" medium="image" type="image/png" height="76" width="144"/>
 </item>
 <item>
   <title>Anticorpos contra o sensor de cálcio: o que eles têm a ver com o coração de quem faz diálise?</title>
@@ -234,6 +231,114 @@
   <guid>https://oh-denny.github.io/rna-bytes/pt/posts/2026-12-casr-autoanticorpos/</guid>
   <pubDate>Mon, 21 Dec 2026 03:00:00 GMT</pubDate>
   <media:content url="https://oh-denny.github.io/rna-bytes/pt/posts/2026-12-casr-autoanticorpos/capa.png" medium="image" type="image/png" height="76" width="144"/>
+</item>
+<item>
+  <title>A IA consegue dar nome às suas células? Um modelo local contra as ferramentas clássicas no scRNA-seq</title>
+  <dc:creator>oh-denny </dc:creator>
+  <link>https://oh-denny.github.io/rna-bytes/pt/posts/2026-12-celltypeai/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p><a href="../../../posts/2026-12-celltypeai/index.html">🇬🇧 Read in English</a></p>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Dica</span>Em uma frase
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Modelos de linguagem de IA rodando no computador do próprio pesquisador, com uma “cola” de genes marcadores, identificaram tipos celulares em dados de célula única com mais acerto do que as ferramentas de costume, mas eles são lentos e ainda confundem parentes próximos do sistema imune.</p>
+</div>
+</div>
+<section id="por-que-isso-importa" class="level2">
+<h2 class="anchored" data-anchor-id="por-que-isso-importa">Por que isso importa</h2>
+<p>Um experimento de RNA-seq de célula única (scRNA-seq) mede quais genes estão ligados em milhares de células, uma por uma. Programas de computador conseguem separar essas células em grupos (clusters) parecidos entre si. Mas um cluster é só um número: alguém ainda precisa dizer <em>o que</em> ele é: uma célula T, um monócito, uma célula do fígado.</p>
+<p>Essa etapa, chamada <strong>anotação celular</strong>, costuma ser feita à mão. O pesquisador olha os genes que marcam cada cluster e compara com o que se conhece da literatura. É demorado, depende da experiência de quem faz, e dois especialistas podem discordar. Existem ferramentas automáticas, mas elas erram com frequência, principalmente em tecidos ou doenças para os quais não foram feitas.</p>
+</section>
+<section id="o-tipo-de-ia" class="level2">
+<h2 class="anchored" data-anchor-id="o-tipo-de-ia">O tipo de IA</h2>
+<p>O estudo testa <strong>grandes modelos de linguagem</strong> (LLMs, na sigla em inglês), o mesmo tipo de IA que está por trás dos chatbots, como anotadores de células. Duas escolhas tornam essa ferramenta diferente:</p>
+<ul>
+<li><strong>Ela roda localmente.</strong> Os modelos rodam na máquina do próprio pesquisador (por meio de um programa gratuito chamado Ollama), e não na nuvem de uma empresa. Os dados dos pacientes nunca saem do laboratório, não há cobrança por uso, e o mesmo modelo pode ser usado de novo mais tarde, o que ajuda na reprodutibilidade.</li>
+<li><strong>Ela consulta antes de responder.</strong> A ferramenta usa uma técnica chamada <strong>RAG</strong> (geração aumentada por recuperação, na sigla em inglês): antes de responder, o modelo consulta um banco de genes marcadores conhecidos, que o usuário pode editar. É como deixar a IA consultar um livro de referência em vez de responder de memória.</li>
+</ul>
+<p>A ferramenta se chama <strong>CellTypeAI</strong>.</p>
+</section>
+<section id="como-eles-testaram" class="level2">
+<h2 class="anchored" data-anchor-id="como-eles-testaram">Como eles testaram</h2>
+<p>Os autores deram os mesmos clusters para vários anotadores e compararam as respostas com rótulos feitos por especialistas humanos:</p>
+<ul>
+<li><strong>Modelos de IA locais:</strong> Phi4 (14 bilhões de parâmetros), Qwen3 (32 bilhões) e Qwen3 (235 bilhões).</li>
+<li><strong>Um modelo de IA na nuvem:</strong> o Gemini 2.5 Pro, do Google.</li>
+<li><strong>Ferramentas clássicas:</strong> ScType e CellTypist.</li>
+</ul>
+<p>Os dados vieram de várias fontes: um conjunto clássico de células imunes do sangue (PBMC3K), fígado, pulmão e intestino delgado do atlas Tabula Sapiens, e células do sangue de 2 pacientes com AVC sequenciadas pela própria equipe.</p>
+<p>Cada resposta valia pontos: 3 para acerto exato, 2 para a categoria ampla certa, 1 para uma linhagem relacionada, 0 para erro. Cada teste foi rodado três vezes e tirou-se a média.</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Nota</span>O que quer dizer ‘94% de acerto’ aqui?
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Não quer dizer “94% das células identificadas corretamente”. É a fração do máximo de pontos possível, somando todos os clusters. Uma resposta parcialmente certa (por exemplo, “célula T” em vez de “célula T CD8+”) ainda ganha alguns pontos.</p>
+</div>
+</div>
+</section>
+<section id="o-que-eles-encontraram" class="level2">
+<h2 class="anchored" data-anchor-id="o-que-eles-encontraram">O que eles encontraram</h2>
+<p><strong>Nas células do sangue (PBMC3K),</strong> o maior modelo local, o Qwen3 235b, fez <strong>94,4%</strong>. O Gemini 2.5 Pro fez 86,6%, o CellTypist 70,8% e o ScType 54,2%.</p>
+<p><strong>Nos tecidos de órgãos,</strong> o mesmo modelo liderou de novo: <strong>87,0%</strong> no fígado, <strong>87,9%</strong> no pulmão e <strong>83,3%</strong> no intestino delgado, o melhor resultado entre todos os métodos testados.</p>
+<p><strong>No sangue dos pacientes com AVC,</strong> uma surpresa: o <em>menor</em> modelo, o Phi4, ficou em primeiro (89,6%), logo à frente do Qwen3 235b (88,9%), do Gemini (84,0%) e do ScType (79,2%). Maior nem sempre é melhor.</p>
+<p><strong>A cola faz diferença.</strong> Quando os autores desligaram o banco de marcadores (teste feito no fígado), o acerto caiu de 10 a 15 pontos percentuais.</p>
+</section>
+<section id="onde-ela-tropeça" class="level2">
+<h2 class="anchored" data-anchor-id="onde-ela-tropeça">Onde ela tropeça</h2>
+<ul>
+<li><strong>Parentes próximos.</strong> A maioria dos erros aconteceu entre linhagens celulares aparentadas. As células T gama-delta foram um problema constante: o Phi4 as chamou de células T CD8+.</li>
+<li><strong>Específica demais.</strong> Quando o rótulo do especialista era amplo (“célula T”), a IA muitas vezes dava um subtipo preciso. Em geral é a família certa, mas é um palpite além do que os especialistas escreveram.</li>
+<li><strong>Lenta.</strong> O CellTypeAI foi o método mais lento: até 8 minutos por pergunta nos dados do PBMC3K, num computador da Apple. O modelo funcionou melhor quando recebeu mais de 100 genes por cluster.</li>
+</ul>
+</section>
+<section id="o-que-não-dá-para-concluir" class="level2">
+<h2 class="anchored" data-anchor-id="o-que-não-dá-para-concluir">O que não dá para concluir</h2>
+<ul>
+<li><strong>A IA pode ter visto as respostas.</strong> Os conjuntos de dados públicos usados aqui são famosos e podem ter feito parte do treinamento dos modelos, o que pode fazer as notas parecerem melhores do que seriam com dados novos.</li>
+<li><strong>A “verdade” é humana.</strong> Os rótulos de referência foram feitos por especialistas, e o sistema de pontuação envolve decisões de julgamento.</li>
+<li><strong>Teste pequeno com dados reais.</strong> O conjunto de dados próprio, de AVC, veio de apenas 2 pacientes.</li>
+<li><strong>Um só tipo de computador.</strong> As velocidades foram medidas em equipamentos da Apple; outras configurações (como placas de vídeo NVIDIA) podem ser diferentes. Versões menores e comprimidas (“quantizadas”) dos modelos, que rodariam em computadores mais fracos, não foram testadas.</li>
+<li><strong>O livro de referência está incompleto.</strong> O banco de marcadores não cobre todos os tipos celulares.</li>
+</ul>
+</section>
+<section id="o-quadro-geral" class="level2">
+<h2 class="anchored" data-anchor-id="o-quadro-geral">O quadro geral</h2>
+<p>A anotação é uma das etapas mais demoradas e subjetivas da análise de célula única. Uma ferramenta que roda localmente, não custa nada por uso e mantém os dados dos pacientes dentro da instituição pode levar uma boa anotação a laboratórios sem grandes orçamentos ou equipes de bioinformática. E como o banco de marcadores pode ser editado, especialistas podem melhorá-lo com o tempo.</p>
+<p>Mas a resposta da IA é um <strong>rascunho, não um veredito</strong>: alguém que entende a biologia ainda precisa conferir, principalmente no caso de tipos celulares raros ou muito parecidos.</p>
+</section>
+<section id="sua-vez" class="level2">
+<h2 class="anchored" data-anchor-id="sua-vez">Sua vez</h2>
+<p>Se você usasse uma ferramenta assim nos seus próprios dados, como verificaria se a IA acertou? Em quais tipos celulares do seu tecido você confiaria menos nela? Responda por e-mail ou nos comentários.</p>
+<hr>
+<p><strong>Artigo original:</strong> Daw RH, … Grainger JR. CellTypeAI: cell annotation for scRNA-seq using local generative-AI. <em>Bioinformatics</em>, 2026. <a href="https://doi.org/10.1093/bioinformatics/btag425">doi:10.1093/bioinformatics/btag425</a></p>
+
+
+</section>
+
+ ]]></description>
+  <category>scRNA-seq</category>
+  <category>Métodos</category>
+  <guid>https://oh-denny.github.io/rna-bytes/pt/posts/2026-12-celltypeai/</guid>
+  <pubDate>Mon, 21 Dec 2026 03:00:00 GMT</pubDate>
+  <media:content url="https://oh-denny.github.io/rna-bytes/pt/posts/2026-12-celltypeai/capa.png" medium="image" type="image/png" height="76" width="144"/>
 </item>
 <item>
   <title>O que o p &lt; 0,05 não diz sobre a sua célula</title>

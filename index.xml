@@ -19,16 +19,29 @@
 <generator>quarto-1.11.10</generator>
 <lastBuildDate>Mon, 21 Dec 2026 03:00:00 GMT</lastBuildDate>
 <item>
-  <title>Can AI name your cells? A local chatbot takes on the classic tools in single-cell RNA-seq</title>
+  <title>How SARS-CoV-2 rewires the heart: tiny RNAs behind inflammation, scarring and weaker beats</title>
   <dc:creator>oh-denny </dc:creator>
-  <link>https://oh-denny.github.io/rna-bytes/posts/2026-12-celltypeai/</link>
+  <link>https://oh-denny.github.io/rna-bytes/posts/2026-12-covid-heart-mirna/</link>
   <description><![CDATA[ 
 
 
 
 
 
-<p><a href="../../pt/posts/2026-12-celltypeai/index.html">🇧🇷 Leia em português</a></p>
+<p><a href="../../pt/posts/2026-12-covid-heart-mirna/index.html">🇧🇷 Leia em português</a></p>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Important</span>Behind the paper
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>oh-denny is a co-author of this study. This post explains our own work in plain language. Read it with that in mind, and check the original article linked at the end.</p>
+</div>
+</div>
 <div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -39,92 +52,76 @@
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>AI language models running on a researcher’s own computer, given a “cheat sheet” of marker genes, labelled cell types in single-cell data more accurately than the usual tools, but they are slow, and they still mix up close cousins in the immune system.</p>
+<p>In COVID-19, the virus can push heart muscle cells toward inflammation, scarring and weaker contraction, and a small set of microRNAs (tiny RNAs that turn genes down) seems to help steer that shift.</p>
 </div>
 </div>
-<section id="why-this-matters" class="level2">
-<h2 class="anchored" data-anchor-id="why-this-matters">Why this matters</h2>
-<p>A single-cell RNA-seq experiment measures which genes are switched on in thousands of individual cells. Software can sort those cells into groups (clusters) that look alike. But a cluster is just a number: someone still has to say <em>what</em> it is: a T cell, a monocyte, a liver cell.</p>
-<p>That step, called <strong>cell annotation</strong>, is usually done by hand. A researcher looks at the genes that mark each cluster and compares them with what is known from the literature. It is slow, it depends on experience, and two experts can disagree. Automatic tools exist, but they often get it wrong, especially in tissues or diseases they were not built for.</p>
+<section id="why-study-this" class="level2">
+<h2 class="anchored" data-anchor-id="why-study-this">Why study this</h2>
+<p>COVID-19 is not only a lung disease. Many patients develop heart problems: inflammation of the heart muscle, rhythm problems and lasting damage. But <em>how</em> the virus disturbs heart cells at the molecular level was still poorly understood.</p>
+<p>We focused on <strong>microRNAs</strong> (miRNAs). They are very short pieces of RNA that do not make proteins. Instead, they act like dimmer switches: each one can turn down dozens of genes at once. That makes them good candidates for “master regulators”, and possibly for blood tests or treatments.</p>
 </section>
-<section id="the-kind-of-ai" class="level2">
-<h2 class="anchored" data-anchor-id="the-kind-of-ai">The kind of AI</h2>
-<p>The study tests <strong>large language models</strong> (LLMs), the same kind of AI behind chatbots, as cell annotators. Two choices make this tool different:</p>
-<ul>
-<li><strong>It runs locally.</strong> The models run on the researcher’s own machine (through free software called Ollama), not in a company’s cloud. Patient data never leaves the lab, there is no fee per use, and the same model can be used again later, which helps reproducibility.</li>
-<li><strong>It reads before it answers.</strong> The tool uses a technique called <strong>RAG</strong> (retrieval-augmented generation): before answering, the model looks up a database of known marker genes, which users can edit. Think of it as letting the AI consult a reference book instead of answering from memory.</li>
-</ul>
-<p>The tool is called <strong>CellTypeAI</strong>.</p>
+<section id="how-we-studied-it" class="level2">
+<h2 class="anchored" data-anchor-id="how-we-studied-it">How we studied it</h2>
+<p>The study combines three kinds of evidence, each answering a different question:</p>
+<p><strong>1. What does the damaged heart look like?</strong> We examined heart tissue from <strong>29 people who died of COVID-19</strong> in Brazil during the first wave of the pandemic (2020).</p>
+<p><strong>2. Which genes change when heart cells are infected?</strong> We pooled <strong>four public datasets</strong> from the GEO database, in which heart muscle cells (cardiomyocytes) were infected with SARS-CoV-2 in the lab: 42 infected and 36 uninfected samples in total. Then we asked which genes went up or down at least twofold, with a correction for testing thousands of genes at once.</p>
+<p><strong>3. Which microRNAs could be controlling those genes, and do they show up in patients?</strong> We searched a database of experimentally confirmed miRNA–gene interactions (miRTarBase) and then measured hundreds of miRNAs in blood from healthy people, COVID-19 patients outside the ICU and patients in the ICU.</p>
 </section>
-<section id="how-they-tested-it" class="level2">
-<h2 class="anchored" data-anchor-id="how-they-tested-it">How they tested it</h2>
-<p>The authors gave the same clusters to several annotators and compared their answers with labels made by human experts:</p>
+<section id="what-we-found" class="level2">
+<h2 class="anchored" data-anchor-id="what-we-found">What we found</h2>
+<p><strong>In the hearts:</strong> dead heart muscle cells surrounded by immune cells, swelling around the cell nuclei and scar tissue (fibrosis) between the muscle fibres.</p>
+<p><strong>In the infected cells:</strong> more than 800 genes changed. The picture was consistent:</p>
 <ul>
-<li><strong>Local AI models:</strong> Phi4 (14 billion parameters), Qwen3 (32 billion) and Qwen3 (235 billion).</li>
-<li><strong>A cloud AI model:</strong> Google’s Gemini 2.5 Pro.</li>
-<li><strong>Classic tools:</strong> ScType and CellTypist.</li>
+<li><strong>Inflammation switched on:</strong> interferon and interleukin signalling, and sensors that detect viral RNA.</li>
+<li><strong>Scarring genes up:</strong> collagens and other genes that build and stiffen the tissue around cells (such as COL1A1, TGFB2, LOX and POSTN).</li>
+<li><strong>Contraction genes down:</strong> genes that make the heart muscle contract and handle calcium were reduced.</li>
+<li><strong>Clotting signals up:</strong> platelet activation and fibrin formation.</li>
 </ul>
-<p>The data came from several sources: a classic set of blood immune cells (PBMC3K), liver, lung and small intestine from the Tabula Sapiens atlas, and blood cells from 2 stroke patients sequenced by the team.</p>
-<p>Each answer earned points: 3 for an exact match, 2 for the right broad category, 1 for a related lineage, 0 for wrong. Each test was run three times and averaged.</p>
+<p><strong>The microRNA layer:</strong> the database pointed to 331 miRNAs that could regulate these genes. Some stood out as hubs: the <strong>miR-29 family</strong> (linked to scarring), <strong>miR-145</strong> (inflammation) and <strong>miR-199a</strong> (heart muscle).</p>
+<p><strong>In patients’ blood:</strong> of 34 predicted miRNAs we could measure, <strong>11 (about one in three)</strong> were significantly altered in COVID-19 patients. <strong>miR-29a</strong> was lower, which fits with more scarring, since miR-29 normally holds collagen genes in check. <strong>miR-199a</strong> was reduced in patients both inside and outside the ICU.</p>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Note</span>What does ‘94% accuracy’ mean here?
+<span class="screen-reader-only">Note</span>Why a lower microRNA can mean more damage
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>It is not “94% of cells labelled correctly”. It is the share of the maximum possible points, summed across clusters. A partly right answer (say, “T cell” instead of “CD8+ T cell”) still earns some credit.</p>
+<p>miR-29 acts as a brake on collagen genes. If there is less of it, the brake is weaker, and the genes that build scar tissue can run more freely. That is a hypothesis this kind of data supports, not something it proves.</p>
 </div>
 </div>
-</section>
-<section id="what-they-found" class="level2">
-<h2 class="anchored" data-anchor-id="what-they-found">What they found</h2>
-<p><strong>On blood cells (PBMC3K),</strong> the largest local model, Qwen3 235b, scored <strong>94.4%</strong>. Gemini 2.5 Pro scored 86.6%, CellTypist 70.8% and ScType 54.2%.</p>
-<p><strong>On organ tissues,</strong> the same model led again: <strong>87.0%</strong> in liver, <strong>87.9%</strong> in lung and <strong>83.3%</strong> in small intestine, the best of all the methods tested.</p>
-<p><strong>On the stroke patients’ blood,</strong> a surprise: the <em>smallest</em> model, Phi4, came first (89.6%), just ahead of Qwen3 235b (88.9%), Gemini (84.0%) and ScType (79.2%). Bigger is not always better.</p>
-<p><strong>The cheat sheet matters.</strong> When the authors switched off the marker database (tested on liver), accuracy fell by 10 to 15 percentage points.</p>
-</section>
-<section id="where-it-stumbles" class="level2">
-<h2 class="anchored" data-anchor-id="where-it-stumbles">Where it stumbles</h2>
-<ul>
-<li><strong>Close cousins.</strong> Most mistakes happened between related cell lineages. Gamma-delta T cells were a consistent problem: Phi4 called them CD8+ T cells.</li>
-<li><strong>Too specific.</strong> When the expert label was broad (“T cell”), the AI often gave a precise subtype. That is usually the right family, but it is a guess beyond what the experts wrote.</li>
-<li><strong>Slow.</strong> CellTypeAI was the slowest method: up to 8 minutes per question on the PBMC3K data, on an Apple computer. The model worked best when it was given more than 100 genes per cluster.</li>
-</ul>
 </section>
 <section id="what-we-cant-conclude" class="level2">
 <h2 class="anchored" data-anchor-id="what-we-cant-conclude">What we can’t conclude</h2>
 <ul>
-<li><strong>The AI may have seen the answers.</strong> The public datasets used here are famous and may have been part of the models’ training data, which could make the scores look better than they would on new data.</li>
-<li><strong>The “truth” is human.</strong> The reference labels were made by experts, and the scoring scheme involves judgement calls.</li>
-<li><strong>Small real-world test.</strong> The in-house stroke dataset came from only 2 patients.</li>
-<li><strong>One kind of computer.</strong> Speeds were measured on Apple hardware; other setups (such as NVIDIA GPUs) may differ. Smaller, compressed (“quantised”) versions of the models, which would run on weaker computers, were not tested.</li>
-<li><strong>The reference book is incomplete.</strong> The marker database does not cover every cell type.</li>
+<li><strong>Small validation group:</strong> only 4 people per group in the blood tests.</li>
+<li><strong>No comparison hearts:</strong> we did not have heart tissue from people without COVID-19 to compare.</li>
+<li><strong>Lab cells, not hearts:</strong> the gene data came from cells infected in a dish, which do not capture everything a real heart goes through.</li>
+<li><strong>Predicted, not proven links:</strong> the miRNA–gene connections come from a database. We did not show that these miRNAs directly cause the changes in COVID-19 hearts, and we did not measure the proteins.</li>
+<li><strong>Post-mortem tissue</strong> can have degraded RNA.</li>
 </ul>
 </section>
 <section id="the-big-picture" class="level2">
 <h2 class="anchored" data-anchor-id="the-big-picture">The big picture</h2>
-<p>Annotation is one of the most time-consuming and subjective steps in single-cell analysis. A tool that runs locally, costs nothing per use and keeps patient data in-house could make good annotation available to labs without big budgets or bioinformatics teams. And because the marker database can be edited, experts can improve it over time.</p>
-<p>But the AI’s answer is a <strong>draft, not a verdict</strong>: someone who understands the biology still needs to check it, especially for rare or closely related cell types.</p>
+<p>The study puts together a map: the virus triggers inflammation, scarring and weaker contraction in heart cells, and a handful of microRNAs sit at the crossroads of these processes. Because microRNAs circulate in the blood, some of them could one day help flag patients at risk of heart damage, or even become targets for RNA-based treatments. But that will need larger studies and direct experiments.</p>
 </section>
 <section id="your-turn" class="level2">
 <h2 class="anchored" data-anchor-id="your-turn">Your turn</h2>
-<p>If you used a tool like this on your own data, how would you check whether the AI got it right? Which cell types in your tissue would you trust it least with? Reply by e-mail or in the comments.</p>
+<p>The gene-expression data are public: GSE150392, GSE151879, GSE156754 and GSE162736. If you re-analysed them, what would you look at first? Reply by e-mail or in the comments.</p>
 <hr>
-<p><strong>Original article:</strong> Daw RH, … Grainger JR. CellTypeAI: cell annotation for scRNA-seq using local generative-AI. <em>Bioinformatics</em>, 2026. <a href="https://doi.org/10.1093/bioinformatics/btag425">doi:10.1093/bioinformatics/btag425</a></p>
+<p><strong>Original article:</strong> Freire PP, Fonseca DLM, Lopes LO <em>et al.</em> Systems biology analysis reveals miRNA–mRNA networks associated with cardiomyocyte responses to SARS-CoV-2 infection. <em>npj Systems Biology and Applications</em>, 2026. <a href="https://doi.org/10.1038/s41540-026-00795-z">doi:10.1038/s41540-026-00795-z</a></p>
 
 
 </section>
 
  ]]></description>
-  <category>scRNA-seq</category>
-  <category>Methods</category>
-  <guid>https://oh-denny.github.io/rna-bytes/posts/2026-12-celltypeai/</guid>
+  <category>Infectious diseases</category>
+  <category>Transcriptomics</category>
+  <guid>https://oh-denny.github.io/rna-bytes/posts/2026-12-covid-heart-mirna/</guid>
   <pubDate>Mon, 21 Dec 2026 03:00:00 GMT</pubDate>
-  <media:content url="https://oh-denny.github.io/rna-bytes/posts/2026-12-celltypeai/capa.png" medium="image" type="image/png" height="76" width="144"/>
+  <media:content url="https://oh-denny.github.io/rna-bytes/posts/2026-12-covid-heart-mirna/capa.png" medium="image" type="image/png" height="76" width="144"/>
 </item>
 <item>
   <title>Antibodies against the calcium sensor: what do they have to do with the hearts of dialysis patients?</title>
@@ -234,6 +231,114 @@
   <guid>https://oh-denny.github.io/rna-bytes/posts/2026-12-casr-autoantibodies/</guid>
   <pubDate>Mon, 21 Dec 2026 03:00:00 GMT</pubDate>
   <media:content url="https://oh-denny.github.io/rna-bytes/posts/2026-12-casr-autoantibodies/capa.png" medium="image" type="image/png" height="76" width="144"/>
+</item>
+<item>
+  <title>Can AI name your cells? A local chatbot takes on the classic tools in single-cell RNA-seq</title>
+  <dc:creator>oh-denny </dc:creator>
+  <link>https://oh-denny.github.io/rna-bytes/posts/2026-12-celltypeai/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p><a href="../../pt/posts/2026-12-celltypeai/index.html">🇧🇷 Leia em português</a></p>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>In one sentence
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>AI language models running on a researcher’s own computer, given a “cheat sheet” of marker genes, labelled cell types in single-cell data more accurately than the usual tools, but they are slow, and they still mix up close cousins in the immune system.</p>
+</div>
+</div>
+<section id="why-this-matters" class="level2">
+<h2 class="anchored" data-anchor-id="why-this-matters">Why this matters</h2>
+<p>A single-cell RNA-seq experiment measures which genes are switched on in thousands of individual cells. Software can sort those cells into groups (clusters) that look alike. But a cluster is just a number: someone still has to say <em>what</em> it is: a T cell, a monocyte, a liver cell.</p>
+<p>That step, called <strong>cell annotation</strong>, is usually done by hand. A researcher looks at the genes that mark each cluster and compares them with what is known from the literature. It is slow, it depends on experience, and two experts can disagree. Automatic tools exist, but they often get it wrong, especially in tissues or diseases they were not built for.</p>
+</section>
+<section id="the-kind-of-ai" class="level2">
+<h2 class="anchored" data-anchor-id="the-kind-of-ai">The kind of AI</h2>
+<p>The study tests <strong>large language models</strong> (LLMs), the same kind of AI behind chatbots, as cell annotators. Two choices make this tool different:</p>
+<ul>
+<li><strong>It runs locally.</strong> The models run on the researcher’s own machine (through free software called Ollama), not in a company’s cloud. Patient data never leaves the lab, there is no fee per use, and the same model can be used again later, which helps reproducibility.</li>
+<li><strong>It reads before it answers.</strong> The tool uses a technique called <strong>RAG</strong> (retrieval-augmented generation): before answering, the model looks up a database of known marker genes, which users can edit. Think of it as letting the AI consult a reference book instead of answering from memory.</li>
+</ul>
+<p>The tool is called <strong>CellTypeAI</strong>.</p>
+</section>
+<section id="how-they-tested-it" class="level2">
+<h2 class="anchored" data-anchor-id="how-they-tested-it">How they tested it</h2>
+<p>The authors gave the same clusters to several annotators and compared their answers with labels made by human experts:</p>
+<ul>
+<li><strong>Local AI models:</strong> Phi4 (14 billion parameters), Qwen3 (32 billion) and Qwen3 (235 billion).</li>
+<li><strong>A cloud AI model:</strong> Google’s Gemini 2.5 Pro.</li>
+<li><strong>Classic tools:</strong> ScType and CellTypist.</li>
+</ul>
+<p>The data came from several sources: a classic set of blood immune cells (PBMC3K), liver, lung and small intestine from the Tabula Sapiens atlas, and blood cells from 2 stroke patients sequenced by the team.</p>
+<p>Each answer earned points: 3 for an exact match, 2 for the right broad category, 1 for a related lineage, 0 for wrong. Each test was run three times and averaged.</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>What does ‘94% accuracy’ mean here?
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>It is not “94% of cells labelled correctly”. It is the share of the maximum possible points, summed across clusters. A partly right answer (say, “T cell” instead of “CD8+ T cell”) still earns some credit.</p>
+</div>
+</div>
+</section>
+<section id="what-they-found" class="level2">
+<h2 class="anchored" data-anchor-id="what-they-found">What they found</h2>
+<p><strong>On blood cells (PBMC3K),</strong> the largest local model, Qwen3 235b, scored <strong>94.4%</strong>. Gemini 2.5 Pro scored 86.6%, CellTypist 70.8% and ScType 54.2%.</p>
+<p><strong>On organ tissues,</strong> the same model led again: <strong>87.0%</strong> in liver, <strong>87.9%</strong> in lung and <strong>83.3%</strong> in small intestine, the best of all the methods tested.</p>
+<p><strong>On the stroke patients’ blood,</strong> a surprise: the <em>smallest</em> model, Phi4, came first (89.6%), just ahead of Qwen3 235b (88.9%), Gemini (84.0%) and ScType (79.2%). Bigger is not always better.</p>
+<p><strong>The cheat sheet matters.</strong> When the authors switched off the marker database (tested on liver), accuracy fell by 10 to 15 percentage points.</p>
+</section>
+<section id="where-it-stumbles" class="level2">
+<h2 class="anchored" data-anchor-id="where-it-stumbles">Where it stumbles</h2>
+<ul>
+<li><strong>Close cousins.</strong> Most mistakes happened between related cell lineages. Gamma-delta T cells were a consistent problem: Phi4 called them CD8+ T cells.</li>
+<li><strong>Too specific.</strong> When the expert label was broad (“T cell”), the AI often gave a precise subtype. That is usually the right family, but it is a guess beyond what the experts wrote.</li>
+<li><strong>Slow.</strong> CellTypeAI was the slowest method: up to 8 minutes per question on the PBMC3K data, on an Apple computer. The model worked best when it was given more than 100 genes per cluster.</li>
+</ul>
+</section>
+<section id="what-we-cant-conclude" class="level2">
+<h2 class="anchored" data-anchor-id="what-we-cant-conclude">What we can’t conclude</h2>
+<ul>
+<li><strong>The AI may have seen the answers.</strong> The public datasets used here are famous and may have been part of the models’ training data, which could make the scores look better than they would on new data.</li>
+<li><strong>The “truth” is human.</strong> The reference labels were made by experts, and the scoring scheme involves judgement calls.</li>
+<li><strong>Small real-world test.</strong> The in-house stroke dataset came from only 2 patients.</li>
+<li><strong>One kind of computer.</strong> Speeds were measured on Apple hardware; other setups (such as NVIDIA GPUs) may differ. Smaller, compressed (“quantised”) versions of the models, which would run on weaker computers, were not tested.</li>
+<li><strong>The reference book is incomplete.</strong> The marker database does not cover every cell type.</li>
+</ul>
+</section>
+<section id="the-big-picture" class="level2">
+<h2 class="anchored" data-anchor-id="the-big-picture">The big picture</h2>
+<p>Annotation is one of the most time-consuming and subjective steps in single-cell analysis. A tool that runs locally, costs nothing per use and keeps patient data in-house could make good annotation available to labs without big budgets or bioinformatics teams. And because the marker database can be edited, experts can improve it over time.</p>
+<p>But the AI’s answer is a <strong>draft, not a verdict</strong>: someone who understands the biology still needs to check it, especially for rare or closely related cell types.</p>
+</section>
+<section id="your-turn" class="level2">
+<h2 class="anchored" data-anchor-id="your-turn">Your turn</h2>
+<p>If you used a tool like this on your own data, how would you check whether the AI got it right? Which cell types in your tissue would you trust it least with? Reply by e-mail or in the comments.</p>
+<hr>
+<p><strong>Original article:</strong> Daw RH, … Grainger JR. CellTypeAI: cell annotation for scRNA-seq using local generative-AI. <em>Bioinformatics</em>, 2026. <a href="https://doi.org/10.1093/bioinformatics/btag425">doi:10.1093/bioinformatics/btag425</a></p>
+
+
+</section>
+
+ ]]></description>
+  <category>scRNA-seq</category>
+  <category>Methods</category>
+  <guid>https://oh-denny.github.io/rna-bytes/posts/2026-12-celltypeai/</guid>
+  <pubDate>Mon, 21 Dec 2026 03:00:00 GMT</pubDate>
+  <media:content url="https://oh-denny.github.io/rna-bytes/posts/2026-12-celltypeai/capa.png" medium="image" type="image/png" height="76" width="144"/>
 </item>
 <item>
   <title>What p &lt; 0.05 doesn’t tell you about your cells</title>
