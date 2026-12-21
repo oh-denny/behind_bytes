@@ -3,6 +3,7 @@ title: "Annotating clusters is not naming colors"
 description: "Markers, biological context and honest doubt: how to reason before calling a cluster a 'macrophage'."
 date: 2026-12-18
 categories: ["scRNA-seq", "Methods"]
+draft: true
 ---
 
 ## The question

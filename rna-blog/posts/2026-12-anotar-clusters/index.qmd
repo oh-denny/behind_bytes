@@ -3,6 +3,7 @@ title: "Anotar clusters não é dar nome a cores"
 description: "Marcadores, contexto biológico e dúvida honesta: como raciocinar antes de chamar um cluster de 'macrófago'."
 date: 2026-12-18
 categories: ["scRNA-seq", "Métodos"]
+draft: true
 ---
 
 ## A pergunta

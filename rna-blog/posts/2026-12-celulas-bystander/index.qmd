@@ -3,7 +3,7 @@ title: "O que as células bystander revelam sobre a infecção por Leishmania"
 description: "Nem toda célula alterada na lesão está infectada. Como separar, no scRNA-seq, o efeito direto do parasita da resposta do tecido ao redor."
 date: 2026-12-20
 categories: ["scRNA-seq", "Doenças infecciosas"]
-destaque: true
+draft: true
 ---
 
 ## A pergunta

@@ -3,7 +3,7 @@ title: "What bystander cells reveal about Leishmania infection"
 description: "Not every altered cell in the lesion is infected. How to tell, in scRNA-seq, the parasite's direct effect from the surrounding tissue's response."
 date: 2026-12-20
 categories: ["scRNA-seq", "Infectious diseases"]
-destaque: true
+draft: true
 ---
 
 ## The question

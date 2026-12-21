@@ -1,0 +1,85 @@
+---
+title: "Antibodies against the calcium sensor: what do they have to do with the hearts of dialysis patients?"
+description: "A German study measured autoantibodies against the receptor that senses calcium in kidney patients and tested, in the lab, what they do to blood vessel cells."
+date: 2026-12-21
+categories: ["Immunology", "Autoantibodies"]
+destaque: true
+---
+
+::: {.callout-tip title="In one sentence"}
+Dialysis patients with cardiovascular disease had **fewer** antibodies against the receptor that senses calcium. But in the lab, these same antibodies pushed blood vessel cells down a path similar to forming bone.
+:::
+
+## Why study this
+
+People with advanced chronic kidney disease, whether on dialysis or after a transplant, very often die of heart and blood vessel problems. Part of that story is calcium: the kidney helps keep the body's calcium in balance and, when it fails, calcium can build up where it shouldn't, such as in the walls of the arteries. A calcified artery becomes stiff, like a hardened pipe, and that overloads the heart.
+
+The study asks whether the immune system plays a part in this. More specifically: do antibodies that the body makes against its own "calcium sensor" change with cardiovascular disease, and do they affect blood vessel cells?
+
+## The kind of molecule: a receptor that senses calcium
+
+The **CaSR** (calcium-sensing receptor) is a kind of antenna on the surface of cells. It senses how much calcium is around and tells the cell, which responds. It is best known in the parathyroid glands, which control blood calcium, but it is also found in blood vessel cells.
+
+**Autoantibodies** are antibodies that recognize something from the body itself. Some of them do not destroy their target: they fit into the antenna and switch it on, as if they were the natural signal. This is the kind of antibody the study investigates.
+
+## The kind of study
+
+The work has two parts.
+
+**1. Observing patients (a retrospective study).** The researchers used blood samples already stored at the Charité hospital in Berlin:
+
+- 75 hemodialysis patients on the transplant waiting list, compared with 25 healthy people;
+- two groups of 25 transplant patients, with and without cardiovascular complications, followed before the transplant and 1 week, 1 month, 3, 6 and 12 months after.
+
+The antibodies were measured with a commercial test, in units per milliliter (U/ml).
+
+**2. Lab experiments.** They purified the antibodies (the IgG fraction) from the blood of transplant patients and tested what these antibodies do in three different systems: modified yeast, cultured human cells carrying the receptor, and blood vessel cells and stem cells.
+
+## What they found in patients
+
+**People on dialysis have fewer of these antibodies.** Healthy people had on average about 12 U/ml. In hemodialysis patients the values were lower, and the difference was statistically very strong (P < 0.0001). The drop tracked cardiovascular disease more than diabetes: diabetics *without* cardiovascular disease stayed close to 10 U/ml.
+
+**The longer on dialysis, the less antibody, but only in one group.** In diabetics with cardiovascular disease, levels fell as time on dialysis increased. The correlation was quite strong (R = −0.94; P = 0.006). Without cardiovascular disease, this relationship did not show up (P = 0.20).
+
+::: {.callout-note title="Reading the numbers carefully"}
+A correlation of −0.94 means the two things move almost together, in opposite directions. But this calculation used about 9 people per subgroup. With so few points, one or two patients can change the result a lot. It is an interesting signal, not proof.
+:::
+
+**After the transplant, the groups took different paths.** In patients without cardiovascular complications, the antibodies fell from about 9 to 6 U/ml between 3 and 12 months. In patients with complications, they stayed low (below 5 U/ml) before and throughout the first year. Blood calcium also behaved differently: in the group with complications it fell in the first weeks and months, with the biggest difference between 1 week and 1 month after the transplant.
+
+## What the antibodies do to cells
+
+Here is the mechanistic part, tested at three levels.
+
+**In yeast.** The researchers used modified yeast that only grows when the receptor flips an internal "switch" called Gq/11. Calcium made the yeast grow, and so did the antibodies from transplant patients. Cinacalcet, a drug that acts on the calcium sensor itself, reversed the effect of the antibodies at a high dose.
+
+**In human cells.** In cells that had the receptor, the antibodies switched on a signaling pathway called ERK: the signal rose about 2.5-fold in 5 minutes and returned to normal within 45 minutes. In cells without the receptor, nothing happened. When the researchers turned off the Gq/11 switch, the effect disappeared. Antibodies from healthy people did nothing.
+
+**In blood vessel cells and stem cells.** In a medium that encourages bone formation, the antibodies from transplant patients increased the activity of **alkaline phosphatase** 4- to 5-fold. This enzyme indicates that the cell is taking on features of a bone cell, a typical step in calcification. Cinacalcet cut this effect roughly in half, and so did blocking the ERK pathway.
+
+## The puzzle
+
+If the antibodies push cells toward calcification, why do the patients with cardiovascular disease have *fewer* of them? The study does not settle this, and the authors raise a few possibilities:
+
+- **Drugs and immunosuppression** may lower the antibodies and change blood calcium: immunosuppressants after the transplant, calcium channel blockers, ACE inhibitors.
+- **Blood vessel disease may change antibody production itself**, for example by releasing cell debris that stimulates the immune system.
+- **Purified IgG contains many different antibodies.** Since cinacalcet did not block everything, other antibodies may be contributing.
+
+## What we cannot conclude
+
+- It is a **small, exploratory, retrospective** study: it shows associations, not cause.
+- There are many **confounding factors**: other diseases, drugs, time on dialysis and type of dialysis.
+- Some of the experiments used cells from **a single donor**, and the amount of receptor varied between cell lines.
+- The authors themselves call for **larger, prospective, controlled studies**.
+
+## Why it matters
+
+The work strengthens an idea that has been gaining ground: the immune system can "talk" to metabolism through antibodies that switch receptors on, instead of destroying them. If this is confirmed, these antibodies or the pathway they activate could become risk markers or treatment targets in kidney patients.
+
+## Your turn
+
+If you were designing the next study, what would you measure alongside the antibodies to test whether they are linked to calcification *inside* patients? And how would you separate the effect of the drugs from the effect of the disease? Reply by email or in the comments.
+
+---
+
+**Original article:** Moll G, Adu-Gyamfi M, Luecht C *et al.* Calcium sensing receptor GPCR-autoantibody signaling and mechanistic studies of calcium-homeostasis in hemodialysis and kidney transplant patients. *Frontiers in Immunology*, 2026. [doi:10.3389/fimmu.2026.1717199](https://doi.org/10.3389/fimmu.2026.1717199)
