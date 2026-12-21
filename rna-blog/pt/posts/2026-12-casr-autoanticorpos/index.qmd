@@ -3,7 +3,6 @@ title: "Anticorpos contra o sensor de cálcio: o que eles têm a ver com o cora�
 description: "Um estudo alemão mediu autoanticorpos contra o receptor que sente o cálcio em pacientes renais e testou, no laboratório, o que eles fazem com as células dos vasos."
 date: 2026-12-21
 categories: ["Imunologia", "Autoanticorpos"]
-destaque: true
 aliases:
   - /posts/2026-12-casr-autoanticorpos/index.html
 ---

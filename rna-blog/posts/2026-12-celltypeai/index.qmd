@@ -1,0 +1,82 @@
+---
+title: "Can AI name your cells? A local chatbot takes on the classic tools in single-cell RNA-seq"
+description: "A new open-source tool asks AI models running on your own computer to label cell types. In most tests, it beat the standard tools and a commercial cloud model."
+date: 2026-12-21
+categories: ["scRNA-seq", "Methods"]
+destaque: true
+---
+
+[🇧🇷 Leia em português](../../pt/posts/2026-12-celltypeai/index.qmd)
+
+::: {.callout-tip title="In one sentence"}
+AI language models running on a researcher's own computer, given a "cheat sheet" of marker genes, labelled cell types in single-cell data more accurately than the usual tools, but they are slow, and they still mix up close cousins in the immune system.
+:::
+
+## Why this matters
+
+A single-cell RNA-seq experiment measures which genes are switched on in thousands of individual cells. Software can sort those cells into groups (clusters) that look alike. But a cluster is just a number: someone still has to say *what* it is: a T cell, a monocyte, a liver cell.
+
+That step, called **cell annotation**, is usually done by hand. A researcher looks at the genes that mark each cluster and compares them with what is known from the literature. It is slow, it depends on experience, and two experts can disagree. Automatic tools exist, but they often get it wrong, especially in tissues or diseases they were not built for.
+
+## The kind of AI
+
+The study tests **large language models** (LLMs), the same kind of AI behind chatbots, as cell annotators. Two choices make this tool different:
+
+- **It runs locally.** The models run on the researcher's own machine (through free software called Ollama), not in a company's cloud. Patient data never leaves the lab, there is no fee per use, and the same model can be used again later, which helps reproducibility.
+- **It reads before it answers.** The tool uses a technique called **RAG** (retrieval-augmented generation): before answering, the model looks up a database of known marker genes, which users can edit. Think of it as letting the AI consult a reference book instead of answering from memory.
+
+The tool is called **CellTypeAI**.
+
+## How they tested it
+
+The authors gave the same clusters to several annotators and compared their answers with labels made by human experts:
+
+- **Local AI models:** Phi4 (14 billion parameters), Qwen3 (32 billion) and Qwen3 (235 billion).
+- **A cloud AI model:** Google's Gemini 2.5 Pro.
+- **Classic tools:** ScType and CellTypist.
+
+The data came from several sources: a classic set of blood immune cells (PBMC3K), liver, lung and small intestine from the Tabula Sapiens atlas, and blood cells from 2 stroke patients sequenced by the team.
+
+Each answer earned points: 3 for an exact match, 2 for the right broad category, 1 for a related lineage, 0 for wrong. Each test was run three times and averaged.
+
+::: {.callout-note title="What does '94% accuracy' mean here?"}
+It is not "94% of cells labelled correctly". It is the share of the maximum possible points, summed across clusters. A partly right answer (say, "T cell" instead of "CD8+ T cell") still earns some credit.
+:::
+
+## What they found
+
+**On blood cells (PBMC3K),** the largest local model, Qwen3 235b, scored **94.4%**. Gemini 2.5 Pro scored 86.6%, CellTypist 70.8% and ScType 54.2%.
+
+**On organ tissues,** the same model led again: **87.0%** in liver, **87.9%** in lung and **83.3%** in small intestine, the best of all the methods tested.
+
+**On the stroke patients' blood,** a surprise: the *smallest* model, Phi4, came first (89.6%), just ahead of Qwen3 235b (88.9%), Gemini (84.0%) and ScType (79.2%). Bigger is not always better.
+
+**The cheat sheet matters.** When the authors switched off the marker database (tested on liver), accuracy fell by 10 to 15 percentage points.
+
+## Where it stumbles
+
+- **Close cousins.** Most mistakes happened between related cell lineages. Gamma-delta T cells were a consistent problem: Phi4 called them CD8+ T cells.
+- **Too specific.** When the expert label was broad ("T cell"), the AI often gave a precise subtype. That is usually the right family, but it is a guess beyond what the experts wrote.
+- **Slow.** CellTypeAI was the slowest method: up to 8 minutes per question on the PBMC3K data, on an Apple computer. The model worked best when it was given more than 100 genes per cluster.
+
+## What we can't conclude
+
+- **The AI may have seen the answers.** The public datasets used here are famous and may have been part of the models' training data, which could make the scores look better than they would on new data.
+- **The "truth" is human.** The reference labels were made by experts, and the scoring scheme involves judgement calls.
+- **Small real-world test.** The in-house stroke dataset came from only 2 patients.
+- **One kind of computer.** Speeds were measured on Apple hardware; other setups (such as NVIDIA GPUs) may differ. Smaller, compressed ("quantised") versions of the models, which would run on weaker computers, were not tested.
+- **The reference book is incomplete.** The marker database does not cover every cell type.
+
+## Why this matters
+
+Annotation is one of the most time-consuming and subjective steps in single-cell analysis. A tool that runs locally, costs nothing per use and keeps patient data in-house could make good annotation available to labs without big budgets or bioinformatics teams. And because the marker database can be edited, experts can improve it over time.
+
+But the AI's answer is a **draft, not a verdict**: someone who understands the biology still needs to check it, especially for rare or closely related cell types.
+
+## Your turn
+
+If you used a tool like this on your own data, how would you check whether the AI got it right? Which cell types in your tissue would you trust it least with? Reply by e-mail or in the comments.
+
+---
+
+**Original article:** Daw RH, … Grainger JR. CellTypeAI: cell annotation for scRNA-seq using local generative-AI. *Bioinformatics*, 2026. [doi:10.1093/bioinformatics/btag425](https://doi.org/10.1093/bioinformatics/btag425)

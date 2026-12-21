@@ -1,0 +1,82 @@
+---
+title: "A IA consegue dar nome às suas células? Um modelo local contra as ferramentas clássicas no scRNA-seq"
+description: "Uma nova ferramenta de código aberto pede a modelos de IA rodando no seu próprio computador que identifiquem os tipos celulares. Na maioria dos testes, ela superou as ferramentas padrão e um modelo comercial na nuvem."
+date: 2026-12-21
+categories: ["scRNA-seq", "Métodos"]
+destaque: true
+---
+
+[🇬🇧 Read in English](../../../posts/2026-12-celltypeai/index.qmd)
+
+::: {.callout-tip title="Em uma frase"}
+Modelos de linguagem de IA rodando no computador do próprio pesquisador, com uma "cola" de genes marcadores, identificaram tipos celulares em dados de célula única com mais acerto do que as ferramentas de costume, mas eles são lentos e ainda confundem parentes próximos do sistema imune.
+:::
+
+## Por que isso importa
+
+Um experimento de RNA-seq de célula única (scRNA-seq) mede quais genes estão ligados em milhares de células, uma por uma. Programas de computador conseguem separar essas células em grupos (clusters) parecidos entre si. Mas um cluster é só um número: alguém ainda precisa dizer *o que* ele é: uma célula T, um monócito, uma célula do fígado.
+
+Essa etapa, chamada **anotação celular**, costuma ser feita à mão. O pesquisador olha os genes que marcam cada cluster e compara com o que se conhece da literatura. É demorado, depende da experiência de quem faz, e dois especialistas podem discordar. Existem ferramentas automáticas, mas elas erram com frequência, principalmente em tecidos ou doenças para os quais não foram feitas.
+
+## O tipo de IA
+
+O estudo testa **grandes modelos de linguagem** (LLMs, na sigla em inglês), o mesmo tipo de IA que está por trás dos chatbots, como anotadores de células. Duas escolhas tornam essa ferramenta diferente:
+
+- **Ela roda localmente.** Os modelos rodam na máquina do próprio pesquisador (por meio de um programa gratuito chamado Ollama), e não na nuvem de uma empresa. Os dados dos pacientes nunca saem do laboratório, não há cobrança por uso, e o mesmo modelo pode ser usado de novo mais tarde, o que ajuda na reprodutibilidade.
+- **Ela consulta antes de responder.** A ferramenta usa uma técnica chamada **RAG** (geração aumentada por recuperação, na sigla em inglês): antes de responder, o modelo consulta um banco de genes marcadores conhecidos, que o usuário pode editar. É como deixar a IA consultar um livro de referência em vez de responder de memória.
+
+A ferramenta se chama **CellTypeAI**.
+
+## Como eles testaram
+
+Os autores deram os mesmos clusters para vários anotadores e compararam as respostas com rótulos feitos por especialistas humanos:
+
+- **Modelos de IA locais:** Phi4 (14 bilhões de parâmetros), Qwen3 (32 bilhões) e Qwen3 (235 bilhões).
+- **Um modelo de IA na nuvem:** o Gemini 2.5 Pro, do Google.
+- **Ferramentas clássicas:** ScType e CellTypist.
+
+Os dados vieram de várias fontes: um conjunto clássico de células imunes do sangue (PBMC3K), fígado, pulmão e intestino delgado do atlas Tabula Sapiens, e células do sangue de 2 pacientes com AVC sequenciadas pela própria equipe.
+
+Cada resposta valia pontos: 3 para acerto exato, 2 para a categoria ampla certa, 1 para uma linhagem relacionada, 0 para erro. Cada teste foi rodado três vezes e tirou-se a média.
+
+::: {.callout-note title="O que quer dizer '94% de acerto' aqui?"}
+Não quer dizer "94% das células identificadas corretamente". É a fração do máximo de pontos possível, somando todos os clusters. Uma resposta parcialmente certa (por exemplo, "célula T" em vez de "célula T CD8+") ainda ganha alguns pontos.
+:::
+
+## O que eles encontraram
+
+**Nas células do sangue (PBMC3K),** o maior modelo local, o Qwen3 235b, fez **94,4%**. O Gemini 2.5 Pro fez 86,6%, o CellTypist 70,8% e o ScType 54,2%.
+
+**Nos tecidos de órgãos,** o mesmo modelo liderou de novo: **87,0%** no fígado, **87,9%** no pulmão e **83,3%** no intestino delgado, o melhor resultado entre todos os métodos testados.
+
+**No sangue dos pacientes com AVC,** uma surpresa: o *menor* modelo, o Phi4, ficou em primeiro (89,6%), logo à frente do Qwen3 235b (88,9%), do Gemini (84,0%) e do ScType (79,2%). Maior nem sempre é melhor.
+
+**A cola faz diferença.** Quando os autores desligaram o banco de marcadores (teste feito no fígado), o acerto caiu de 10 a 15 pontos percentuais.
+
+## Onde ela tropeça
+
+- **Parentes próximos.** A maioria dos erros aconteceu entre linhagens celulares aparentadas. As células T gama-delta foram um problema constante: o Phi4 as chamou de células T CD8+.
+- **Específica demais.** Quando o rótulo do especialista era amplo ("célula T"), a IA muitas vezes dava um subtipo preciso. Em geral é a família certa, mas é um palpite além do que os especialistas escreveram.
+- **Lenta.** O CellTypeAI foi o método mais lento: até 8 minutos por pergunta nos dados do PBMC3K, num computador da Apple. O modelo funcionou melhor quando recebeu mais de 100 genes por cluster.
+
+## O que não dá para concluir
+
+- **A IA pode ter visto as respostas.** Os conjuntos de dados públicos usados aqui são famosos e podem ter feito parte do treinamento dos modelos, o que pode fazer as notas parecerem melhores do que seriam com dados novos.
+- **A "verdade" é humana.** Os rótulos de referência foram feitos por especialistas, e o sistema de pontuação envolve decisões de julgamento.
+- **Teste pequeno com dados reais.** O conjunto de dados próprio, de AVC, veio de apenas 2 pacientes.
+- **Um só tipo de computador.** As velocidades foram medidas em equipamentos da Apple; outras configurações (como placas de vídeo NVIDIA) podem ser diferentes. Versões menores e comprimidas ("quantizadas") dos modelos, que rodariam em computadores mais fracos, não foram testadas.
+- **O livro de referência está incompleto.** O banco de marcadores não cobre todos os tipos celulares.
+
+## Por que isso importa
+
+A anotação é uma das etapas mais demoradas e subjetivas da análise de célula única. Uma ferramenta que roda localmente, não custa nada por uso e mantém os dados dos pacientes dentro da instituição pode levar uma boa anotação a laboratórios sem grandes orçamentos ou equipes de bioinformática. E como o banco de marcadores pode ser editado, especialistas podem melhorá-lo com o tempo.
+
+Mas a resposta da IA é um **rascunho, não um veredito**: alguém que entende a biologia ainda precisa conferir, principalmente no caso de tipos celulares raros ou muito parecidos.
+
+## Sua vez
+
+Se você usasse uma ferramenta assim nos seus próprios dados, como verificaria se a IA acertou? Em quais tipos celulares do seu tecido você confiaria menos nela? Responda por e-mail ou nos comentários.
+
+---
+
+**Artigo original:** Daw RH, … Grainger JR. CellTypeAI: cell annotation for scRNA-seq using local generative-AI. *Bioinformatics*, 2026. [doi:10.1093/bioinformatics/btag425](https://doi.org/10.1093/bioinformatics/btag425)

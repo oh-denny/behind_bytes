@@ -3,7 +3,6 @@ title: "Antibodies against the calcium sensor: what do they have to do with the 
 description: "A German study measured autoantibodies against the receptor that senses calcium in kidney patients and tested, in the lab, what they do to blood vessel cells."
 date: 2026-12-21
 categories: ["Immunology", "Autoantibodies"]
-destaque: true
 aliases:
   - /en/posts/2026-12-casr-autoantibodies/index.html
 ---
