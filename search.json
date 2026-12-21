@@ -2,14 +2,14 @@
   {
     "objectID": "en/about.html",
     "href": "en/about.html",
-    "title": "About RNA.",
+    "title": "About RNA bytes",
     "section": "",
-    "text": "RNA. discusses bioinformatics findings applied to immunology and infectious diseases, with a focus on scRNA-seq.\nNobody here just runs the code. Every post walks through three steps:"
+    "text": "RNA bytes discusses bioinformatics findings applied to immunology and infectious diseases, with a focus on scRNA-seq.\nNobody here just runs the code. Every post walks through three steps:"
   },
   {
     "objectID": "en/about.html#who-writes-it",
     "href": "en/about.html#who-writes-it",
-    "title": "About RNA.",
+    "title": "About RNA bytes",
     "section": "Who writes it",
     "text": "Who writes it\n[YOUR NAME] is a bioinformatician with a PhD in bioinformatics. [Add your background, research lines and contact.]"
   },
@@ -74,7 +74,7 @@
     "href": "en/posts/2026-12-p-valor/index.html#the-data",
     "title": "What p < 0.05 doesn’t tell you about your cells",
     "section": "The data",
-    "text": "The data\nHere the data is simulated on purpose, so we know the truth. We generate two groups of 5 samples with no real difference between them and repeat the experiment 10,000 times.\n\n\nCode\nset.seed(42)\np &lt;- replicate(10000, {\n  control  &lt;- rnorm(5, mean = 10, sd = 2)\n  infected &lt;- rnorm(5, mean = 10, sd = 2)   # same mean: no real effect\n  t.test(control, infected, var.equal = TRUE)$p.value\n})\n\npar(bg = \"#0A0E13\", fg = \"#C9D3DD\", col.axis = \"#C9D3DD\", col.lab = \"#C9D3DD\", col.main = \"#E9EEF3\")\nhist(p, breaks = 20, col = \"#3DD9C1\", border = \"#0A0E13\",\n     main = \"\", xlab = \"p-value\", ylab = \"Number of experiments\")\nabline(v = 0.05, col = \"#FF7A66\", lwd = 2, lty = 2)\n\nmean(p &lt; 0.05)\n\n\n[1] 0.0467\n\n\n\n\n\n\n\n\nFigure 1: Distribution of p-values when there is no real difference between groups."
+    "text": "The data\nHere the data is simulated on purpose, so we know the truth. We generate two groups of 5 samples with no real difference between them and repeat the experiment 10,000 times.\n\n\nCode\nset.seed(42)\np &lt;- replicate(10000, {\n  control  &lt;- rnorm(5, mean = 10, sd = 2)\n  infected &lt;- rnorm(5, mean = 10, sd = 2)   # same mean: no real effect\n  t.test(control, infected, var.equal = TRUE)$p.value\n})\n\npar(bg = \"white\", fg = \"#334155\", col.axis = \"#334155\", col.lab = \"#334155\")\nhist(p, breaks = 20, col = \"#0E8C7C\", border = \"white\",\n     main = \"\", xlab = \"p-value\", ylab = \"Number of experiments\")\nabline(v = 0.05, col = \"#D9472F\", lwd = 2, lty = 2)\n\nmean(p &lt; 0.05)\n\n\n[1] 0.0467\n\n\n\n\n\n\n\n\nFigure 1: Distribution of p-values when there is no real difference between groups."
   },
   {
     "objectID": "en/posts/2026-12-p-valor/index.html#the-statistics",
@@ -100,14 +100,14 @@
   {
     "objectID": "sobre.html",
     "href": "sobre.html",
-    "title": "Sobre o RNA.",
+    "title": "Sobre o RNA bytes",
     "section": "",
-    "text": "O RNA. discute achados de bioinformática aplicada à imunologia e às doenças infecciosas, com foco em scRNA-seq.\nAqui ninguém só roda o código. Cada post percorre três passos:"
+    "text": "O RNA bytes discute achados de bioinformática aplicada à imunologia e às doenças infecciosas, com foco em scRNA-seq.\nAqui ninguém só roda o código. Cada post percorre três passos:"
   },
   {
     "objectID": "sobre.html#quem-escreve",
     "href": "sobre.html#quem-escreve",
-    "title": "Sobre o RNA.",
+    "title": "Sobre o RNA bytes",
     "section": "Quem escreve",
     "text": "Quem escreve\n[SEU NOME] é bioinformata, doutor em bioinformática. [Complete com sua trajetória, linhas de pesquisa e contato.]"
   },
@@ -172,7 +172,7 @@
     "href": "posts/2026-12-p-valor/index.html#o-dado",
     "title": "O que o p < 0,05 não diz sobre a sua célula",
     "section": "O dado",
-    "text": "O dado\nAqui o dado é simulado de propósito: assim sabemos a verdade. Vamos gerar dois grupos de 5 amostras sem nenhuma diferença real entre eles e repetir o experimento 10 000 vezes.\n\n\nCódigo\nset.seed(42)\np &lt;- replicate(10000, {\n  controle  &lt;- rnorm(5, mean = 10, sd = 2)\n  infectado &lt;- rnorm(5, mean = 10, sd = 2)   # mesma média: nenhum efeito real\n  t.test(controle, infectado, var.equal = TRUE)$p.value\n})\n\npar(bg = \"#0A0E13\", fg = \"#C9D3DD\", col.axis = \"#C9D3DD\", col.lab = \"#C9D3DD\", col.main = \"#E9EEF3\")\nhist(p, breaks = 20, col = \"#3DD9C1\", border = \"#0A0E13\",\n     main = \"\", xlab = \"p-valor\", ylab = \"Número de experimentos\")\nabline(v = 0.05, col = \"#FF7A66\", lwd = 2, lty = 2)\n\nmean(p &lt; 0.05)\n\n\n[1] 0.0467\n\n\n\n\n\n\n\n\nFigura 1: Distribuição dos p-valores quando não existe diferença real entre os grupos."
+    "text": "O dado\nAqui o dado é simulado de propósito: assim sabemos a verdade. Vamos gerar dois grupos de 5 amostras sem nenhuma diferença real entre eles e repetir o experimento 10 000 vezes.\n\n\nCódigo\nset.seed(42)\np &lt;- replicate(10000, {\n  controle  &lt;- rnorm(5, mean = 10, sd = 2)\n  infectado &lt;- rnorm(5, mean = 10, sd = 2)   # mesma média: nenhum efeito real\n  t.test(controle, infectado, var.equal = TRUE)$p.value\n})\n\npar(bg = \"white\", fg = \"#334155\", col.axis = \"#334155\", col.lab = \"#334155\")\nhist(p, breaks = 20, col = \"#0E8C7C\", border = \"white\",\n     main = \"\", xlab = \"p-valor\", ylab = \"Número de experimentos\")\nabline(v = 0.05, col = \"#D9472F\", lwd = 2, lty = 2)\n\nmean(p &lt; 0.05)\n\n\n[1] 0.0467\n\n\n\n\n\n\n\n\nFigura 1: Distribuição dos p-valores quando não existe diferença real entre os grupos."
   },
   {
     "objectID": "posts/2026-12-p-valor/index.html#a-estatística",
@@ -240,16 +240,16 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "RNA.",
+    "title": "RNA bytes",
     "section": "",
-    "text": "scRNA-seq\n\nDoenças infecciosas\n\n\n\n\nNem toda célula alterada na lesão está infectada. Como separar, no scRNA-seq, o efeito direto do parasita da resposta do tecido ao redor.\n\n\n\n\n\n\n20 de dez. de 2026\n\n\n\n\n\nNenhum item correspondente"
+    "text": "scRNA-seq\n\n\nNem toda célula alterada na lesão está infectada. Como separar, no scRNA-seq, o efeito direto do parasita da resposta do tecido ao redor.\n\n20 de dezembro de 2026\n\n\nNenhum item correspondente"
   },
   {
-    "objectID": "index.html#um-achado-por-semana-dissecado",
-    "href": "index.html#um-achado-por-semana-dissecado",
-    "title": "RNA.",
-    "section": "Um achado por semana, dissecado",
-    "text": "Um achado por semana, dissecado\nO dado, a estatística e a interpretação imunológica, direto no seu e-mail.\n\n\n Quero receber"
+    "objectID": "index.html#rna-bytes-no-seu-e-mail",
+    "href": "index.html#rna-bytes-no-seu-e-mail",
+    "title": "RNA bytes",
+    "section": "RNA bytes no seu e-mail",
+    "text": "RNA bytes no seu e-mail\nUm achado por semana, dissecado: o dado, a estatística e a interpretação imunológica.\n\n\n Quero receber"
   },
   {
     "objectID": "en/posts/2026-12-anotar-clusters/index.html",
@@ -296,15 +296,15 @@
   {
     "objectID": "en/index.html",
     "href": "en/index.html",
-    "title": "RNA.",
+    "title": "RNA bytes",
     "section": "",
-    "text": "scRNA-seq\n\nInfectious diseases\n\n\n\n\nNot every altered cell in the lesion is infected. How to tell, in scRNA-seq, the parasite’s direct effect from the surrounding tissue’s response.\n\n\n\n\n\n\nDec 20, 2026\n\n\n\n\n\nNo matching items"
+    "text": "scRNA-seq\n\n\nNot every altered cell in the lesion is infected. How to tell, in scRNA-seq, the parasite’s direct effect from the surrounding tissue’s response.\n\nDec 20, 2026\n\n\nNo matching items"
   },
   {
-    "objectID": "en/index.html#one-finding-a-week-dissected",
-    "href": "en/index.html#one-finding-a-week-dissected",
-    "title": "RNA.",
-    "section": "One finding a week, dissected",
-    "text": "One finding a week, dissected\nThe data, the statistics and the immunological reading, straight to your inbox.\n\n\n Sign me up"
+    "objectID": "en/index.html#rna-bytes-in-your-inbox",
+    "href": "en/index.html#rna-bytes-in-your-inbox",
+    "title": "RNA bytes",
+    "section": "RNA bytes in your inbox",
+    "text": "RNA bytes in your inbox\nOne finding a week, dissected: the data, the statistics and the immunological reading.\n\n\n Sign me up"
   }
 ]

@@ -5,17 +5,18 @@
       xmlns:dc="http://purl.org/dc/elements/1.1/" 
       version="2.0">
 <channel>
-<title>RNA.</title>
-<link>https://oh-denny.github.io/behind_bytes/</link>
-<atom:link href="https://oh-denny.github.io/behind_bytes/index.xml" rel="self" type="application/rss+xml"/>
-<description>Bioinformática aplicada à imunologia e às doenças infecciosas.</description>
+<title>RNA bytes</title>
+<link>https://oh-denny.github.io/rna-bytes/</link>
+<atom:link href="https://oh-denny.github.io/rna-bytes/index.xml" rel="self" type="application/rss+xml"/>
+<description>Notícias e análises de bioinformática aplicada à imunologia e às doenças infecciosas.</description>
 <generator>quarto-1.11.10</generator>
 <lastBuildDate>Sun, 20 Dec 2026 03:00:00 GMT</lastBuildDate>
 <item>
   <title>O que as células bystander revelam sobre a infecção por Leishmania</title>
   <dc:creator>[SEU NOME]</dc:creator>
-  <link>https://oh-denny.github.io/behind_bytes/posts/2026-12-celulas-bystander/</link>
+  <link>https://oh-denny.github.io/rna-bytes/posts/2026-12-celulas-bystander/</link>
   <description><![CDATA[ 
+
 
 
 
@@ -63,15 +64,16 @@
  ]]></description>
   <category>scRNA-seq</category>
   <category>Doenças infecciosas</category>
-  <guid>https://oh-denny.github.io/behind_bytes/posts/2026-12-celulas-bystander/</guid>
+  <guid>https://oh-denny.github.io/rna-bytes/posts/2026-12-celulas-bystander/</guid>
   <pubDate>Sun, 20 Dec 2026 03:00:00 GMT</pubDate>
-  <media:content url="https://oh-denny.github.io/behind_bytes/posts/2026-12-celulas-bystander/capa.svg" medium="image" type="image/svg+xml"/>
+  <media:content url="https://oh-denny.github.io/rna-bytes/posts/2026-12-celulas-bystander/capa.svg" medium="image" type="image/svg+xml"/>
 </item>
 <item>
   <title>O que o p &lt; 0,05 não diz sobre a sua célula</title>
   <dc:creator>[SEU NOME]</dc:creator>
-  <link>https://oh-denny.github.io/behind_bytes/posts/2026-12-p-valor/</link>
+  <link>https://oh-denny.github.io/rna-bytes/posts/2026-12-p-valor/</link>
   <description><![CDATA[ 
+
 
 
 
@@ -147,23 +149,19 @@ font-style: inherit;">par</span>(<span class="at" style="color: #657422;
 background-color: null;
 font-style: inherit;">bg =</span> <span class="st" style="color: #20794D;
 background-color: null;
-font-style: inherit;">"#0A0E13"</span>, <span class="at" style="color: #657422;
+font-style: inherit;">"white"</span>, <span class="at" style="color: #657422;
 background-color: null;
 font-style: inherit;">fg =</span> <span class="st" style="color: #20794D;
 background-color: null;
-font-style: inherit;">"#C9D3DD"</span>, <span class="at" style="color: #657422;
+font-style: inherit;">"#334155"</span>, <span class="at" style="color: #657422;
 background-color: null;
 font-style: inherit;">col.axis =</span> <span class="st" style="color: #20794D;
 background-color: null;
-font-style: inherit;">"#C9D3DD"</span>, <span class="at" style="color: #657422;
+font-style: inherit;">"#334155"</span>, <span class="at" style="color: #657422;
 background-color: null;
 font-style: inherit;">col.lab =</span> <span class="st" style="color: #20794D;
 background-color: null;
-font-style: inherit;">"#C9D3DD"</span>, <span class="at" style="color: #657422;
-background-color: null;
-font-style: inherit;">col.main =</span> <span class="st" style="color: #20794D;
-background-color: null;
-font-style: inherit;">"#E9EEF3"</span>)</span>
+font-style: inherit;">"#334155"</span>)</span>
 <span id="cb1-9"><span class="fu" style="color: #4758AB;
 background-color: null;
 font-style: inherit;">hist</span>(p, <span class="at" style="color: #657422;
@@ -174,11 +172,11 @@ font-style: inherit;">20</span>, <span class="at" style="color: #657422;
 background-color: null;
 font-style: inherit;">col =</span> <span class="st" style="color: #20794D;
 background-color: null;
-font-style: inherit;">"#3DD9C1"</span>, <span class="at" style="color: #657422;
+font-style: inherit;">"#0E8C7C"</span>, <span class="at" style="color: #657422;
 background-color: null;
 font-style: inherit;">border =</span> <span class="st" style="color: #20794D;
 background-color: null;
-font-style: inherit;">"#0A0E13"</span>,</span>
+font-style: inherit;">"white"</span>,</span>
 <span id="cb1-10">     <span class="at" style="color: #657422;
 background-color: null;
 font-style: inherit;">main =</span> <span class="st" style="color: #20794D;
@@ -202,7 +200,7 @@ font-style: inherit;">0.05</span>, <span class="at" style="color: #657422;
 background-color: null;
 font-style: inherit;">col =</span> <span class="st" style="color: #20794D;
 background-color: null;
-font-style: inherit;">"#FF7A66"</span>, <span class="at" style="color: #657422;
+font-style: inherit;">"#D9472F"</span>, <span class="at" style="color: #657422;
 background-color: null;
 font-style: inherit;">lwd =</span> <span class="dv" style="color: #AD0000;
 background-color: null;
@@ -227,7 +225,7 @@ font-style: inherit;">0.05</span>)</span></code></pre></div></div>
 <div id="fig-nulo" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-nulo-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="https://oh-denny.github.io/behind_bytes/posts/2026-12-p-valor/index_files/figure-html/fig-nulo-1.svg" class="img-fluid figure-img">
+<img src="https://oh-denny.github.io/rna-bytes/posts/2026-12-p-valor/index_files/figure-html/fig-nulo-1.svg" class="img-fluid figure-img">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-nulo-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 Figura&nbsp;1: Distribuição dos p-valores quando não existe diferença real entre os grupos.
@@ -256,15 +254,16 @@ Figura&nbsp;1: Distribuição dos p-valores quando não existe diferença real e
  ]]></description>
   <category>Estatística</category>
   <category>Métodos</category>
-  <guid>https://oh-denny.github.io/behind_bytes/posts/2026-12-p-valor/</guid>
+  <guid>https://oh-denny.github.io/rna-bytes/posts/2026-12-p-valor/</guid>
   <pubDate>Sat, 19 Dec 2026 03:00:00 GMT</pubDate>
-  <media:content url="https://oh-denny.github.io/behind_bytes/posts/2026-12-p-valor/capa.svg" medium="image" type="image/svg+xml"/>
+  <media:content url="https://oh-denny.github.io/rna-bytes/posts/2026-12-p-valor/capa.svg" medium="image" type="image/svg+xml"/>
 </item>
 <item>
   <title>Anotar clusters não é dar nome a cores</title>
   <dc:creator>[SEU NOME]</dc:creator>
-  <link>https://oh-denny.github.io/behind_bytes/posts/2026-12-anotar-clusters/</link>
+  <link>https://oh-denny.github.io/rna-bytes/posts/2026-12-anotar-clusters/</link>
   <description><![CDATA[ 
+
 
 
 
@@ -312,9 +311,9 @@ Figura&nbsp;1: Distribuição dos p-valores quando não existe diferença real e
  ]]></description>
   <category>scRNA-seq</category>
   <category>Métodos</category>
-  <guid>https://oh-denny.github.io/behind_bytes/posts/2026-12-anotar-clusters/</guid>
+  <guid>https://oh-denny.github.io/rna-bytes/posts/2026-12-anotar-clusters/</guid>
   <pubDate>Fri, 18 Dec 2026 03:00:00 GMT</pubDate>
-  <media:content url="https://oh-denny.github.io/behind_bytes/posts/2026-12-anotar-clusters/capa.svg" medium="image" type="image/svg+xml"/>
+  <media:content url="https://oh-denny.github.io/rna-bytes/posts/2026-12-anotar-clusters/capa.svg" medium="image" type="image/svg+xml"/>
 </item>
 </channel>
 </rss>

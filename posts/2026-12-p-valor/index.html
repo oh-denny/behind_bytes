@@ -9,7 +9,7 @@
 <meta name="author" content="[SEU NOME]">
 <meta name="description" content="Uma simulação de dois minutos para entender o que o p-valor mede, e por que testar milhares de genes muda tudo.">
 
-<title>O que o p &lt; 0,05 não diz sobre a sua célula – RNA.</title>
+<title>O que o p &lt; 0,05 não diz sobre a sua célula – RNA bytes</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -73,7 +73,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <script src="../../site_libs/quarto-search/fuse.min.js"></script>
 <script src="../../site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="../../">
-<link href="../../logo.svg" rel="icon" type="image/svg+xml">
+<link href="../../favicon.svg" rel="icon" type="image/svg+xml">
 <script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="../../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
@@ -81,23 +81,22 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-dark-382df9adf107fe6668702790303c0090.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-1ade7394336d1331d49f32fb095297b4.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-f8767bf66f97df0410eda212265f18ed.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="dark">
+<link href="../../site_libs/bootstrap/bootstrap-afb58bed23b81f48a6fb0acaf11119a3.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
   "collapse-after": 3,
   "panel-placement": "end",
-  "type": "overlay",
+  "type": "textbox",
   "limit": 50,
   "keyboard-shortcut": [
     "f",
     "/",
     "s"
   ],
-  "show-item-context": false,
   "language": {
     "search-no-results-text": "Nenhum resultado",
     "search-matching-documents-text": "documentos correspondentes",
@@ -112,24 +111,41 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     "search-label": "Procurar"
   }
 }</script>
+<style>
+
+      .quarto-title-block .quarto-title-banner h1,
+      .quarto-title-block .quarto-title-banner h2,
+      .quarto-title-block .quarto-title-banner h3,
+      .quarto-title-block .quarto-title-banner h4,
+      .quarto-title-block .quarto-title-banner h5,
+      .quarto-title-block .quarto-title-banner h6
+      {
+        color: #FFFFFF;
+      }
+
+      .quarto-title-block .quarto-title-banner {
+        color: #FFFFFF;
+background: #0B1430;
+      }
+</style>
 
 
-<meta property="og:title" content="O que o p < 0,05 não diz sobre a sua célula – RNA.">
+<meta property="og:title" content="O que o p < 0,05 não diz sobre a sua célula – RNA bytes">
 <meta property="og:description" content="Uma simulação de dois minutos para entender o que o p-valor mede, e por que testar milhares de genes muda tudo.">
-<meta property="og:image" content="https://oh-denny.github.io/behind_bytes/posts/2026-12-p-valor/capa.svg">
-<meta property="og:site_name" content="RNA.">
+<meta property="og:image" content="https://oh-denny.github.io/rna-bytes/posts/2026-12-p-valor/capa.svg">
+<meta property="og:site_name" content="RNA bytes">
 </head>
 
 <body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Saltar para o conteúdo principal</a>
 
 <div id="quarto-search-results"></div>
-  <header id="quarto-header" class="headroom fixed-top">
+  <header id="quarto-header" class="headroom fixed-top quarto-banner">
     <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Sítio">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a href="../../index.html" class="navbar-brand navbar-brand-logo">
-    <img src="../../logo.svg" alt="" class="navbar-logo light-content">
-    <img src="../../logo.svg" alt="" class="navbar-logo dark-content">
+    <img src="../../logo.svg" alt="RNA bytes" class="navbar-logo light-content">
+    <img src="../../logo.svg" alt="RNA bytes" class="navbar-logo dark-content">
     </a>
   </div>
           <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Alternar de navegação" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
@@ -139,23 +155,23 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
             <ul class="navbar-nav navbar-nav-scroll me-auto">
   <li class="nav-item">
     <a class="nav-link" href="../../index.html"> 
-<span class="menu-text">Notícias</span></a>
+<span class="menu-text">NOTÍCIAS</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="../../index.html#category=scRNA-seq"> 
-<span class="menu-text">scRNA-seq</span></a>
+<span class="menu-text">SCRNA-SEQ</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="../../index.html#category=Doenças infecciosas"> 
-<span class="menu-text">Doenças infecciosas</span></a>
+<span class="menu-text">DOENÇAS INFECCIOSAS</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="../../index.html#category=Métodos"> 
-<span class="menu-text">Métodos</span></a>
+<span class="menu-text">MÉTODOS</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="../../sobre.html"> 
-<span class="menu-text">Sobre</span></a>
+<span class="menu-text">SOBRE</span></a>
   </li>  
 </ul>
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
@@ -167,11 +183,6 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     <a class="nav-link" href="../../en/index.html"> 
 <span class="menu-text">EN</span></a>
   </li>  
-  <li class="nav-item compact">
-    <a class="nav-link" href="../../index.xml"> <i class="bi bi-rss" role="img">
-</i> 
-<span class="menu-text"></span></a>
-  </li>  
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
@@ -181,12 +192,49 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     </nav>
 </header>
 <!-- content -->
-<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<header id="title-block-header" class="quarto-title-block default page-columns page-full">
+  <div class="quarto-title-banner page-columns page-full">
+    <div class="quarto-title column-body">
+      <h1 class="title">O que o p &lt; 0,05 não diz sobre a sua célula</h1>
+                  <div>
+        <div class="description">
+          Uma simulação de dois minutos para entender o que o p-valor mede, e por que testar milhares de genes muda tudo.
+        </div>
+      </div>
+                          <div class="quarto-categories">
+                <div class="quarto-category">Estatística</div>
+                <div class="quarto-category">Métodos</div>
+              </div>
+                  </div>
+  </div>
+    
+  
+  <div class="quarto-title-meta">
+
+      <div>
+      <div class="quarto-title-meta-heading">Autor</div>
+      <div class="quarto-title-meta-contents">
+               <p>[SEU NOME] </p>
+            </div>
+    </div>
+      
+      <div>
+      <div class="quarto-title-meta-heading">Data de Publicação</div>
+      <div class="quarto-title-meta-contents">
+        <p class="date">19 de dezembro de 2026</p>
+      </div>
+    </div>
+    
+      
+    </div>
+    
+  
+  </header><div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
         <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
-    <h2 id="toc-title">Neste post</h2>
+    <h2 id="toc-title">Nesta matéria</h2>
    
   <ul>
   <li><a href="#a-pergunta" id="toc-a-pergunta" class="nav-link active" data-scroll-target="#a-pergunta">A pergunta</a></li>
@@ -198,46 +246,10 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </nav>
     </div>
 <!-- main -->
-<main class="content" id="quarto-document-content" tabindex="-1">
-
-<header id="title-block-header" class="quarto-title-block default">
-<div class="quarto-title">
-<h1 class="title">O que o p &lt; 0,05 não diz sobre a sua célula</h1>
-  <div class="quarto-categories">
-    <div class="quarto-category">Estatística</div>
-    <div class="quarto-category">Métodos</div>
-  </div>
-  </div>
-
-<div>
-  <div class="description">
-    Uma simulação de dois minutos para entender o que o p-valor mede, e por que testar milhares de genes muda tudo.
-  </div>
-</div>
+<main class="content quarto-banner-title-block" id="quarto-document-content" tabindex="-1">
 
 
-<div class="quarto-title-meta">
 
-    <div>
-    <div class="quarto-title-meta-heading">Autor</div>
-    <div class="quarto-title-meta-contents">
-             <p>[SEU NOME] </p>
-          </div>
-  </div>
-    
-    <div>
-    <div class="quarto-title-meta-heading">Data de Publicação</div>
-    <div class="quarto-title-meta-contents">
-      <p class="date">19 de dezembro de 2026</p>
-    </div>
-  </div>
-  
-    
-  </div>
-  
-
-
-</header>
 
 
 <section id="a-pergunta" class="level2">
@@ -257,10 +269,10 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>  <span class="fu">t.test</span>(controle, infectado, <span class="at">var.equal =</span> <span class="cn">TRUE</span>)<span class="sc">$</span>p.value</span>
 <span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a>})</span>
 <span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a><span class="fu">par</span>(<span class="at">bg =</span> <span class="st">"#0A0E13"</span>, <span class="at">fg =</span> <span class="st">"#C9D3DD"</span>, <span class="at">col.axis =</span> <span class="st">"#C9D3DD"</span>, <span class="at">col.lab =</span> <span class="st">"#C9D3DD"</span>, <span class="at">col.main =</span> <span class="st">"#E9EEF3"</span>)</span>
-<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a><span class="fu">hist</span>(p, <span class="at">breaks =</span> <span class="dv">20</span>, <span class="at">col =</span> <span class="st">"#3DD9C1"</span>, <span class="at">border =</span> <span class="st">"#0A0E13"</span>,</span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a><span class="fu">par</span>(<span class="at">bg =</span> <span class="st">"white"</span>, <span class="at">fg =</span> <span class="st">"#334155"</span>, <span class="at">col.axis =</span> <span class="st">"#334155"</span>, <span class="at">col.lab =</span> <span class="st">"#334155"</span>)</span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a><span class="fu">hist</span>(p, <span class="at">breaks =</span> <span class="dv">20</span>, <span class="at">col =</span> <span class="st">"#0E8C7C"</span>, <span class="at">border =</span> <span class="st">"white"</span>,</span>
 <span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a>     <span class="at">main =</span> <span class="st">""</span>, <span class="at">xlab =</span> <span class="st">"p-valor"</span>, <span class="at">ylab =</span> <span class="st">"Número de experimentos"</span>)</span>
-<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a><span class="fu">abline</span>(<span class="at">v =</span> <span class="fl">0.05</span>, <span class="at">col =</span> <span class="st">"#FF7A66"</span>, <span class="at">lwd =</span> <span class="dv">2</span>, <span class="at">lty =</span> <span class="dv">2</span>)</span>
+<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a><span class="fu">abline</span>(<span class="at">v =</span> <span class="fl">0.05</span>, <span class="at">col =</span> <span class="st">"#D9472F"</span>, <span class="at">lwd =</span> <span class="dv">2</span>, <span class="at">lty =</span> <span class="dv">2</span>)</span>
 <span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a><span class="fu">mean</span>(p <span class="sc">&lt;</span> <span class="fl">0.05</span>)</span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
@@ -371,7 +383,7 @@ Figura&nbsp;1: Distribuição dos p-valores quando não existe diferença real e
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("https:\/\/oh-denny\.github\.io\/behind_bytes");
+        var filterRegex = new RegExp("https:\/\/oh-denny\.github\.io\/rna-bytes");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
@@ -778,13 +790,13 @@ Figura&nbsp;1: Distribuição dos p-valores quando não existe diferença real e
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>© 2026 RNA. — Bioinformática aplicada à imunologia e às doenças infecciosas.</p>
+<p><strong>RNA bytes</strong> — bioinformática aplicada à imunologia e às doenças infecciosas, para quem quer entender o dado e não só rodar o código.</p>
 </div>   
     <div class="nav-footer-center">
       &nbsp;
     </div>
     <div class="nav-footer-right">
-<p>Feito com <a href="https://quarto.org">Quarto</a></p>
+<p>© 2026 RNA bytes · <a href="../../index.xml">RSS</a></p>
 </div>
   </div>
 </footer>
