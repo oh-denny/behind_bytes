@@ -3,7 +3,6 @@ title: "Can AI name your cells? A local chatbot takes on the classic tools in si
 description: "A new open-source tool asks AI models running on your own computer to label cell types. In most tests, it beat the standard tools and a commercial cloud model."
 date: 2026-12-21
 categories: ["scRNA-seq", "Methods"]
-destaque: true
 ---
 
 [🇧🇷 Leia em português](../../pt/posts/2026-12-celltypeai/index.qmd)

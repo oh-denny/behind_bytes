@@ -3,7 +3,6 @@ title: "A IA consegue dar nome às suas células? Um modelo local contra as ferr
 description: "Uma nova ferramenta de código aberto pede a modelos de IA rodando no seu próprio computador que identifiquem os tipos celulares. Na maioria dos testes, ela superou as ferramentas padrão e um modelo comercial na nuvem."
 date: 2026-12-21
 categories: ["scRNA-seq", "Métodos"]
-destaque: true
 ---
 
 [🇬🇧 Read in English](../../../posts/2026-12-celltypeai/index.qmd)

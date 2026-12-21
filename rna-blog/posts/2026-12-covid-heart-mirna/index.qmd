@@ -1,0 +1,72 @@
+---
+title: "How SARS-CoV-2 rewires the heart: tiny RNAs behind inflammation, scarring and weaker beats"
+description: "Behind the paper: we combined hearts from COVID-19 patients, public gene-expression data and blood tests to map the microRNAs that may steer heart damage in COVID-19."
+date: 2026-12-21
+categories: ["Infectious diseases", "Transcriptomics"]
+destaque: true
+---
+
+[🇧🇷 Leia em português](../../pt/posts/2026-12-covid-heart-mirna/index.qmd)
+
+::: {.callout-important title="Behind the paper"}
+oh-denny is a co-author of this study. This post explains our own work in plain language. Read it with that in mind, and check the original article linked at the end.
+:::
+
+::: {.callout-tip title="In one sentence"}
+In COVID-19, the virus can push heart muscle cells toward inflammation, scarring and weaker contraction, and a small set of microRNAs (tiny RNAs that turn genes down) seems to help steer that shift.
+:::
+
+## Why study this
+
+COVID-19 is not only a lung disease. Many patients develop heart problems: inflammation of the heart muscle, rhythm problems and lasting damage. But *how* the virus disturbs heart cells at the molecular level was still poorly understood.
+
+We focused on **microRNAs** (miRNAs). They are very short pieces of RNA that do not make proteins. Instead, they act like dimmer switches: each one can turn down dozens of genes at once. That makes them good candidates for "master regulators", and possibly for blood tests or treatments.
+
+## How we studied it
+
+The study combines three kinds of evidence, each answering a different question:
+
+**1. What does the damaged heart look like?** We examined heart tissue from **29 people who died of COVID-19** in Brazil during the first wave of the pandemic (2020).
+
+**2. Which genes change when heart cells are infected?** We pooled **four public datasets** from the GEO database, in which heart muscle cells (cardiomyocytes) were infected with SARS-CoV-2 in the lab: 42 infected and 36 uninfected samples in total. Then we asked which genes went up or down at least twofold, with a correction for testing thousands of genes at once.
+
+**3. Which microRNAs could be controlling those genes, and do they show up in patients?** We searched a database of experimentally confirmed miRNA–gene interactions (miRTarBase) and then measured hundreds of miRNAs in blood from healthy people, COVID-19 patients outside the ICU and patients in the ICU.
+
+## What we found
+
+**In the hearts:** dead heart muscle cells surrounded by immune cells, swelling around the cell nuclei and scar tissue (fibrosis) between the muscle fibres.
+
+**In the infected cells:** more than 800 genes changed. The picture was consistent:
+
+- **Inflammation switched on:** interferon and interleukin signalling, and sensors that detect viral RNA.
+- **Scarring genes up:** collagens and other genes that build and stiffen the tissue around cells (such as COL1A1, TGFB2, LOX and POSTN).
+- **Contraction genes down:** genes that make the heart muscle contract and handle calcium were reduced.
+- **Clotting signals up:** platelet activation and fibrin formation.
+
+**The microRNA layer:** the database pointed to 331 miRNAs that could regulate these genes. Some stood out as hubs: the **miR-29 family** (linked to scarring), **miR-145** (inflammation) and **miR-199a** (heart muscle).
+
+**In patients' blood:** of 34 predicted miRNAs we could measure, **11 (about one in three)** were significantly altered in COVID-19 patients. **miR-29a** was lower, which fits with more scarring, since miR-29 normally holds collagen genes in check. **miR-199a** was reduced in patients both inside and outside the ICU.
+
+::: {.callout-note title="Why a lower microRNA can mean more damage"}
+miR-29 acts as a brake on collagen genes. If there is less of it, the brake is weaker, and the genes that build scar tissue can run more freely. That is a hypothesis this kind of data supports, not something it proves.
+:::
+
+## What we can't conclude
+
+- **Small validation group:** only 4 people per group in the blood tests.
+- **No comparison hearts:** we did not have heart tissue from people without COVID-19 to compare.
+- **Lab cells, not hearts:** the gene data came from cells infected in a dish, which do not capture everything a real heart goes through.
+- **Predicted, not proven links:** the miRNA–gene connections come from a database. We did not show that these miRNAs directly cause the changes in COVID-19 hearts, and we did not measure the proteins.
+- **Post-mortem tissue** can have degraded RNA.
+
+## The big picture
+
+The study puts together a map: the virus triggers inflammation, scarring and weaker contraction in heart cells, and a handful of microRNAs sit at the crossroads of these processes. Because microRNAs circulate in the blood, some of them could one day help flag patients at risk of heart damage, or even become targets for RNA-based treatments. But that will need larger studies and direct experiments.
+
+## Your turn
+
+The gene-expression data are public: GSE150392, GSE151879, GSE156754 and GSE162736. If you re-analysed them, what would you look at first? Reply by e-mail or in the comments.
+
+---
+
+**Original article:** Freire PP, Fonseca DLM, Lopes LO *et al.* Systems biology analysis reveals miRNA–mRNA networks associated with cardiomyocyte responses to SARS-CoV-2 infection. *npj Systems Biology and Applications*, 2026. [doi:10.1038/s41540-026-00795-z](https://doi.org/10.1038/s41540-026-00795-z)
