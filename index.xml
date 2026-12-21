@@ -10,63 +10,114 @@
 <atom:link href="https://oh-denny.github.io/rna-bytes/index.xml" rel="self" type="application/rss+xml"/>
 <description>Notícias e análises de bioinformática aplicada à imunologia e às doenças infecciosas.</description>
 <generator>quarto-1.11.10</generator>
-<lastBuildDate>Sun, 20 Dec 2026 03:00:00 GMT</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 03:00:00 GMT</lastBuildDate>
 <item>
-  <title>O que as células bystander revelam sobre a infecção por Leishmania</title>
+  <title>Anticorpos contra o sensor de cálcio: o que eles têm a ver com o coração de quem faz diálise?</title>
   <dc:creator>[SEU NOME]</dc:creator>
-  <link>https://oh-denny.github.io/rna-bytes/posts/2026-12-celulas-bystander/</link>
+  <link>https://oh-denny.github.io/rna-bytes/posts/2026-12-casr-autoanticorpos/</link>
   <description><![CDATA[ 
 
 
 
 
 
-<section id="a-pergunta" class="level2">
-<h2 class="anchored" data-anchor-id="a-pergunta">A pergunta</h2>
-<p>[Qual pergunta imunológica o estudo queria responder, e por que ela importa?]</p>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Dica</span>Em uma frase
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Pacientes em diálise com doença cardiovascular tinham <strong>menos</strong> anticorpos contra o receptor que sente o cálcio. Mas, no laboratório, esses mesmos anticorpos empurraram células dos vasos para um caminho parecido com o de formar osso.</p>
+</div>
+</div>
+<section id="por-que-estudar-isso" class="level2">
+<h2 class="anchored" data-anchor-id="por-que-estudar-isso">Por que estudar isso</h2>
+<p>Quem tem doença renal crônica avançada, seja em diálise ou depois de um transplante, morre com muita frequência de problemas no coração e nos vasos. Uma parte dessa história é o cálcio: o rim ajuda a manter o cálcio do corpo em equilíbrio e, quando ele falha, o cálcio pode se depositar onde não deveria, como na parede das artérias. A artéria calcificada fica rígida, como um cano endurecido, e isso sobrecarrega o coração.</p>
+<p>A pergunta do estudo é se o sistema imune participa disso. Mais especificamente: anticorpos que o próprio corpo produz contra um “sensor de cálcio” mudam com a doença cardiovascular e afetam as células dos vasos?</p>
 </section>
-<section id="o-dado" class="level2">
-<h2 class="anchored" data-anchor-id="o-dado">O dado</h2>
+<section id="o-tipo-de-molécula-um-receptor-que-sente-o-cálcio" class="level2">
+<h2 class="anchored" data-anchor-id="o-tipo-de-molécula-um-receptor-que-sente-o-cálcio">O tipo de molécula: um receptor que sente o cálcio</h2>
+<p>O <strong>CaSR</strong> (receptor sensor de cálcio) é uma espécie de antena na superfície das células. Ele percebe quanto cálcio há ao redor e avisa a célula, que reage. Ele é famoso nas glândulas paratireoides, que controlam o cálcio do sangue, mas também existe nas células dos vasos.</p>
+<p><strong>Autoanticorpos</strong> são anticorpos que reconhecem algo do próprio corpo. Alguns deles não destroem o alvo: eles se encaixam na antena e a ligam, como se fossem o sinal natural. É esse tipo de anticorpo que o estudo investiga.</p>
+</section>
+<section id="o-tipo-de-estudo" class="level2">
+<h2 class="anchored" data-anchor-id="o-tipo-de-estudo">O tipo de estudo</h2>
+<p>O trabalho tem duas partes.</p>
+<p><strong>1. Observação de pacientes (estudo retrospectivo).</strong> Os pesquisadores usaram amostras de sangue já guardadas no hospital Charité, em Berlim:</p>
+<ul>
+<li>75 pacientes em hemodiálise na fila do transplante, comparados com 25 pessoas saudáveis;</li>
+<li>dois grupos de 25 pacientes transplantados, com e sem complicações cardiovasculares, acompanhados antes do transplante e 1 semana, 1 mês, 3, 6 e 12 meses depois.</li>
+</ul>
+<p>Os anticorpos foram medidos com um teste comercial, em unidades por mililitro (U/ml).</p>
+<p><strong>2. Experimentos de bancada.</strong> Eles purificaram os anticorpos (a fração IgG) do sangue de transplantados e testaram o que esses anticorpos fazem em três sistemas diferentes: leveduras modificadas, células humanas cultivadas com o receptor e células de vaso e células-tronco.</p>
+</section>
+<section id="o-que-eles-encontraram-nos-pacientes" class="level2">
+<h2 class="anchored" data-anchor-id="o-que-eles-encontraram-nos-pacientes">O que eles encontraram nos pacientes</h2>
+<p><strong>Quem faz diálise tem menos desses anticorpos.</strong> Pessoas saudáveis tinham em média cerca de 12 U/ml. Nos pacientes em hemodiálise os valores eram mais baixos, e a diferença foi estatisticamente muito forte (P &lt; 0,0001). A queda acompanhava mais a doença cardiovascular do que o diabetes: diabéticos <em>sem</em> doença cardiovascular ficavam perto de 10 U/ml.</p>
+<p><strong>Quanto mais tempo de diálise, menos anticorpo, mas só em um grupo.</strong> Nos diabéticos com doença cardiovascular, os níveis caíam à medida que aumentava o tempo de diálise. A correlação foi bem forte (R = −0,94; P = 0,006). Sem doença cardiovascular, essa relação não apareceu (P = 0,20).</p>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Nota</span>De onde vem
+<span class="screen-reader-only">Nota</span>Lendo os números com calma
 </div>
 </div>
 <div class="callout-body-container callout-body">
+<p>Uma correlação de −0,94 quer dizer que as duas coisas andam quase juntas, em sentidos opostos. Mas esse cálculo usou cerca de 9 pessoas por subgrupo. Com tão poucos pontos, um ou dois pacientes podem mudar muito o resultado. É um sinal interessante, não uma prova.</p>
+</div>
+</div>
+<p><strong>Depois do transplante, os grupos seguiram caminhos diferentes.</strong> Nos pacientes sem complicações cardiovasculares, os anticorpos caíram de cerca de 9 para 6 U/ml entre 3 e 12 meses. Nos pacientes com complicações, eles ficaram baixos (abaixo de 5 U/ml) antes e durante todo o primeiro ano. O cálcio no sangue também se comportou diferente: no grupo com complicações ele caiu nas primeiras semanas e meses, com a maior diferença entre 1 semana e 1 mês após o transplante.</p>
+</section>
+<section id="o-que-os-anticorpos-fazem-com-as-células" class="level2">
+<h2 class="anchored" data-anchor-id="o-que-os-anticorpos-fazem-com-as-células">O que os anticorpos fazem com as células</h2>
+<p>Aqui está a parte mecanística, testada em três níveis.</p>
+<p><strong>Na levedura.</strong> Os pesquisadores usaram leveduras modificadas que só crescem quando o receptor liga um “interruptor” interno chamado Gq/11. O cálcio fez a levedura crescer, e os anticorpos dos transplantados também. O cinacalcet, um remédio que age no próprio sensor de cálcio, em dose alta reverteu o efeito dos anticorpos.</p>
+<p><strong>Em células humanas.</strong> Em células que tinham o receptor, os anticorpos ligaram uma via de sinalização chamada ERK: o sinal subiu cerca de 2,5 vezes em 5 minutos e voltou ao normal em 45 minutos. Em células sem o receptor, nada aconteceu. Quando os pesquisadores desligaram o interruptor Gq/11, o efeito sumiu. Anticorpos de pessoas saudáveis não fizeram nada.</p>
+<p><strong>Em células de vaso e células-tronco.</strong> Num meio que estimula a formação de osso, os anticorpos dos transplantados aumentaram de 4 a 5 vezes a atividade da <strong>fosfatase alcalina</strong>, uma enzima que indica que a célula está assumindo características de célula de osso, um passo típico da calcificação. O cinacalcet reduziu esse efeito mais ou menos pela metade, e bloquear a via ERK também.</p>
+</section>
+<section id="o-quebra-cabeça" class="level2">
+<h2 class="anchored" data-anchor-id="o-quebra-cabeça">O quebra-cabeça</h2>
+<p>Se os anticorpos empurram as células para a calcificação, por que justamente os pacientes com doença cardiovascular têm <em>menos</em> deles? O estudo não resolve isso, e os autores levantam algumas possibilidades:</p>
 <ul>
-<li><strong>Accession:</strong> [GSE……]</li>
-<li><strong>Tecnologia:</strong> [10x Genomics, Smart-seq2…]</li>
-<li><strong>Amostras:</strong> [quantos doadores/animais, quais condições]</li>
+<li><strong>Remédios e imunossupressão</strong> podem baixar os anticorpos e mudar o cálcio no sangue: imunossupressores depois do transplante, bloqueadores de canal de cálcio, inibidores da ECA.</li>
+<li><strong>A doença dos vasos pode mudar a própria produção de anticorpos</strong>, por exemplo liberando restos de células que estimulam o sistema imune.</li>
+<li><strong>A IgG purificada contém muitos anticorpos diferentes.</strong> Como o cinacalcet não bloqueou tudo, outros anticorpos podem estar contribuindo.</li>
 </ul>
-</div>
-</div>
-<p>[Explique como o dado foi gerado, o que cada linha e coluna representa e quais vieses ele carrega: batch, profundidade, composição celular.]</p>
 </section>
-<section id="a-estatística" class="level2">
-<h2 class="anchored" data-anchor-id="a-estatística">A estatística</h2>
-<p>[Por que esse teste? O que o p-valor e o fold change dizem, e o que <em>não</em> dizem? Qual é a unidade de replicação de verdade?]</p>
+<section id="o-que-não-dá-para-concluir" class="level2">
+<h2 class="anchored" data-anchor-id="o-que-não-dá-para-concluir">O que não dá para concluir</h2>
+<ul>
+<li>É um estudo <strong>pequeno, exploratório e retrospectivo</strong>: mostra associações, não causa.</li>
+<li>Há muitos <strong>fatores de confusão</strong>: outras doenças, remédios, tempo e tipo de diálise.</li>
+<li>Parte dos experimentos usou células de <strong>um único doador</strong>, e a quantidade do receptor variou entre as linhagens.</li>
+<li>Os próprios autores pedem <strong>estudos maiores, prospectivos e controlados</strong>.</li>
+</ul>
 </section>
-<section id="a-biologia" class="level2">
-<h2 class="anchored" data-anchor-id="a-biologia">A biologia</h2>
-<p>[O que o resultado significa para a resposta imune? Separe o que é evidência do que é hipótese.]</p>
+<section id="por-que-isso-importa" class="level2">
+<h2 class="anchored" data-anchor-id="por-que-isso-importa">Por que isso importa</h2>
+<p>O trabalho reforça uma ideia que vem ganhando espaço: o sistema imune pode “conversar” com o metabolismo por meio de anticorpos que ligam receptores, em vez de destruí-los. Se isso se confirmar, esses anticorpos ou a via que eles ativam podem virar marcadores de risco ou alvos de tratamento em pacientes renais.</p>
 </section>
 <section id="sua-vez" class="level2">
 <h2 class="anchored" data-anchor-id="sua-vez">Sua vez</h2>
-<p>O dado é público. <strong>O que você olharia diferente?</strong> Responda nos comentários ou por e-mail.</p>
+<p>Se você fosse desenhar o próximo estudo, o que mediria junto com os anticorpos para testar se eles têm a ver com a calcificação <em>dentro</em> dos pacientes? E como separaria o efeito dos remédios do efeito da doença? Responda por e-mail ou nos comentários.</p>
+<hr>
+<p><strong>Artigo original:</strong> Moll G, Adu-Gyamfi M, Luecht C <em>et al.</em> Calcium sensing receptor GPCR-autoantibody signaling and mechanistic studies of calcium-homeostasis in hemodialysis and kidney transplant patients. <em>Frontiers in Immunology</em>, 2026. <a href="https://doi.org/10.3389/fimmu.2026.1717199">doi:10.3389/fimmu.2026.1717199</a></p>
 
 
 </section>
 
  ]]></description>
-  <category>scRNA-seq</category>
-  <category>Doenças infecciosas</category>
-  <guid>https://oh-denny.github.io/rna-bytes/posts/2026-12-celulas-bystander/</guid>
-  <pubDate>Sun, 20 Dec 2026 03:00:00 GMT</pubDate>
-  <media:content url="https://oh-denny.github.io/rna-bytes/posts/2026-12-celulas-bystander/capa.svg" medium="image" type="image/svg+xml"/>
+  <category>Imunologia</category>
+  <category>Autoanticorpos</category>
+  <guid>https://oh-denny.github.io/rna-bytes/posts/2026-12-casr-autoanticorpos/</guid>
+  <pubDate>Mon, 21 Dec 2026 03:00:00 GMT</pubDate>
+  <media:content url="https://oh-denny.github.io/rna-bytes/posts/2026-12-casr-autoanticorpos/capa.svg" medium="image" type="image/svg+xml"/>
 </item>
 <item>
   <title>O que o p &lt; 0,05 não diz sobre a sua célula</title>
@@ -257,63 +308,6 @@ Figura&nbsp;1: Distribuição dos p-valores quando não existe diferença real e
   <guid>https://oh-denny.github.io/rna-bytes/posts/2026-12-p-valor/</guid>
   <pubDate>Sat, 19 Dec 2026 03:00:00 GMT</pubDate>
   <media:content url="https://oh-denny.github.io/rna-bytes/posts/2026-12-p-valor/capa.svg" medium="image" type="image/svg+xml"/>
-</item>
-<item>
-  <title>Anotar clusters não é dar nome a cores</title>
-  <dc:creator>[SEU NOME]</dc:creator>
-  <link>https://oh-denny.github.io/rna-bytes/posts/2026-12-anotar-clusters/</link>
-  <description><![CDATA[ 
-
-
-
-
-
-<section id="a-pergunta" class="level2">
-<h2 class="anchored" data-anchor-id="a-pergunta">A pergunta</h2>
-<p>[Qual pergunta imunológica o estudo queria responder, e por que ela importa?]</p>
-</section>
-<section id="o-dado" class="level2">
-<h2 class="anchored" data-anchor-id="o-dado">O dado</h2>
-<div class="callout callout-style-default callout-note callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Nota</span>De onde vem
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<ul>
-<li><strong>Accession:</strong> [GSE……]</li>
-<li><strong>Tecnologia:</strong> [10x Genomics, Smart-seq2…]</li>
-<li><strong>Amostras:</strong> [quantos doadores/animais, quais condições]</li>
-</ul>
-</div>
-</div>
-<p>[Explique como o dado foi gerado, o que cada linha e coluna representa e quais vieses ele carrega: batch, profundidade, composição celular.]</p>
-</section>
-<section id="a-estatística" class="level2">
-<h2 class="anchored" data-anchor-id="a-estatística">A estatística</h2>
-<p>[Por que esse teste? O que o p-valor e o fold change dizem, e o que <em>não</em> dizem? Qual é a unidade de replicação de verdade?]</p>
-</section>
-<section id="a-biologia" class="level2">
-<h2 class="anchored" data-anchor-id="a-biologia">A biologia</h2>
-<p>[O que o resultado significa para a resposta imune? Separe o que é evidência do que é hipótese.]</p>
-</section>
-<section id="sua-vez" class="level2">
-<h2 class="anchored" data-anchor-id="sua-vez">Sua vez</h2>
-<p>O dado é público. <strong>O que você olharia diferente?</strong> Responda nos comentários ou por e-mail.</p>
-
-
-</section>
-
- ]]></description>
-  <category>scRNA-seq</category>
-  <category>Métodos</category>
-  <guid>https://oh-denny.github.io/rna-bytes/posts/2026-12-anotar-clusters/</guid>
-  <pubDate>Fri, 18 Dec 2026 03:00:00 GMT</pubDate>
-  <media:content url="https://oh-denny.github.io/rna-bytes/posts/2026-12-anotar-clusters/capa.svg" medium="image" type="image/svg+xml"/>
 </item>
 </channel>
 </rss>

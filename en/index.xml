@@ -10,63 +10,114 @@
 <atom:link href="https://oh-denny.github.io/rna-bytes/en/index.xml" rel="self" type="application/rss+xml"/>
 <description>Notícias e análises de bioinformática aplicada à imunologia e às doenças infecciosas.</description>
 <generator>quarto-1.11.10</generator>
-<lastBuildDate>Sun, 20 Dec 2026 03:00:00 GMT</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 03:00:00 GMT</lastBuildDate>
 <item>
-  <title>What bystander cells reveal about Leishmania infection</title>
+  <title>Antibodies against the calcium sensor: what do they have to do with the hearts of dialysis patients?</title>
   <dc:creator>[YOUR NAME]</dc:creator>
-  <link>https://oh-denny.github.io/rna-bytes/en/posts/2026-12-celulas-bystander/</link>
+  <link>https://oh-denny.github.io/rna-bytes/en/posts/2026-12-casr-autoantibodies/</link>
   <description><![CDATA[ 
 
 
 
 
 
-<section id="the-question" class="level2">
-<h2 class="anchored" data-anchor-id="the-question">The question</h2>
-<p>[Which immunological question did the study want to answer, and why does it matter?]</p>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>In one sentence
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Dialysis patients with cardiovascular disease had <strong>fewer</strong> antibodies against the receptor that senses calcium. But in the lab, these same antibodies pushed blood vessel cells down a path similar to forming bone.</p>
+</div>
+</div>
+<section id="why-study-this" class="level2">
+<h2 class="anchored" data-anchor-id="why-study-this">Why study this</h2>
+<p>People with advanced chronic kidney disease, whether on dialysis or after a transplant, very often die of heart and blood vessel problems. Part of that story is calcium: the kidney helps keep the body’s calcium in balance and, when it fails, calcium can build up where it shouldn’t, such as in the walls of the arteries. A calcified artery becomes stiff, like a hardened pipe, and that overloads the heart.</p>
+<p>The study asks whether the immune system plays a part in this. More specifically: do antibodies that the body makes against its own “calcium sensor” change with cardiovascular disease, and do they affect blood vessel cells?</p>
 </section>
-<section id="the-data" class="level2">
-<h2 class="anchored" data-anchor-id="the-data">The data</h2>
+<section id="the-kind-of-molecule-a-receptor-that-senses-calcium" class="level2">
+<h2 class="anchored" data-anchor-id="the-kind-of-molecule-a-receptor-that-senses-calcium">The kind of molecule: a receptor that senses calcium</h2>
+<p>The <strong>CaSR</strong> (calcium-sensing receptor) is a kind of antenna on the surface of cells. It senses how much calcium is around and tells the cell, which responds. It is best known in the parathyroid glands, which control blood calcium, but it is also found in blood vessel cells.</p>
+<p><strong>Autoantibodies</strong> are antibodies that recognize something from the body itself. Some of them do not destroy their target: they fit into the antenna and switch it on, as if they were the natural signal. This is the kind of antibody the study investigates.</p>
+</section>
+<section id="the-kind-of-study" class="level2">
+<h2 class="anchored" data-anchor-id="the-kind-of-study">The kind of study</h2>
+<p>The work has two parts.</p>
+<p><strong>1. Observing patients (a retrospective study).</strong> The researchers used blood samples already stored at the Charité hospital in Berlin:</p>
+<ul>
+<li>75 hemodialysis patients on the transplant waiting list, compared with 25 healthy people;</li>
+<li>two groups of 25 transplant patients, with and without cardiovascular complications, followed before the transplant and 1 week, 1 month, 3, 6 and 12 months after.</li>
+</ul>
+<p>The antibodies were measured with a commercial test, in units per milliliter (U/ml).</p>
+<p><strong>2. Lab experiments.</strong> They purified the antibodies (the IgG fraction) from the blood of transplant patients and tested what these antibodies do in three different systems: modified yeast, cultured human cells carrying the receptor, and blood vessel cells and stem cells.</p>
+</section>
+<section id="what-they-found-in-patients" class="level2">
+<h2 class="anchored" data-anchor-id="what-they-found-in-patients">What they found in patients</h2>
+<p><strong>People on dialysis have fewer of these antibodies.</strong> Healthy people had on average about 12 U/ml. In hemodialysis patients the values were lower, and the difference was statistically very strong (P &lt; 0.0001). The drop tracked cardiovascular disease more than diabetes: diabetics <em>without</em> cardiovascular disease stayed close to 10 U/ml.</p>
+<p><strong>The longer on dialysis, the less antibody, but only in one group.</strong> In diabetics with cardiovascular disease, levels fell as time on dialysis increased. The correlation was quite strong (R = −0.94; P = 0.006). Without cardiovascular disease, this relationship did not show up (P = 0.20).</p>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Note</span>Where it comes from
+<span class="screen-reader-only">Note</span>Reading the numbers carefully
 </div>
 </div>
 <div class="callout-body-container callout-body">
+<p>A correlation of −0.94 means the two things move almost together, in opposite directions. But this calculation used about 9 people per subgroup. With so few points, one or two patients can change the result a lot. It is an interesting signal, not proof.</p>
+</div>
+</div>
+<p><strong>After the transplant, the groups took different paths.</strong> In patients without cardiovascular complications, the antibodies fell from about 9 to 6 U/ml between 3 and 12 months. In patients with complications, they stayed low (below 5 U/ml) before and throughout the first year. Blood calcium also behaved differently: in the group with complications it fell in the first weeks and months, with the biggest difference between 1 week and 1 month after the transplant.</p>
+</section>
+<section id="what-the-antibodies-do-to-cells" class="level2">
+<h2 class="anchored" data-anchor-id="what-the-antibodies-do-to-cells">What the antibodies do to cells</h2>
+<p>Here is the mechanistic part, tested at three levels.</p>
+<p><strong>In yeast.</strong> The researchers used modified yeast that only grows when the receptor flips an internal “switch” called Gq/11. Calcium made the yeast grow, and so did the antibodies from transplant patients. Cinacalcet, a drug that acts on the calcium sensor itself, reversed the effect of the antibodies at a high dose.</p>
+<p><strong>In human cells.</strong> In cells that had the receptor, the antibodies switched on a signaling pathway called ERK: the signal rose about 2.5-fold in 5 minutes and returned to normal within 45 minutes. In cells without the receptor, nothing happened. When the researchers turned off the Gq/11 switch, the effect disappeared. Antibodies from healthy people did nothing.</p>
+<p><strong>In blood vessel cells and stem cells.</strong> In a medium that encourages bone formation, the antibodies from transplant patients increased the activity of <strong>alkaline phosphatase</strong> 4- to 5-fold. This enzyme indicates that the cell is taking on features of a bone cell, a typical step in calcification. Cinacalcet cut this effect roughly in half, and so did blocking the ERK pathway.</p>
+</section>
+<section id="the-puzzle" class="level2">
+<h2 class="anchored" data-anchor-id="the-puzzle">The puzzle</h2>
+<p>If the antibodies push cells toward calcification, why do the patients with cardiovascular disease have <em>fewer</em> of them? The study does not settle this, and the authors raise a few possibilities:</p>
 <ul>
-<li><strong>Accession:</strong> [GSE……]</li>
-<li><strong>Technology:</strong> [10x Genomics, Smart-seq2…]</li>
-<li><strong>Samples:</strong> [how many donors/animals, which conditions]</li>
+<li><strong>Drugs and immunosuppression</strong> may lower the antibodies and change blood calcium: immunosuppressants after the transplant, calcium channel blockers, ACE inhibitors.</li>
+<li><strong>Blood vessel disease may change antibody production itself</strong>, for example by releasing cell debris that stimulates the immune system.</li>
+<li><strong>Purified IgG contains many different antibodies.</strong> Since cinacalcet did not block everything, other antibodies may be contributing.</li>
 </ul>
-</div>
-</div>
-<p>[Explain how the data was generated, what each row and column represents and which biases it carries: batch, depth, cell composition.]</p>
 </section>
-<section id="the-statistics" class="level2">
-<h2 class="anchored" data-anchor-id="the-statistics">The statistics</h2>
-<p>[Why this test? What do the p-value and fold change say, and what do they <em>not</em> say? What is the real unit of replication?]</p>
+<section id="what-we-cannot-conclude" class="level2">
+<h2 class="anchored" data-anchor-id="what-we-cannot-conclude">What we cannot conclude</h2>
+<ul>
+<li>It is a <strong>small, exploratory, retrospective</strong> study: it shows associations, not cause.</li>
+<li>There are many <strong>confounding factors</strong>: other diseases, drugs, time on dialysis and type of dialysis.</li>
+<li>Some of the experiments used cells from <strong>a single donor</strong>, and the amount of receptor varied between cell lines.</li>
+<li>The authors themselves call for <strong>larger, prospective, controlled studies</strong>.</li>
+</ul>
 </section>
-<section id="the-biology" class="level2">
-<h2 class="anchored" data-anchor-id="the-biology">The biology</h2>
-<p>[What does the result mean for the immune response? Separate evidence from hypothesis.]</p>
+<section id="why-it-matters" class="level2">
+<h2 class="anchored" data-anchor-id="why-it-matters">Why it matters</h2>
+<p>The work strengthens an idea that has been gaining ground: the immune system can “talk” to metabolism through antibodies that switch receptors on, instead of destroying them. If this is confirmed, these antibodies or the pathway they activate could become risk markers or treatment targets in kidney patients.</p>
 </section>
 <section id="your-turn" class="level2">
 <h2 class="anchored" data-anchor-id="your-turn">Your turn</h2>
-<p>The data is public. <strong>What would you look at differently?</strong> Reply in the comments or by e-mail.</p>
+<p>If you were designing the next study, what would you measure alongside the antibodies to test whether they are linked to calcification <em>inside</em> patients? And how would you separate the effect of the drugs from the effect of the disease? Reply by email or in the comments.</p>
+<hr>
+<p><strong>Original article:</strong> Moll G, Adu-Gyamfi M, Luecht C <em>et al.</em> Calcium sensing receptor GPCR-autoantibody signaling and mechanistic studies of calcium-homeostasis in hemodialysis and kidney transplant patients. <em>Frontiers in Immunology</em>, 2026. <a href="https://doi.org/10.3389/fimmu.2026.1717199">doi:10.3389/fimmu.2026.1717199</a></p>
 
 
 </section>
 
  ]]></description>
-  <category>scRNA-seq</category>
-  <category>Infectious diseases</category>
-  <guid>https://oh-denny.github.io/rna-bytes/en/posts/2026-12-celulas-bystander/</guid>
-  <pubDate>Sun, 20 Dec 2026 03:00:00 GMT</pubDate>
-  <media:content url="https://oh-denny.github.io/rna-bytes/en/posts/2026-12-celulas-bystander/capa.svg" medium="image" type="image/svg+xml"/>
+  <category>Immunology</category>
+  <category>Autoantibodies</category>
+  <guid>https://oh-denny.github.io/rna-bytes/en/posts/2026-12-casr-autoantibodies/</guid>
+  <pubDate>Mon, 21 Dec 2026 03:00:00 GMT</pubDate>
+  <media:content url="https://oh-denny.github.io/rna-bytes/en/posts/2026-12-casr-autoantibodies/capa.svg" medium="image" type="image/svg+xml"/>
 </item>
 <item>
   <title>What p &lt; 0.05 doesn’t tell you about your cells</title>
@@ -257,63 +308,6 @@ Figure&nbsp;1: Distribution of p-values when there is no real difference between
   <guid>https://oh-denny.github.io/rna-bytes/en/posts/2026-12-p-valor/</guid>
   <pubDate>Sat, 19 Dec 2026 03:00:00 GMT</pubDate>
   <media:content url="https://oh-denny.github.io/rna-bytes/en/posts/2026-12-p-valor/capa.svg" medium="image" type="image/svg+xml"/>
-</item>
-<item>
-  <title>Annotating clusters is not naming colors</title>
-  <dc:creator>[YOUR NAME]</dc:creator>
-  <link>https://oh-denny.github.io/rna-bytes/en/posts/2026-12-anotar-clusters/</link>
-  <description><![CDATA[ 
-
-
-
-
-
-<section id="the-question" class="level2">
-<h2 class="anchored" data-anchor-id="the-question">The question</h2>
-<p>[Which immunological question did the study want to answer, and why does it matter?]</p>
-</section>
-<section id="the-data" class="level2">
-<h2 class="anchored" data-anchor-id="the-data">The data</h2>
-<div class="callout callout-style-default callout-note callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Note</span>Where it comes from
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<ul>
-<li><strong>Accession:</strong> [GSE……]</li>
-<li><strong>Technology:</strong> [10x Genomics, Smart-seq2…]</li>
-<li><strong>Samples:</strong> [how many donors/animals, which conditions]</li>
-</ul>
-</div>
-</div>
-<p>[Explain how the data was generated, what each row and column represents and which biases it carries: batch, depth, cell composition.]</p>
-</section>
-<section id="the-statistics" class="level2">
-<h2 class="anchored" data-anchor-id="the-statistics">The statistics</h2>
-<p>[Why this test? What do the p-value and fold change say, and what do they <em>not</em> say? What is the real unit of replication?]</p>
-</section>
-<section id="the-biology" class="level2">
-<h2 class="anchored" data-anchor-id="the-biology">The biology</h2>
-<p>[What does the result mean for the immune response? Separate evidence from hypothesis.]</p>
-</section>
-<section id="your-turn" class="level2">
-<h2 class="anchored" data-anchor-id="your-turn">Your turn</h2>
-<p>The data is public. <strong>What would you look at differently?</strong> Reply in the comments or by e-mail.</p>
-
-
-</section>
-
- ]]></description>
-  <category>scRNA-seq</category>
-  <category>Methods</category>
-  <guid>https://oh-denny.github.io/rna-bytes/en/posts/2026-12-anotar-clusters/</guid>
-  <pubDate>Fri, 18 Dec 2026 03:00:00 GMT</pubDate>
-  <media:content url="https://oh-denny.github.io/rna-bytes/en/posts/2026-12-anotar-clusters/capa.svg" medium="image" type="image/svg+xml"/>
 </item>
 </channel>
 </rss>
