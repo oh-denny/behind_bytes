@@ -1,0 +1,17 @@
+{
+  "hash": "dbd9e6970469a4ea16d38c9e0d841c66",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: \"What p < 0.05 doesn't tell you about your cells\"\ndescription: \"A two-minute simulation to understand what a p-value measures, and why testing thousands of genes changes everything.\"\ndate: 2026-12-19\ncategories: [\"Statistics\", \"Methods\"]\n---\n\n\n\n## The question\n\nYou compared a gene's expression between infected and control samples and got **p = 0.03**. What exactly does that mean?\n\n## The data\n\nHere the data is simulated on purpose, so we know the truth. We generate two groups of 5 samples **with no real difference** between them and repeat the experiment 10,000 times.\n\n\n\n::: {.cell}\n\n```{.r .cell-code}\nset.seed(42)\np <- replicate(10000, {\n  control  <- rnorm(5, mean = 10, sd = 2)\n  infected <- rnorm(5, mean = 10, sd = 2)   # same mean: no real effect\n  t.test(control, infected, var.equal = TRUE)$p.value\n})\n\npar(bg = \"#0A0E13\", fg = \"#C9D3DD\", col.axis = \"#C9D3DD\", col.lab = \"#C9D3DD\", col.main = \"#E9EEF3\")\nhist(p, breaks = 20, col = \"#3DD9C1\", border = \"#0A0E13\",\n     main = \"\", xlab = \"p-value\", ylab = \"Number of experiments\")\nabline(v = 0.05, col = \"#FF7A66\", lwd = 2, lty = 2)\n\nmean(p < 0.05)\n```\n\n::: {.cell-output .cell-output-stdout}\n\n```\n[1] 0.0467\n```\n\n\n:::\n\n::: {.cell-output-display}\n![Distribution of p-values when there is no real difference between groups.](index_files/figure-html/fig-null-1.svg){#fig-null}\n:::\n:::\n\n\n\n## The statistics\n\nWith no real effect, p-values spread evenly between 0 and 1, and about **5% of experiments give p < 0.05 by pure chance**. That is exactly what the 0.05 threshold promises: being wrong 5% of the time when there is nothing there.\n\nNow imagine testing **20,000 genes** in a differential expression experiment. Even if none truly changed, around 1,000 would pass p < 0.05. That is why we correct for multiple testing (FDR, Benjamini-Hochberg) and look at effect size, not just the p-value.\n\n## The biology\n\nA small p-value says the data would be unlikely *if there were no effect*. It does not say whether the effect is large, whether it matters for the immune response or whether it will replicate in another cohort. Those are biological questions, and statistics alone cannot answer them.\n\n## Your turn\n\nChange the infected group's `mean = 10` to `mean = 12` and run it again. What happens to the distribution? And with 3 samples per group instead of 5?\n",
+    "supporting": [
+      "index_files"
+    ],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

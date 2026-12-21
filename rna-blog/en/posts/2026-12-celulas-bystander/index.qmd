@@ -1,0 +1,33 @@
+---
+title: "What bystander cells reveal about Leishmania infection"
+description: "Not every altered cell in the lesion is infected. How to tell, in scRNA-seq, the parasite's direct effect from the surrounding tissue's response."
+date: 2026-12-20
+categories: ["scRNA-seq", "Infectious diseases"]
+destaque: true
+---
+
+## The question
+
+[Which immunological question did the study want to answer, and why does it matter?]
+
+## The data
+
+::: {.callout-note title="Where it comes from"}
+- **Accession:** [GSE......]
+- **Technology:** [10x Genomics, Smart-seq2...]
+- **Samples:** [how many donors/animals, which conditions]
+:::
+
+[Explain how the data was generated, what each row and column represents and which biases it carries: batch, depth, cell composition.]
+
+## The statistics
+
+[Why this test? What do the p-value and fold change say, and what do they *not* say? What is the real unit of replication?]
+
+## The biology
+
+[What does the result mean for the immune response? Separate evidence from hypothesis.]
+
+## Your turn
+
+The data is public. **What would you look at differently?** Reply in the comments or by e-mail.
