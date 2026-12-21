@@ -15,4 +15,4 @@ Nobody here just runs the code. Every post walks through three steps:
 
 ## Who writes it
 
-[YOUR NAME] is a bioinformatician with a PhD in bioinformatics. [Add your background, research lines and contact.]
+oh-denny is a bioinformatician with a PhD in bioinformatics. [Add your background, research lines and contact.]

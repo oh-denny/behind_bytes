@@ -67,7 +67,7 @@ Não quer dizer "94% das células identificadas corretamente". É a fração do 
 - **Um só tipo de computador.** As velocidades foram medidas em equipamentos da Apple; outras configurações (como placas de vídeo NVIDIA) podem ser diferentes. Versões menores e comprimidas ("quantizadas") dos modelos, que rodariam em computadores mais fracos, não foram testadas.
 - **O livro de referência está incompleto.** O banco de marcadores não cobre todos os tipos celulares.
 
-## Por que isso importa
+## O quadro geral
 
 A anotação é uma das etapas mais demoradas e subjetivas da análise de célula única. Uma ferramenta que roda localmente, não custa nada por uso e mantém os dados dos pacientes dentro da instituição pode levar uma boa anotação a laboratórios sem grandes orçamentos ou equipes de bioinformática. E como o banco de marcadores pode ser editado, especialistas podem melhorá-lo com o tempo.
 

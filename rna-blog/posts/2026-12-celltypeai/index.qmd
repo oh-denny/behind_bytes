@@ -67,7 +67,7 @@ It is not "94% of cells labelled correctly". It is the share of the maximum poss
 - **One kind of computer.** Speeds were measured on Apple hardware; other setups (such as NVIDIA GPUs) may differ. Smaller, compressed ("quantised") versions of the models, which would run on weaker computers, were not tested.
 - **The reference book is incomplete.** The marker database does not cover every cell type.
 
-## Why this matters
+## The big picture
 
 Annotation is one of the most time-consuming and subjective steps in single-cell analysis. A tool that runs locally, costs nothing per use and keeps patient data in-house could make good annotation available to labs without big budgets or bioinformatics teams. And because the marker database can be edited, experts can improve it over time.
 
