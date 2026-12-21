@@ -1,282 +1,282 @@
 [
   {
-    "objectID": "en/about.html",
-    "href": "en/about.html",
+    "objectID": "pt/index.html",
+    "href": "pt/index.html",
+    "title": "RNA bytes",
+    "section": "",
+    "text": "Imunologia\n\n\nUm estudo alemão mediu autoanticorpos contra o receptor que sente o cálcio em pacientes renais e testou, no laboratório, o que eles fazem com as células dos vasos.\n\n21 de dezembro de 2026\n\n\nNenhum item correspondente"
+  },
+  {
+    "objectID": "pt/index.html#rna-bytes-no-seu-e-mail",
+    "href": "pt/index.html#rna-bytes-no-seu-e-mail",
+    "title": "RNA bytes",
+    "section": "RNA bytes no seu e-mail",
+    "text": "RNA bytes no seu e-mail\nUm achado por semana, dissecado: o dado, a estatística e a interpretação imunológica.\n\n\n Quero receber"
+  },
+  {
+    "objectID": "pt/posts/2026-12-casr-autoanticorpos/index.html",
+    "href": "pt/posts/2026-12-casr-autoanticorpos/index.html",
+    "title": "Anticorpos contra o sensor de cálcio: o que eles têm a ver com o coração de quem faz diálise?",
+    "section": "",
+    "text": "🇬🇧 Read in English"
+  },
+  {
+    "objectID": "pt/posts/2026-12-casr-autoanticorpos/index.html#por-que-estudar-isso",
+    "href": "pt/posts/2026-12-casr-autoanticorpos/index.html#por-que-estudar-isso",
+    "title": "Anticorpos contra o sensor de cálcio: o que eles têm a ver com o coração de quem faz diálise?",
+    "section": "Por que estudar isso",
+    "text": "Por que estudar isso\nQuem tem doença renal crônica avançada, seja em diálise ou depois de um transplante, morre com muita frequência de problemas no coração e nos vasos. Uma parte dessa história é o cálcio: o rim ajuda a manter o cálcio do corpo em equilíbrio e, quando ele falha, o cálcio pode se depositar onde não deveria, como na parede das artérias. A artéria calcificada fica rígida, como um cano endurecido, e isso sobrecarrega o coração.\nA pergunta do estudo é se o sistema imune participa disso. Mais especificamente: anticorpos que o próprio corpo produz contra um “sensor de cálcio” mudam com a doença cardiovascular e afetam as células dos vasos?"
+  },
+  {
+    "objectID": "pt/posts/2026-12-casr-autoanticorpos/index.html#o-tipo-de-molécula-um-receptor-que-sente-o-cálcio",
+    "href": "pt/posts/2026-12-casr-autoanticorpos/index.html#o-tipo-de-molécula-um-receptor-que-sente-o-cálcio",
+    "title": "Anticorpos contra o sensor de cálcio: o que eles têm a ver com o coração de quem faz diálise?",
+    "section": "O tipo de molécula: um receptor que sente o cálcio",
+    "text": "O tipo de molécula: um receptor que sente o cálcio\nO CaSR (receptor sensor de cálcio) é uma espécie de antena na superfície das células. Ele percebe quanto cálcio há ao redor e avisa a célula, que reage. Ele é famoso nas glândulas paratireoides, que controlam o cálcio do sangue, mas também existe nas células dos vasos.\nAutoanticorpos são anticorpos que reconhecem algo do próprio corpo. Alguns deles não destroem o alvo: eles se encaixam na antena e a ligam, como se fossem o sinal natural. É esse tipo de anticorpo que o estudo investiga."
+  },
+  {
+    "objectID": "pt/posts/2026-12-casr-autoanticorpos/index.html#o-tipo-de-estudo",
+    "href": "pt/posts/2026-12-casr-autoanticorpos/index.html#o-tipo-de-estudo",
+    "title": "Anticorpos contra o sensor de cálcio: o que eles têm a ver com o coração de quem faz diálise?",
+    "section": "O tipo de estudo",
+    "text": "O tipo de estudo\nO trabalho tem duas partes.\n1. Observação de pacientes (estudo retrospectivo). Os pesquisadores usaram amostras de sangue já guardadas no hospital Charité, em Berlim:\n\n75 pacientes em hemodiálise na fila do transplante, comparados com 25 pessoas saudáveis;\ndois grupos de 25 pacientes transplantados, com e sem complicações cardiovasculares, acompanhados antes do transplante e 1 semana, 1 mês, 3, 6 e 12 meses depois.\n\nOs anticorpos foram medidos com um teste comercial, em unidades por mililitro (U/ml).\n2. Experimentos de bancada. Eles purificaram os anticorpos (a fração IgG) do sangue de transplantados e testaram o que esses anticorpos fazem em três sistemas diferentes: leveduras modificadas, células humanas cultivadas com o receptor e células de vaso e células-tronco."
+  },
+  {
+    "objectID": "pt/posts/2026-12-casr-autoanticorpos/index.html#o-que-eles-encontraram-nos-pacientes",
+    "href": "pt/posts/2026-12-casr-autoanticorpos/index.html#o-que-eles-encontraram-nos-pacientes",
+    "title": "Anticorpos contra o sensor de cálcio: o que eles têm a ver com o coração de quem faz diálise?",
+    "section": "O que eles encontraram nos pacientes",
+    "text": "O que eles encontraram nos pacientes\nQuem faz diálise tem menos desses anticorpos. Pessoas saudáveis tinham em média cerca de 12 U/ml. Nos pacientes em hemodiálise os valores eram mais baixos, e a diferença foi estatisticamente muito forte (P &lt; 0,0001). A queda acompanhava mais a doença cardiovascular do que o diabetes: diabéticos sem doença cardiovascular ficavam perto de 10 U/ml.\nQuanto mais tempo de diálise, menos anticorpo, mas só em um grupo. Nos diabéticos com doença cardiovascular, os níveis caíam à medida que aumentava o tempo de diálise. A correlação foi bem forte (R = −0,94; P = 0,006). Sem doença cardiovascular, essa relação não apareceu (P = 0,20).\n\n\n\n\n\n\nNotaLendo os números com calma\n\n\n\nUma correlação de −0,94 quer dizer que as duas coisas andam quase juntas, em sentidos opostos. Mas esse cálculo usou cerca de 9 pessoas por subgrupo. Com tão poucos pontos, um ou dois pacientes podem mudar muito o resultado. É um sinal interessante, não uma prova.\n\n\nDepois do transplante, os grupos seguiram caminhos diferentes. Nos pacientes sem complicações cardiovasculares, os anticorpos caíram de cerca de 9 para 6 U/ml entre 3 e 12 meses. Nos pacientes com complicações, eles ficaram baixos (abaixo de 5 U/ml) antes e durante todo o primeiro ano. O cálcio no sangue também se comportou diferente: no grupo com complicações ele caiu nas primeiras semanas e meses, com a maior diferença entre 1 semana e 1 mês após o transplante."
+  },
+  {
+    "objectID": "pt/posts/2026-12-casr-autoanticorpos/index.html#o-que-os-anticorpos-fazem-com-as-células",
+    "href": "pt/posts/2026-12-casr-autoanticorpos/index.html#o-que-os-anticorpos-fazem-com-as-células",
+    "title": "Anticorpos contra o sensor de cálcio: o que eles têm a ver com o coração de quem faz diálise?",
+    "section": "O que os anticorpos fazem com as células",
+    "text": "O que os anticorpos fazem com as células\nAqui está a parte mecanística, testada em três níveis.\nNa levedura. Os pesquisadores usaram leveduras modificadas que só crescem quando o receptor liga um “interruptor” interno chamado Gq/11. O cálcio fez a levedura crescer, e os anticorpos dos transplantados também. O cinacalcet, um remédio que age no próprio sensor de cálcio, em dose alta reverteu o efeito dos anticorpos.\nEm células humanas. Em células que tinham o receptor, os anticorpos ligaram uma via de sinalização chamada ERK: o sinal subiu cerca de 2,5 vezes em 5 minutos e voltou ao normal em 45 minutos. Em células sem o receptor, nada aconteceu. Quando os pesquisadores desligaram o interruptor Gq/11, o efeito sumiu. Anticorpos de pessoas saudáveis não fizeram nada.\nEm células de vaso e células-tronco. Num meio que estimula a formação de osso, os anticorpos dos transplantados aumentaram de 4 a 5 vezes a atividade da fosfatase alcalina, uma enzima que indica que a célula está assumindo características de célula de osso, um passo típico da calcificação. O cinacalcet reduziu esse efeito mais ou menos pela metade, e bloquear a via ERK também."
+  },
+  {
+    "objectID": "pt/posts/2026-12-casr-autoanticorpos/index.html#o-quebra-cabeça",
+    "href": "pt/posts/2026-12-casr-autoanticorpos/index.html#o-quebra-cabeça",
+    "title": "Anticorpos contra o sensor de cálcio: o que eles têm a ver com o coração de quem faz diálise?",
+    "section": "O quebra-cabeça",
+    "text": "O quebra-cabeça\nSe os anticorpos empurram as células para a calcificação, por que justamente os pacientes com doença cardiovascular têm menos deles? O estudo não resolve isso, e os autores levantam algumas possibilidades:\n\nRemédios e imunossupressão podem baixar os anticorpos e mudar o cálcio no sangue: imunossupressores depois do transplante, bloqueadores de canal de cálcio, inibidores da ECA.\nA doença dos vasos pode mudar a própria produção de anticorpos, por exemplo liberando restos de células que estimulam o sistema imune.\nA IgG purificada contém muitos anticorpos diferentes. Como o cinacalcet não bloqueou tudo, outros anticorpos podem estar contribuindo."
+  },
+  {
+    "objectID": "pt/posts/2026-12-casr-autoanticorpos/index.html#o-que-não-dá-para-concluir",
+    "href": "pt/posts/2026-12-casr-autoanticorpos/index.html#o-que-não-dá-para-concluir",
+    "title": "Anticorpos contra o sensor de cálcio: o que eles têm a ver com o coração de quem faz diálise?",
+    "section": "O que não dá para concluir",
+    "text": "O que não dá para concluir\n\nÉ um estudo pequeno, exploratório e retrospectivo: mostra associações, não causa.\nHá muitos fatores de confusão: outras doenças, remédios, tempo e tipo de diálise.\nParte dos experimentos usou células de um único doador, e a quantidade do receptor variou entre as linhagens.\nOs próprios autores pedem estudos maiores, prospectivos e controlados."
+  },
+  {
+    "objectID": "pt/posts/2026-12-casr-autoanticorpos/index.html#por-que-isso-importa",
+    "href": "pt/posts/2026-12-casr-autoanticorpos/index.html#por-que-isso-importa",
+    "title": "Anticorpos contra o sensor de cálcio: o que eles têm a ver com o coração de quem faz diálise?",
+    "section": "Por que isso importa",
+    "text": "Por que isso importa\nO trabalho reforça uma ideia que vem ganhando espaço: o sistema imune pode “conversar” com o metabolismo por meio de anticorpos que ligam receptores, em vez de destruí-los. Se isso se confirmar, esses anticorpos ou a via que eles ativam podem virar marcadores de risco ou alvos de tratamento em pacientes renais."
+  },
+  {
+    "objectID": "pt/posts/2026-12-casr-autoanticorpos/index.html#sua-vez",
+    "href": "pt/posts/2026-12-casr-autoanticorpos/index.html#sua-vez",
+    "title": "Anticorpos contra o sensor de cálcio: o que eles têm a ver com o coração de quem faz diálise?",
+    "section": "Sua vez",
+    "text": "Sua vez\nSe você fosse desenhar o próximo estudo, o que mediria junto com os anticorpos para testar se eles têm a ver com a calcificação dentro dos pacientes? E como separaria o efeito dos remédios do efeito da doença? Responda por e-mail ou nos comentários.\n\nArtigo original: Moll G, Adu-Gyamfi M, Luecht C et al. Calcium sensing receptor GPCR-autoantibody signaling and mechanistic studies of calcium-homeostasis in hemodialysis and kidney transplant patients. Frontiers in Immunology, 2026. doi:10.3389/fimmu.2026.1717199"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
     "title": "About RNA bytes",
     "section": "",
     "text": "RNA bytes discusses bioinformatics findings applied to immunology and infectious diseases, with a focus on scRNA-seq.\nNobody here just runs the code. Every post walks through three steps:"
   },
   {
-    "objectID": "en/about.html#who-writes-it",
-    "href": "en/about.html#who-writes-it",
+    "objectID": "about.html#who-writes-it",
+    "href": "about.html#who-writes-it",
     "title": "About RNA bytes",
     "section": "Who writes it",
     "text": "Who writes it\n[YOUR NAME] is a bioinformatician with a PhD in bioinformatics. [Add your background, research lines and contact.]"
   },
   {
-    "objectID": "en/posts/2026-12-casr-autoantibodies/index.html",
-    "href": "en/posts/2026-12-casr-autoantibodies/index.html",
+    "objectID": "posts/2026-12-casr-autoantibodies/index.html",
+    "href": "posts/2026-12-casr-autoantibodies/index.html",
     "title": "Antibodies against the calcium sensor: what do they have to do with the hearts of dialysis patients?",
     "section": "",
-    "text": "TipIn one sentence\n\n\n\nDialysis patients with cardiovascular disease had fewer antibodies against the receptor that senses calcium. But in the lab, these same antibodies pushed blood vessel cells down a path similar to forming bone."
+    "text": "🇧🇷 Leia em português"
   },
   {
-    "objectID": "en/posts/2026-12-casr-autoantibodies/index.html#why-study-this",
-    "href": "en/posts/2026-12-casr-autoantibodies/index.html#why-study-this",
+    "objectID": "posts/2026-12-casr-autoantibodies/index.html#why-study-this",
+    "href": "posts/2026-12-casr-autoantibodies/index.html#why-study-this",
     "title": "Antibodies against the calcium sensor: what do they have to do with the hearts of dialysis patients?",
     "section": "Why study this",
     "text": "Why study this\nPeople with advanced chronic kidney disease, whether on dialysis or after a transplant, very often die of heart and blood vessel problems. Part of that story is calcium: the kidney helps keep the body’s calcium in balance and, when it fails, calcium can build up where it shouldn’t, such as in the walls of the arteries. A calcified artery becomes stiff, like a hardened pipe, and that overloads the heart.\nThe study asks whether the immune system plays a part in this. More specifically: do antibodies that the body makes against its own “calcium sensor” change with cardiovascular disease, and do they affect blood vessel cells?"
   },
   {
-    "objectID": "en/posts/2026-12-casr-autoantibodies/index.html#the-kind-of-molecule-a-receptor-that-senses-calcium",
-    "href": "en/posts/2026-12-casr-autoantibodies/index.html#the-kind-of-molecule-a-receptor-that-senses-calcium",
+    "objectID": "posts/2026-12-casr-autoantibodies/index.html#the-kind-of-molecule-a-receptor-that-senses-calcium",
+    "href": "posts/2026-12-casr-autoantibodies/index.html#the-kind-of-molecule-a-receptor-that-senses-calcium",
     "title": "Antibodies against the calcium sensor: what do they have to do with the hearts of dialysis patients?",
     "section": "The kind of molecule: a receptor that senses calcium",
     "text": "The kind of molecule: a receptor that senses calcium\nThe CaSR (calcium-sensing receptor) is a kind of antenna on the surface of cells. It senses how much calcium is around and tells the cell, which responds. It is best known in the parathyroid glands, which control blood calcium, but it is also found in blood vessel cells.\nAutoantibodies are antibodies that recognize something from the body itself. Some of them do not destroy their target: they fit into the antenna and switch it on, as if they were the natural signal. This is the kind of antibody the study investigates."
   },
   {
-    "objectID": "en/posts/2026-12-casr-autoantibodies/index.html#the-kind-of-study",
-    "href": "en/posts/2026-12-casr-autoantibodies/index.html#the-kind-of-study",
+    "objectID": "posts/2026-12-casr-autoantibodies/index.html#the-kind-of-study",
+    "href": "posts/2026-12-casr-autoantibodies/index.html#the-kind-of-study",
     "title": "Antibodies against the calcium sensor: what do they have to do with the hearts of dialysis patients?",
     "section": "The kind of study",
     "text": "The kind of study\nThe work has two parts.\n1. Observing patients (a retrospective study). The researchers used blood samples already stored at the Charité hospital in Berlin:\n\n75 hemodialysis patients on the transplant waiting list, compared with 25 healthy people;\ntwo groups of 25 transplant patients, with and without cardiovascular complications, followed before the transplant and 1 week, 1 month, 3, 6 and 12 months after.\n\nThe antibodies were measured with a commercial test, in units per milliliter (U/ml).\n2. Lab experiments. They purified the antibodies (the IgG fraction) from the blood of transplant patients and tested what these antibodies do in three different systems: modified yeast, cultured human cells carrying the receptor, and blood vessel cells and stem cells."
   },
   {
-    "objectID": "en/posts/2026-12-casr-autoantibodies/index.html#what-they-found-in-patients",
-    "href": "en/posts/2026-12-casr-autoantibodies/index.html#what-they-found-in-patients",
+    "objectID": "posts/2026-12-casr-autoantibodies/index.html#what-they-found-in-patients",
+    "href": "posts/2026-12-casr-autoantibodies/index.html#what-they-found-in-patients",
     "title": "Antibodies against the calcium sensor: what do they have to do with the hearts of dialysis patients?",
     "section": "What they found in patients",
     "text": "What they found in patients\nPeople on dialysis have fewer of these antibodies. Healthy people had on average about 12 U/ml. In hemodialysis patients the values were lower, and the difference was statistically very strong (P &lt; 0.0001). The drop tracked cardiovascular disease more than diabetes: diabetics without cardiovascular disease stayed close to 10 U/ml.\nThe longer on dialysis, the less antibody, but only in one group. In diabetics with cardiovascular disease, levels fell as time on dialysis increased. The correlation was quite strong (R = −0.94; P = 0.006). Without cardiovascular disease, this relationship did not show up (P = 0.20).\n\n\n\n\n\n\nNoteReading the numbers carefully\n\n\n\nA correlation of −0.94 means the two things move almost together, in opposite directions. But this calculation used about 9 people per subgroup. With so few points, one or two patients can change the result a lot. It is an interesting signal, not proof.\n\n\nAfter the transplant, the groups took different paths. In patients without cardiovascular complications, the antibodies fell from about 9 to 6 U/ml between 3 and 12 months. In patients with complications, they stayed low (below 5 U/ml) before and throughout the first year. Blood calcium also behaved differently: in the group with complications it fell in the first weeks and months, with the biggest difference between 1 week and 1 month after the transplant."
   },
   {
-    "objectID": "en/posts/2026-12-casr-autoantibodies/index.html#what-the-antibodies-do-to-cells",
-    "href": "en/posts/2026-12-casr-autoantibodies/index.html#what-the-antibodies-do-to-cells",
+    "objectID": "posts/2026-12-casr-autoantibodies/index.html#what-the-antibodies-do-to-cells",
+    "href": "posts/2026-12-casr-autoantibodies/index.html#what-the-antibodies-do-to-cells",
     "title": "Antibodies against the calcium sensor: what do they have to do with the hearts of dialysis patients?",
     "section": "What the antibodies do to cells",
     "text": "What the antibodies do to cells\nHere is the mechanistic part, tested at three levels.\nIn yeast. The researchers used modified yeast that only grows when the receptor flips an internal “switch” called Gq/11. Calcium made the yeast grow, and so did the antibodies from transplant patients. Cinacalcet, a drug that acts on the calcium sensor itself, reversed the effect of the antibodies at a high dose.\nIn human cells. In cells that had the receptor, the antibodies switched on a signaling pathway called ERK: the signal rose about 2.5-fold in 5 minutes and returned to normal within 45 minutes. In cells without the receptor, nothing happened. When the researchers turned off the Gq/11 switch, the effect disappeared. Antibodies from healthy people did nothing.\nIn blood vessel cells and stem cells. In a medium that encourages bone formation, the antibodies from transplant patients increased the activity of alkaline phosphatase 4- to 5-fold. This enzyme indicates that the cell is taking on features of a bone cell, a typical step in calcification. Cinacalcet cut this effect roughly in half, and so did blocking the ERK pathway."
   },
   {
-    "objectID": "en/posts/2026-12-casr-autoantibodies/index.html#the-puzzle",
-    "href": "en/posts/2026-12-casr-autoantibodies/index.html#the-puzzle",
+    "objectID": "posts/2026-12-casr-autoantibodies/index.html#the-puzzle",
+    "href": "posts/2026-12-casr-autoantibodies/index.html#the-puzzle",
     "title": "Antibodies against the calcium sensor: what do they have to do with the hearts of dialysis patients?",
     "section": "The puzzle",
     "text": "The puzzle\nIf the antibodies push cells toward calcification, why do the patients with cardiovascular disease have fewer of them? The study does not settle this, and the authors raise a few possibilities:\n\nDrugs and immunosuppression may lower the antibodies and change blood calcium: immunosuppressants after the transplant, calcium channel blockers, ACE inhibitors.\nBlood vessel disease may change antibody production itself, for example by releasing cell debris that stimulates the immune system.\nPurified IgG contains many different antibodies. Since cinacalcet did not block everything, other antibodies may be contributing."
   },
   {
-    "objectID": "en/posts/2026-12-casr-autoantibodies/index.html#what-we-cannot-conclude",
-    "href": "en/posts/2026-12-casr-autoantibodies/index.html#what-we-cannot-conclude",
+    "objectID": "posts/2026-12-casr-autoantibodies/index.html#what-we-cannot-conclude",
+    "href": "posts/2026-12-casr-autoantibodies/index.html#what-we-cannot-conclude",
     "title": "Antibodies against the calcium sensor: what do they have to do with the hearts of dialysis patients?",
     "section": "What we cannot conclude",
     "text": "What we cannot conclude\n\nIt is a small, exploratory, retrospective study: it shows associations, not cause.\nThere are many confounding factors: other diseases, drugs, time on dialysis and type of dialysis.\nSome of the experiments used cells from a single donor, and the amount of receptor varied between cell lines.\nThe authors themselves call for larger, prospective, controlled studies."
   },
   {
-    "objectID": "en/posts/2026-12-casr-autoantibodies/index.html#why-it-matters",
-    "href": "en/posts/2026-12-casr-autoantibodies/index.html#why-it-matters",
+    "objectID": "posts/2026-12-casr-autoantibodies/index.html#why-it-matters",
+    "href": "posts/2026-12-casr-autoantibodies/index.html#why-it-matters",
     "title": "Antibodies against the calcium sensor: what do they have to do with the hearts of dialysis patients?",
     "section": "Why it matters",
     "text": "Why it matters\nThe work strengthens an idea that has been gaining ground: the immune system can “talk” to metabolism through antibodies that switch receptors on, instead of destroying them. If this is confirmed, these antibodies or the pathway they activate could become risk markers or treatment targets in kidney patients."
   },
   {
-    "objectID": "en/posts/2026-12-casr-autoantibodies/index.html#your-turn",
-    "href": "en/posts/2026-12-casr-autoantibodies/index.html#your-turn",
+    "objectID": "posts/2026-12-casr-autoantibodies/index.html#your-turn",
+    "href": "posts/2026-12-casr-autoantibodies/index.html#your-turn",
     "title": "Antibodies against the calcium sensor: what do they have to do with the hearts of dialysis patients?",
     "section": "Your turn",
     "text": "Your turn\nIf you were designing the next study, what would you measure alongside the antibodies to test whether they are linked to calcification inside patients? And how would you separate the effect of the drugs from the effect of the disease? Reply by email or in the comments.\n\nOriginal article: Moll G, Adu-Gyamfi M, Luecht C et al. Calcium sensing receptor GPCR-autoantibody signaling and mechanistic studies of calcium-homeostasis in hemodialysis and kidney transplant patients. Frontiers in Immunology, 2026. doi:10.3389/fimmu.2026.1717199"
+  },
+  {
+    "objectID": "posts/2026-12-p-valor/index.html",
+    "href": "posts/2026-12-p-valor/index.html",
+    "title": "What p < 0.05 doesn’t tell you about your cells",
+    "section": "",
+    "text": "🇧🇷 Leia em português"
+  },
+  {
+    "objectID": "posts/2026-12-p-valor/index.html#the-question",
+    "href": "posts/2026-12-p-valor/index.html#the-question",
+    "title": "What p < 0.05 doesn’t tell you about your cells",
+    "section": "The question",
+    "text": "The question\nYou compared a gene’s expression between infected and control samples and got p = 0.03. What exactly does that mean?"
+  },
+  {
+    "objectID": "posts/2026-12-p-valor/index.html#the-data",
+    "href": "posts/2026-12-p-valor/index.html#the-data",
+    "title": "What p < 0.05 doesn’t tell you about your cells",
+    "section": "The data",
+    "text": "The data\nHere the data is simulated on purpose, so we know the truth. We generate two groups of 5 samples with no real difference between them and repeat the experiment 10,000 times.\n\n\nCode\nset.seed(42)\np &lt;- replicate(10000, {\n  control  &lt;- rnorm(5, mean = 10, sd = 2)\n  infected &lt;- rnorm(5, mean = 10, sd = 2)   # same mean: no real effect\n  t.test(control, infected, var.equal = TRUE)$p.value\n})\n\npar(bg = \"white\", fg = \"#334155\", col.axis = \"#334155\", col.lab = \"#334155\")\nhist(p, breaks = 20, col = \"#0E8C7C\", border = \"white\",\n     main = \"\", xlab = \"p-value\", ylab = \"Number of experiments\")\nabline(v = 0.05, col = \"#D9472F\", lwd = 2, lty = 2)\n\nmean(p &lt; 0.05)\n\n\n[1] 0.0467\n\n\n\n\n\n\n\n\nFigure 1: Distribution of p-values when there is no real difference between groups."
+  },
+  {
+    "objectID": "posts/2026-12-p-valor/index.html#the-statistics",
+    "href": "posts/2026-12-p-valor/index.html#the-statistics",
+    "title": "What p < 0.05 doesn’t tell you about your cells",
+    "section": "The statistics",
+    "text": "The statistics\nWith no real effect, p-values spread evenly between 0 and 1, and about 5% of experiments give p &lt; 0.05 by pure chance. That is exactly what the 0.05 threshold promises: being wrong 5% of the time when there is nothing there.\nNow imagine testing 20,000 genes in a differential expression experiment. Even if none truly changed, around 1,000 would pass p &lt; 0.05. That is why we correct for multiple testing (FDR, Benjamini-Hochberg) and look at effect size, not just the p-value."
+  },
+  {
+    "objectID": "posts/2026-12-p-valor/index.html#the-biology",
+    "href": "posts/2026-12-p-valor/index.html#the-biology",
+    "title": "What p < 0.05 doesn’t tell you about your cells",
+    "section": "The biology",
+    "text": "The biology\nA small p-value says the data would be unlikely if there were no effect. It does not say whether the effect is large, whether it matters for the immune response or whether it will replicate in another cohort. Those are biological questions, and statistics alone cannot answer them."
+  },
+  {
+    "objectID": "posts/2026-12-p-valor/index.html#your-turn",
+    "href": "posts/2026-12-p-valor/index.html#your-turn",
+    "title": "What p < 0.05 doesn’t tell you about your cells",
+    "section": "Your turn",
+    "text": "Your turn\nChange the infected group’s mean = 10 to mean = 12 and run it again. What happens to the distribution? And with 3 samples per group instead of 5?"
   },
   {
     "objectID": "index.html",
     "href": "index.html",
     "title": "RNA bytes",
     "section": "",
-    "text": "Imunologia\n\n\nUm estudo alemão mediu autoanticorpos contra o receptor que sente o cálcio em pacientes renais e testou, no laboratório, o que eles fazem com as células dos vasos.\n\n21 de dezembro de 2026\n\n\nNenhum item correspondente"
+    "text": "Immunology\n\n\nA German study measured autoantibodies against the receptor that senses calcium in kidney patients and tested, in the lab, what they do to blood vessel cells.\n\nDec 21, 2026\n\n\nNo matching items"
   },
   {
-    "objectID": "index.html#rna-bytes-no-seu-e-mail",
-    "href": "index.html#rna-bytes-no-seu-e-mail",
+    "objectID": "index.html#rna-bytes-in-your-inbox",
+    "href": "index.html#rna-bytes-in-your-inbox",
     "title": "RNA bytes",
-    "section": "RNA bytes no seu e-mail",
-    "text": "RNA bytes no seu e-mail\nUm achado por semana, dissecado: o dado, a estatística e a interpretação imunológica.\n\n\n Quero receber"
+    "section": "RNA bytes in your inbox",
+    "text": "RNA bytes in your inbox\nOne finding a week, dissected: the data, the statistics and the immunological reading.\n\n\n Sign me up"
   },
   {
-    "objectID": "posts/2026-12-casr-autoanticorpos/index.html",
-    "href": "posts/2026-12-casr-autoanticorpos/index.html",
-    "title": "Anticorpos contra o sensor de cálcio: o que eles têm a ver com o coração de quem faz diálise?",
-    "section": "",
-    "text": "DicaEm uma frase\n\n\n\nPacientes em diálise com doença cardiovascular tinham menos anticorpos contra o receptor que sente o cálcio. Mas, no laboratório, esses mesmos anticorpos empurraram células dos vasos para um caminho parecido com o de formar osso."
-  },
-  {
-    "objectID": "posts/2026-12-casr-autoanticorpos/index.html#por-que-estudar-isso",
-    "href": "posts/2026-12-casr-autoanticorpos/index.html#por-que-estudar-isso",
-    "title": "Anticorpos contra o sensor de cálcio: o que eles têm a ver com o coração de quem faz diálise?",
-    "section": "Por que estudar isso",
-    "text": "Por que estudar isso\nQuem tem doença renal crônica avançada, seja em diálise ou depois de um transplante, morre com muita frequência de problemas no coração e nos vasos. Uma parte dessa história é o cálcio: o rim ajuda a manter o cálcio do corpo em equilíbrio e, quando ele falha, o cálcio pode se depositar onde não deveria, como na parede das artérias. A artéria calcificada fica rígida, como um cano endurecido, e isso sobrecarrega o coração.\nA pergunta do estudo é se o sistema imune participa disso. Mais especificamente: anticorpos que o próprio corpo produz contra um “sensor de cálcio” mudam com a doença cardiovascular e afetam as células dos vasos?"
-  },
-  {
-    "objectID": "posts/2026-12-casr-autoanticorpos/index.html#o-tipo-de-molécula-um-receptor-que-sente-o-cálcio",
-    "href": "posts/2026-12-casr-autoanticorpos/index.html#o-tipo-de-molécula-um-receptor-que-sente-o-cálcio",
-    "title": "Anticorpos contra o sensor de cálcio: o que eles têm a ver com o coração de quem faz diálise?",
-    "section": "O tipo de molécula: um receptor que sente o cálcio",
-    "text": "O tipo de molécula: um receptor que sente o cálcio\nO CaSR (receptor sensor de cálcio) é uma espécie de antena na superfície das células. Ele percebe quanto cálcio há ao redor e avisa a célula, que reage. Ele é famoso nas glândulas paratireoides, que controlam o cálcio do sangue, mas também existe nas células dos vasos.\nAutoanticorpos são anticorpos que reconhecem algo do próprio corpo. Alguns deles não destroem o alvo: eles se encaixam na antena e a ligam, como se fossem o sinal natural. É esse tipo de anticorpo que o estudo investiga."
-  },
-  {
-    "objectID": "posts/2026-12-casr-autoanticorpos/index.html#o-tipo-de-estudo",
-    "href": "posts/2026-12-casr-autoanticorpos/index.html#o-tipo-de-estudo",
-    "title": "Anticorpos contra o sensor de cálcio: o que eles têm a ver com o coração de quem faz diálise?",
-    "section": "O tipo de estudo",
-    "text": "O tipo de estudo\nO trabalho tem duas partes.\n1. Observação de pacientes (estudo retrospectivo). Os pesquisadores usaram amostras de sangue já guardadas no hospital Charité, em Berlim:\n\n75 pacientes em hemodiálise na fila do transplante, comparados com 25 pessoas saudáveis;\ndois grupos de 25 pacientes transplantados, com e sem complicações cardiovasculares, acompanhados antes do transplante e 1 semana, 1 mês, 3, 6 e 12 meses depois.\n\nOs anticorpos foram medidos com um teste comercial, em unidades por mililitro (U/ml).\n2. Experimentos de bancada. Eles purificaram os anticorpos (a fração IgG) do sangue de transplantados e testaram o que esses anticorpos fazem em três sistemas diferentes: leveduras modificadas, células humanas cultivadas com o receptor e células de vaso e células-tronco."
-  },
-  {
-    "objectID": "posts/2026-12-casr-autoanticorpos/index.html#o-que-eles-encontraram-nos-pacientes",
-    "href": "posts/2026-12-casr-autoanticorpos/index.html#o-que-eles-encontraram-nos-pacientes",
-    "title": "Anticorpos contra o sensor de cálcio: o que eles têm a ver com o coração de quem faz diálise?",
-    "section": "O que eles encontraram nos pacientes",
-    "text": "O que eles encontraram nos pacientes\nQuem faz diálise tem menos desses anticorpos. Pessoas saudáveis tinham em média cerca de 12 U/ml. Nos pacientes em hemodiálise os valores eram mais baixos, e a diferença foi estatisticamente muito forte (P &lt; 0,0001). A queda acompanhava mais a doença cardiovascular do que o diabetes: diabéticos sem doença cardiovascular ficavam perto de 10 U/ml.\nQuanto mais tempo de diálise, menos anticorpo, mas só em um grupo. Nos diabéticos com doença cardiovascular, os níveis caíam à medida que aumentava o tempo de diálise. A correlação foi bem forte (R = −0,94; P = 0,006). Sem doença cardiovascular, essa relação não apareceu (P = 0,20).\n\n\n\n\n\n\nNotaLendo os números com calma\n\n\n\nUma correlação de −0,94 quer dizer que as duas coisas andam quase juntas, em sentidos opostos. Mas esse cálculo usou cerca de 9 pessoas por subgrupo. Com tão poucos pontos, um ou dois pacientes podem mudar muito o resultado. É um sinal interessante, não uma prova.\n\n\nDepois do transplante, os grupos seguiram caminhos diferentes. Nos pacientes sem complicações cardiovasculares, os anticorpos caíram de cerca de 9 para 6 U/ml entre 3 e 12 meses. Nos pacientes com complicações, eles ficaram baixos (abaixo de 5 U/ml) antes e durante todo o primeiro ano. O cálcio no sangue também se comportou diferente: no grupo com complicações ele caiu nas primeiras semanas e meses, com a maior diferença entre 1 semana e 1 mês após o transplante."
-  },
-  {
-    "objectID": "posts/2026-12-casr-autoanticorpos/index.html#o-que-os-anticorpos-fazem-com-as-células",
-    "href": "posts/2026-12-casr-autoanticorpos/index.html#o-que-os-anticorpos-fazem-com-as-células",
-    "title": "Anticorpos contra o sensor de cálcio: o que eles têm a ver com o coração de quem faz diálise?",
-    "section": "O que os anticorpos fazem com as células",
-    "text": "O que os anticorpos fazem com as células\nAqui está a parte mecanística, testada em três níveis.\nNa levedura. Os pesquisadores usaram leveduras modificadas que só crescem quando o receptor liga um “interruptor” interno chamado Gq/11. O cálcio fez a levedura crescer, e os anticorpos dos transplantados também. O cinacalcet, um remédio que age no próprio sensor de cálcio, em dose alta reverteu o efeito dos anticorpos.\nEm células humanas. Em células que tinham o receptor, os anticorpos ligaram uma via de sinalização chamada ERK: o sinal subiu cerca de 2,5 vezes em 5 minutos e voltou ao normal em 45 minutos. Em células sem o receptor, nada aconteceu. Quando os pesquisadores desligaram o interruptor Gq/11, o efeito sumiu. Anticorpos de pessoas saudáveis não fizeram nada.\nEm células de vaso e células-tronco. Num meio que estimula a formação de osso, os anticorpos dos transplantados aumentaram de 4 a 5 vezes a atividade da fosfatase alcalina, uma enzima que indica que a célula está assumindo características de célula de osso, um passo típico da calcificação. O cinacalcet reduziu esse efeito mais ou menos pela metade, e bloquear a via ERK também."
-  },
-  {
-    "objectID": "posts/2026-12-casr-autoanticorpos/index.html#o-quebra-cabeça",
-    "href": "posts/2026-12-casr-autoanticorpos/index.html#o-quebra-cabeça",
-    "title": "Anticorpos contra o sensor de cálcio: o que eles têm a ver com o coração de quem faz diálise?",
-    "section": "O quebra-cabeça",
-    "text": "O quebra-cabeça\nSe os anticorpos empurram as células para a calcificação, por que justamente os pacientes com doença cardiovascular têm menos deles? O estudo não resolve isso, e os autores levantam algumas possibilidades:\n\nRemédios e imunossupressão podem baixar os anticorpos e mudar o cálcio no sangue: imunossupressores depois do transplante, bloqueadores de canal de cálcio, inibidores da ECA.\nA doença dos vasos pode mudar a própria produção de anticorpos, por exemplo liberando restos de células que estimulam o sistema imune.\nA IgG purificada contém muitos anticorpos diferentes. Como o cinacalcet não bloqueou tudo, outros anticorpos podem estar contribuindo."
-  },
-  {
-    "objectID": "posts/2026-12-casr-autoanticorpos/index.html#o-que-não-dá-para-concluir",
-    "href": "posts/2026-12-casr-autoanticorpos/index.html#o-que-não-dá-para-concluir",
-    "title": "Anticorpos contra o sensor de cálcio: o que eles têm a ver com o coração de quem faz diálise?",
-    "section": "O que não dá para concluir",
-    "text": "O que não dá para concluir\n\nÉ um estudo pequeno, exploratório e retrospectivo: mostra associações, não causa.\nHá muitos fatores de confusão: outras doenças, remédios, tempo e tipo de diálise.\nParte dos experimentos usou células de um único doador, e a quantidade do receptor variou entre as linhagens.\nOs próprios autores pedem estudos maiores, prospectivos e controlados."
-  },
-  {
-    "objectID": "posts/2026-12-casr-autoanticorpos/index.html#por-que-isso-importa",
-    "href": "posts/2026-12-casr-autoanticorpos/index.html#por-que-isso-importa",
-    "title": "Anticorpos contra o sensor de cálcio: o que eles têm a ver com o coração de quem faz diálise?",
-    "section": "Por que isso importa",
-    "text": "Por que isso importa\nO trabalho reforça uma ideia que vem ganhando espaço: o sistema imune pode “conversar” com o metabolismo por meio de anticorpos que ligam receptores, em vez de destruí-los. Se isso se confirmar, esses anticorpos ou a via que eles ativam podem virar marcadores de risco ou alvos de tratamento em pacientes renais."
-  },
-  {
-    "objectID": "posts/2026-12-casr-autoanticorpos/index.html#sua-vez",
-    "href": "posts/2026-12-casr-autoanticorpos/index.html#sua-vez",
-    "title": "Anticorpos contra o sensor de cálcio: o que eles têm a ver com o coração de quem faz diálise?",
-    "section": "Sua vez",
-    "text": "Sua vez\nSe você fosse desenhar o próximo estudo, o que mediria junto com os anticorpos para testar se eles têm a ver com a calcificação dentro dos pacientes? E como separaria o efeito dos remédios do efeito da doença? Responda por e-mail ou nos comentários.\n\nArtigo original: Moll G, Adu-Gyamfi M, Luecht C et al. Calcium sensing receptor GPCR-autoantibody signaling and mechanistic studies of calcium-homeostasis in hemodialysis and kidney transplant patients. Frontiers in Immunology, 2026. doi:10.3389/fimmu.2026.1717199"
-  },
-  {
-    "objectID": "posts/2026-12-p-valor/index.html",
-    "href": "posts/2026-12-p-valor/index.html",
+    "objectID": "pt/posts/2026-12-p-valor/index.html",
+    "href": "pt/posts/2026-12-p-valor/index.html",
     "title": "O que o p < 0,05 não diz sobre a sua célula",
     "section": "",
-    "text": "Você comparou a expressão de um gene entre infectados e controles e obteve p = 0,03. O que exatamente isso quer dizer?"
+    "text": "🇬🇧 Read in English"
   },
   {
-    "objectID": "posts/2026-12-p-valor/index.html#a-pergunta",
-    "href": "posts/2026-12-p-valor/index.html#a-pergunta",
+    "objectID": "pt/posts/2026-12-p-valor/index.html#a-pergunta",
+    "href": "pt/posts/2026-12-p-valor/index.html#a-pergunta",
     "title": "O que o p < 0,05 não diz sobre a sua célula",
-    "section": "",
-    "text": "Você comparou a expressão de um gene entre infectados e controles e obteve p = 0,03. O que exatamente isso quer dizer?"
+    "section": "A pergunta",
+    "text": "A pergunta\nVocê comparou a expressão de um gene entre infectados e controles e obteve p = 0,03. O que exatamente isso quer dizer?"
   },
   {
-    "objectID": "posts/2026-12-p-valor/index.html#o-dado",
-    "href": "posts/2026-12-p-valor/index.html#o-dado",
+    "objectID": "pt/posts/2026-12-p-valor/index.html#o-dado",
+    "href": "pt/posts/2026-12-p-valor/index.html#o-dado",
     "title": "O que o p < 0,05 não diz sobre a sua célula",
     "section": "O dado",
     "text": "O dado\nAqui o dado é simulado de propósito: assim sabemos a verdade. Vamos gerar dois grupos de 5 amostras sem nenhuma diferença real entre eles e repetir o experimento 10 000 vezes.\n\n\nCódigo\nset.seed(42)\np &lt;- replicate(10000, {\n  controle  &lt;- rnorm(5, mean = 10, sd = 2)\n  infectado &lt;- rnorm(5, mean = 10, sd = 2)   # mesma média: nenhum efeito real\n  t.test(controle, infectado, var.equal = TRUE)$p.value\n})\n\npar(bg = \"white\", fg = \"#334155\", col.axis = \"#334155\", col.lab = \"#334155\")\nhist(p, breaks = 20, col = \"#0E8C7C\", border = \"white\",\n     main = \"\", xlab = \"p-valor\", ylab = \"Número de experimentos\")\nabline(v = 0.05, col = \"#D9472F\", lwd = 2, lty = 2)\n\nmean(p &lt; 0.05)\n\n\n[1] 0.0467\n\n\n\n\n\n\n\n\nFigura 1: Distribuição dos p-valores quando não existe diferença real entre os grupos."
   },
   {
-    "objectID": "posts/2026-12-p-valor/index.html#a-estatística",
-    "href": "posts/2026-12-p-valor/index.html#a-estatística",
+    "objectID": "pt/posts/2026-12-p-valor/index.html#a-estatística",
+    "href": "pt/posts/2026-12-p-valor/index.html#a-estatística",
     "title": "O que o p < 0,05 não diz sobre a sua célula",
     "section": "A estatística",
     "text": "A estatística\nSem nenhum efeito real, os p-valores se espalham de forma uniforme entre 0 e 1, e cerca de 5% dos experimentos dão p &lt; 0,05 por puro acaso. É exatamente isso que o limiar de 0,05 promete: errar 5% das vezes quando não há nada.\nAgora imagine testar 20 000 genes num experimento de expressão diferencial. Se nenhum deles mudasse de verdade, ainda assim uns 1 000 passariam do p &lt; 0,05. É por isso que corrigimos para testes múltiplos (FDR, Benjamini-Hochberg) e olhamos o tamanho do efeito, não só o p-valor."
   },
   {
-    "objectID": "posts/2026-12-p-valor/index.html#a-biologia",
-    "href": "posts/2026-12-p-valor/index.html#a-biologia",
+    "objectID": "pt/posts/2026-12-p-valor/index.html#a-biologia",
+    "href": "pt/posts/2026-12-p-valor/index.html#a-biologia",
     "title": "O que o p < 0,05 não diz sobre a sua célula",
     "section": "A biologia",
     "text": "A biologia\nUm p-valor pequeno diz que o dado seria improvável se não houvesse efeito. Ele não diz se o efeito é grande, se importa para a resposta imune ou se vai se repetir em outra coorte. Essas perguntas são biológicas, e a estatística sozinha não responde."
   },
   {
-    "objectID": "posts/2026-12-p-valor/index.html#sua-vez",
-    "href": "posts/2026-12-p-valor/index.html#sua-vez",
+    "objectID": "pt/posts/2026-12-p-valor/index.html#sua-vez",
+    "href": "pt/posts/2026-12-p-valor/index.html#sua-vez",
     "title": "O que o p < 0,05 não diz sobre a sua célula",
     "section": "Sua vez",
     "text": "Sua vez\nMude mean = 10 do grupo infectado para mean = 12 e rode de novo. O que acontece com a distribuição? E se você usar 3 amostras por grupo em vez de 5?"
   },
   {
-    "objectID": "sobre.html",
-    "href": "sobre.html",
+    "objectID": "pt/sobre.html",
+    "href": "pt/sobre.html",
     "title": "Sobre o RNA bytes",
     "section": "",
     "text": "O RNA bytes discute achados de bioinformática aplicada à imunologia e às doenças infecciosas, com foco em scRNA-seq.\nAqui ninguém só roda o código. Cada post percorre três passos:"
   },
   {
-    "objectID": "sobre.html#quem-escreve",
-    "href": "sobre.html#quem-escreve",
+    "objectID": "pt/sobre.html#quem-escreve",
+    "href": "pt/sobre.html#quem-escreve",
     "title": "Sobre o RNA bytes",
     "section": "Quem escreve",
     "text": "Quem escreve\n[SEU NOME] é bioinformata, doutor em bioinformática. [Complete com sua trajetória, linhas de pesquisa e contato.]"
-  },
-  {
-    "objectID": "en/posts/2026-12-p-valor/index.html",
-    "href": "en/posts/2026-12-p-valor/index.html",
-    "title": "What p < 0.05 doesn’t tell you about your cells",
-    "section": "",
-    "text": "You compared a gene’s expression between infected and control samples and got p = 0.03. What exactly does that mean?"
-  },
-  {
-    "objectID": "en/posts/2026-12-p-valor/index.html#the-question",
-    "href": "en/posts/2026-12-p-valor/index.html#the-question",
-    "title": "What p < 0.05 doesn’t tell you about your cells",
-    "section": "",
-    "text": "You compared a gene’s expression between infected and control samples and got p = 0.03. What exactly does that mean?"
-  },
-  {
-    "objectID": "en/posts/2026-12-p-valor/index.html#the-data",
-    "href": "en/posts/2026-12-p-valor/index.html#the-data",
-    "title": "What p < 0.05 doesn’t tell you about your cells",
-    "section": "The data",
-    "text": "The data\nHere the data is simulated on purpose, so we know the truth. We generate two groups of 5 samples with no real difference between them and repeat the experiment 10,000 times.\n\n\nCode\nset.seed(42)\np &lt;- replicate(10000, {\n  control  &lt;- rnorm(5, mean = 10, sd = 2)\n  infected &lt;- rnorm(5, mean = 10, sd = 2)   # same mean: no real effect\n  t.test(control, infected, var.equal = TRUE)$p.value\n})\n\npar(bg = \"white\", fg = \"#334155\", col.axis = \"#334155\", col.lab = \"#334155\")\nhist(p, breaks = 20, col = \"#0E8C7C\", border = \"white\",\n     main = \"\", xlab = \"p-value\", ylab = \"Number of experiments\")\nabline(v = 0.05, col = \"#D9472F\", lwd = 2, lty = 2)\n\nmean(p &lt; 0.05)\n\n\n[1] 0.0467\n\n\n\n\n\n\n\n\nFigure 1: Distribution of p-values when there is no real difference between groups."
-  },
-  {
-    "objectID": "en/posts/2026-12-p-valor/index.html#the-statistics",
-    "href": "en/posts/2026-12-p-valor/index.html#the-statistics",
-    "title": "What p < 0.05 doesn’t tell you about your cells",
-    "section": "The statistics",
-    "text": "The statistics\nWith no real effect, p-values spread evenly between 0 and 1, and about 5% of experiments give p &lt; 0.05 by pure chance. That is exactly what the 0.05 threshold promises: being wrong 5% of the time when there is nothing there.\nNow imagine testing 20,000 genes in a differential expression experiment. Even if none truly changed, around 1,000 would pass p &lt; 0.05. That is why we correct for multiple testing (FDR, Benjamini-Hochberg) and look at effect size, not just the p-value."
-  },
-  {
-    "objectID": "en/posts/2026-12-p-valor/index.html#the-biology",
-    "href": "en/posts/2026-12-p-valor/index.html#the-biology",
-    "title": "What p < 0.05 doesn’t tell you about your cells",
-    "section": "The biology",
-    "text": "The biology\nA small p-value says the data would be unlikely if there were no effect. It does not say whether the effect is large, whether it matters for the immune response or whether it will replicate in another cohort. Those are biological questions, and statistics alone cannot answer them."
-  },
-  {
-    "objectID": "en/posts/2026-12-p-valor/index.html#your-turn",
-    "href": "en/posts/2026-12-p-valor/index.html#your-turn",
-    "title": "What p < 0.05 doesn’t tell you about your cells",
-    "section": "Your turn",
-    "text": "Your turn\nChange the infected group’s mean = 10 to mean = 12 and run it again. What happens to the distribution? And with 3 samples per group instead of 5?"
-  },
-  {
-    "objectID": "en/index.html",
-    "href": "en/index.html",
-    "title": "RNA bytes",
-    "section": "",
-    "text": "Immunology\n\n\nA German study measured autoantibodies against the receptor that senses calcium in kidney patients and tested, in the lab, what they do to blood vessel cells.\n\nDec 21, 2026\n\n\nNo matching items"
-  },
-  {
-    "objectID": "en/index.html#rna-bytes-in-your-inbox",
-    "href": "en/index.html#rna-bytes-in-your-inbox",
-    "title": "RNA bytes",
-    "section": "RNA bytes in your inbox",
-    "text": "RNA bytes in your inbox\nOne finding a week, dissected: the data, the statistics and the immunological reading.\n\n\n Sign me up"
   }
 ]

@@ -1,15 +1,16 @@
 <!DOCTYPE html>
-<html xmlns="http://www.w3.org/1999/xhtml" lang="pt" xml:lang="pt"><head>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
 <meta name="generator" content="quarto-1.11.10">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="author" content="[SEU NOME]">
-<meta name="description" content="Uma simulação de dois minutos para entender o que o p-valor mede, e por que testar milhares de genes muda tudo.">
+<meta name="author" content="[YOUR NAME]">
+<meta name="dcterms.date" content="2026-12-19">
+<meta name="description" content="A two-minute simulation to understand what a p-value measures, and why testing thousands of genes changes everything.">
 
-<title>O que o p &lt; 0,05 não diz sobre a sua célula – RNA bytes</title>
+<title>What p &lt; 0.05 doesn’t tell you about your cells – RNA bytes</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -98,17 +99,17 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     "s"
   ],
   "language": {
-    "search-no-results-text": "Nenhum resultado",
-    "search-matching-documents-text": "documentos correspondentes",
-    "search-copy-link-title": "Copiar link para a busca",
-    "search-hide-matches-text": "Esconder correspondências adicionais",
-    "search-more-match-text": "mais correspondência neste documento",
-    "search-more-matches-text": "mais correspondências neste documento",
-    "search-clear-button-title": "Limpar",
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
     "search-text-placeholder": "",
-    "search-detached-cancel-button-title": "Cancelar",
-    "search-submit-button-title": "Enviar",
-    "search-label": "Procurar"
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
   }
 }</script>
 <style>
@@ -130,17 +131,23 @@ background: #0B1430;
 </style>
 
 
-<meta property="og:title" content="O que o p < 0,05 não diz sobre a sua célula – RNA bytes">
-<meta property="og:description" content="Uma simulação de dois minutos para entender o que o p-valor mede, e por que testar milhares de genes muda tudo.">
-<meta property="og:image" content="https://oh-denny.github.io/rna-bytes/posts/2026-12-p-valor/capa.svg">
+<meta property="og:title" content="What p < 0.05 doesn’t tell you about your cells – RNA bytes">
+<meta property="og:description" content="A two-minute simulation to understand what a p-value measures, and why testing thousands of genes changes everything.">
+<meta property="og:image" content="https://oh-denny.github.io/rna-bytes/posts/2026-12-p-valor/capa.png">
 <meta property="og:site_name" content="RNA bytes">
+<meta property="og:image:height" content="630">
+<meta property="og:image:width" content="1200">
+<meta name="twitter:title" content="What p < 0.05 doesn’t tell you about your cells – RNA bytes">
+<meta name="twitter:description" content="A two-minute simulation to understand what a p-value measures, and why testing thousands of genes changes everything.">
+<meta name="twitter:image" content="https://oh-denny.github.io/rna-bytes/posts/2026-12-p-valor/capa.png">
+<meta name="twitter:card" content="summary_large_image">
 </head>
 
-<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Saltar para o conteúdo principal</a>
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top quarto-banner">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Sítio">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a href="../../index.html" class="navbar-brand navbar-brand-logo">
@@ -148,46 +155,46 @@ background: #0B1430;
     <img src="../../logo.svg" alt="RNA bytes" class="navbar-logo dark-content">
     </a>
   </div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Alternar de navegação" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll me-auto">
   <li class="nav-item">
     <a class="nav-link" href="../../index.html"> 
-<span class="menu-text">NOTÍCIAS</span></a>
+<span class="menu-text">NEWS</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="../../index.html#category=scRNA-seq"> 
 <span class="menu-text">SCRNA-SEQ</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="../../index.html#category=Doenças infecciosas"> 
-<span class="menu-text">DOENÇAS INFECCIOSAS</span></a>
+    <a class="nav-link" href="../../index.html#category=Infectious diseases"> 
+<span class="menu-text">INFECTIOUS DISEASES</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="../../index.html#category=Métodos"> 
-<span class="menu-text">MÉTODOS</span></a>
+    <a class="nav-link" href="../../index.html#category=Methods"> 
+<span class="menu-text">METHODS</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="../../sobre.html"> 
-<span class="menu-text">SOBRE</span></a>
+    <a class="nav-link" href="../../about.html"> 
+<span class="menu-text">ABOUT</span></a>
   </li>  
 </ul>
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item">
     <a class="nav-link" href="../../index.html"> 
-<span class="menu-text">PT</span></a>
+<span class="menu-text">EN</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="../../en/index.html"> 
-<span class="menu-text">EN</span></a>
+    <a class="nav-link" href="../../pt/index.html"> 
+<span class="menu-text">PT</span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
 </div>
-            <div id="quarto-search" class="" title="Procurar"></div>
+            <div id="quarto-search" class="" title="Search"></div>
       </div> <!-- /container-fluid -->
     </nav>
 </header>
@@ -195,15 +202,15 @@ background: #0B1430;
 <header id="title-block-header" class="quarto-title-block default page-columns page-full">
   <div class="quarto-title-banner page-columns page-full">
     <div class="quarto-title column-body">
-      <h1 class="title">O que o p &lt; 0,05 não diz sobre a sua célula</h1>
+      <h1 class="title">What p &lt; 0.05 doesn’t tell you about your cells</h1>
                   <div>
         <div class="description">
-          Uma simulação de dois minutos para entender o que o p-valor mede, e por que testar milhares de genes muda tudo.
+          A two-minute simulation to understand what a p-value measures, and why testing thousands of genes changes everything.
         </div>
       </div>
                           <div class="quarto-categories">
-                <div class="quarto-category">Estatística</div>
-                <div class="quarto-category">Métodos</div>
+                <div class="quarto-category">Statistics</div>
+                <div class="quarto-category">Methods</div>
               </div>
                   </div>
   </div>
@@ -212,16 +219,16 @@ background: #0B1430;
   <div class="quarto-title-meta">
 
       <div>
-      <div class="quarto-title-meta-heading">Autor</div>
+      <div class="quarto-title-meta-heading">Author</div>
       <div class="quarto-title-meta-contents">
-               <p>[SEU NOME] </p>
+               <p>[YOUR NAME] </p>
             </div>
     </div>
       
       <div>
-      <div class="quarto-title-meta-heading">Data de Publicação</div>
+      <div class="quarto-title-meta-heading">Published</div>
       <div class="quarto-title-meta-contents">
-        <p class="date">19 de dezembro de 2026</p>
+        <p class="date">December 19, 2026</p>
       </div>
     </div>
     
@@ -234,14 +241,14 @@ background: #0B1430;
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
         <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
-    <h2 id="toc-title">Nesta matéria</h2>
+    <h2 id="toc-title">In this story</h2>
    
   <ul>
-  <li><a href="#a-pergunta" id="toc-a-pergunta" class="nav-link active" data-scroll-target="#a-pergunta">A pergunta</a></li>
-  <li><a href="#o-dado" id="toc-o-dado" class="nav-link" data-scroll-target="#o-dado">O dado</a></li>
-  <li><a href="#a-estatística" id="toc-a-estatística" class="nav-link" data-scroll-target="#a-estatística">A estatística</a></li>
-  <li><a href="#a-biologia" id="toc-a-biologia" class="nav-link" data-scroll-target="#a-biologia">A biologia</a></li>
-  <li><a href="#sua-vez" id="toc-sua-vez" class="nav-link" data-scroll-target="#sua-vez">Sua vez</a></li>
+  <li><a href="#the-question" id="toc-the-question" class="nav-link active" data-scroll-target="#the-question">The question</a></li>
+  <li><a href="#the-data" id="toc-the-data" class="nav-link" data-scroll-target="#the-data">The data</a></li>
+  <li><a href="#the-statistics" id="toc-the-statistics" class="nav-link" data-scroll-target="#the-statistics">The statistics</a></li>
+  <li><a href="#the-biology" id="toc-the-biology" class="nav-link" data-scroll-target="#the-biology">The biology</a></li>
+  <li><a href="#your-turn" id="toc-your-turn" class="nav-link" data-scroll-target="#your-turn">Your turn</a></li>
   </ul>
 </nav>
     </div>
@@ -252,59 +259,60 @@ background: #0B1430;
 
 
 
-<section id="a-pergunta" class="level2">
-<h2 class="anchored" data-anchor-id="a-pergunta">A pergunta</h2>
-<p>Você comparou a expressão de um gene entre infectados e controles e obteve <strong>p = 0,03</strong>. O que exatamente isso quer dizer?</p>
+<p><a href="../../pt/posts/2026-12-p-valor/index.html">🇧🇷 Leia em português</a></p>
+<section id="the-question" class="level2">
+<h2 class="anchored" data-anchor-id="the-question">The question</h2>
+<p>You compared a gene’s expression between infected and control samples and got <strong>p = 0.03</strong>. What exactly does that mean?</p>
 </section>
-<section id="o-dado" class="level2">
-<h2 class="anchored" data-anchor-id="o-dado">O dado</h2>
-<p>Aqui o dado é simulado de propósito: assim sabemos a verdade. Vamos gerar dois grupos de 5 amostras <strong>sem nenhuma diferença real</strong> entre eles e repetir o experimento 10 000 vezes.</p>
+<section id="the-data" class="level2">
+<h2 class="anchored" data-anchor-id="the-data">The data</h2>
+<p>Here the data is simulated on purpose, so we know the truth. We generate two groups of 5 samples <strong>with no real difference</strong> between them and repeat the experiment 10,000 times.</p>
 <div class="cell">
 <details open="" class="code-fold">
-<summary>Código</summary>
+<summary>Code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">set.seed</span>(<span class="dv">42</span>)</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>p <span class="ot">&lt;-</span> <span class="fu">replicate</span>(<span class="dv">10000</span>, {</span>
-<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>  controle  <span class="ot">&lt;-</span> <span class="fu">rnorm</span>(<span class="dv">5</span>, <span class="at">mean =</span> <span class="dv">10</span>, <span class="at">sd =</span> <span class="dv">2</span>)</span>
-<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>  infectado <span class="ot">&lt;-</span> <span class="fu">rnorm</span>(<span class="dv">5</span>, <span class="at">mean =</span> <span class="dv">10</span>, <span class="at">sd =</span> <span class="dv">2</span>)   <span class="co"># mesma média: nenhum efeito real</span></span>
-<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>  <span class="fu">t.test</span>(controle, infectado, <span class="at">var.equal =</span> <span class="cn">TRUE</span>)<span class="sc">$</span>p.value</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>  control  <span class="ot">&lt;-</span> <span class="fu">rnorm</span>(<span class="dv">5</span>, <span class="at">mean =</span> <span class="dv">10</span>, <span class="at">sd =</span> <span class="dv">2</span>)</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>  infected <span class="ot">&lt;-</span> <span class="fu">rnorm</span>(<span class="dv">5</span>, <span class="at">mean =</span> <span class="dv">10</span>, <span class="at">sd =</span> <span class="dv">2</span>)   <span class="co"># same mean: no real effect</span></span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>  <span class="fu">t.test</span>(control, infected, <span class="at">var.equal =</span> <span class="cn">TRUE</span>)<span class="sc">$</span>p.value</span>
 <span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a>})</span>
 <span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a><span class="fu">par</span>(<span class="at">bg =</span> <span class="st">"white"</span>, <span class="at">fg =</span> <span class="st">"#334155"</span>, <span class="at">col.axis =</span> <span class="st">"#334155"</span>, <span class="at">col.lab =</span> <span class="st">"#334155"</span>)</span>
 <span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a><span class="fu">hist</span>(p, <span class="at">breaks =</span> <span class="dv">20</span>, <span class="at">col =</span> <span class="st">"#0E8C7C"</span>, <span class="at">border =</span> <span class="st">"white"</span>,</span>
-<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a>     <span class="at">main =</span> <span class="st">""</span>, <span class="at">xlab =</span> <span class="st">"p-valor"</span>, <span class="at">ylab =</span> <span class="st">"Número de experimentos"</span>)</span>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a>     <span class="at">main =</span> <span class="st">""</span>, <span class="at">xlab =</span> <span class="st">"p-value"</span>, <span class="at">ylab =</span> <span class="st">"Number of experiments"</span>)</span>
 <span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a><span class="fu">abline</span>(<span class="at">v =</span> <span class="fl">0.05</span>, <span class="at">col =</span> <span class="st">"#D9472F"</span>, <span class="at">lwd =</span> <span class="dv">2</span>, <span class="at">lty =</span> <span class="dv">2</span>)</span>
 <span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a><span class="fu">mean</span>(p <span class="sc">&lt;</span> <span class="fl">0.05</span>)</span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
+<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a><span class="fu">mean</span>(p <span class="sc">&lt;</span> <span class="fl">0.05</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output cell-output-stdout">
 <pre><code>[1] 0.0467</code></pre>
 </div>
 <div class="cell-output-display">
-<div id="fig-nulo" class="quarto-float quarto-figure quarto-figure-center anchored">
+<div id="fig-null" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
-<div aria-describedby="fig-nulo-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="index_files/figure-html/fig-nulo-1.svg" class="img-fluid figure-img">
+<div aria-describedby="fig-null-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="index_files/figure-html/fig-null-1.svg" class="img-fluid figure-img">
 </div>
-<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-nulo-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figura&nbsp;1: Distribuição dos p-valores quando não existe diferença real entre os grupos.
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-null-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;1: Distribution of p-values when there is no real difference between groups.
 </figcaption>
 </figure>
 </div>
 </div>
 </div>
 </section>
-<section id="a-estatística" class="level2">
-<h2 class="anchored" data-anchor-id="a-estatística">A estatística</h2>
-<p>Sem nenhum efeito real, os p-valores se espalham de forma uniforme entre 0 e 1, e cerca de <strong>5% dos experimentos dão p &lt; 0,05 por puro acaso</strong>. É exatamente isso que o limiar de 0,05 promete: errar 5% das vezes quando não há nada.</p>
-<p>Agora imagine testar <strong>20 000 genes</strong> num experimento de expressão diferencial. Se nenhum deles mudasse de verdade, ainda assim uns 1 000 passariam do p &lt; 0,05. É por isso que corrigimos para testes múltiplos (FDR, Benjamini-Hochberg) e olhamos o tamanho do efeito, não só o p-valor.</p>
+<section id="the-statistics" class="level2">
+<h2 class="anchored" data-anchor-id="the-statistics">The statistics</h2>
+<p>With no real effect, p-values spread evenly between 0 and 1, and about <strong>5% of experiments give p &lt; 0.05 by pure chance</strong>. That is exactly what the 0.05 threshold promises: being wrong 5% of the time when there is nothing there.</p>
+<p>Now imagine testing <strong>20,000 genes</strong> in a differential expression experiment. Even if none truly changed, around 1,000 would pass p &lt; 0.05. That is why we correct for multiple testing (FDR, Benjamini-Hochberg) and look at effect size, not just the p-value.</p>
 </section>
-<section id="a-biologia" class="level2">
-<h2 class="anchored" data-anchor-id="a-biologia">A biologia</h2>
-<p>Um p-valor pequeno diz que o dado seria improvável <em>se não houvesse efeito</em>. Ele não diz se o efeito é grande, se importa para a resposta imune ou se vai se repetir em outra coorte. Essas perguntas são biológicas, e a estatística sozinha não responde.</p>
+<section id="the-biology" class="level2">
+<h2 class="anchored" data-anchor-id="the-biology">The biology</h2>
+<p>A small p-value says the data would be unlikely <em>if there were no effect</em>. It does not say whether the effect is large, whether it matters for the immune response or whether it will replicate in another cohort. Those are biological questions, and statistics alone cannot answer them.</p>
 </section>
-<section id="sua-vez" class="level2">
-<h2 class="anchored" data-anchor-id="sua-vez">Sua vez</h2>
-<p>Mude <code>mean = 10</code> do grupo infectado para <code>mean = 12</code> e rode de novo. O que acontece com a distribuição? E se você usar 3 amostras por grupo em vez de 5?</p>
+<section id="your-turn" class="level2">
+<h2 class="anchored" data-anchor-id="your-turn">Your turn</h2>
+<p>Change the infected group’s <code>mean = 10</code> to <code>mean = 12</code> and run it again. What happens to the distribution? And with 3 samples per group instead of 5?</p>
 
 
 </section>
@@ -335,12 +343,12 @@ Figura&nbsp;1: Distribuição dos p-valores quando não existe diferença real e
       // flash "checked"
       button.classList.add('code-copy-button-checked');
       var currentTitle = button.getAttribute("title");
-      button.setAttribute("title", "Copiada");
+      button.setAttribute("title", "Copied!");
       let tooltip;
       if (window.bootstrap) {
         button.setAttribute("data-bs-toggle", "tooltip");
         button.setAttribute("data-bs-placement", "left");
-        button.setAttribute("data-bs-title", "Copiada");
+        button.setAttribute("data-bs-title", "Copied!");
         tooltip = new bootstrap.Tooltip(button, 
           { trigger: "manual", 
             customClass: "code-copy-button-tooltip",
@@ -784,13 +792,13 @@ Figura&nbsp;1: Distribuição dos p-valores quando não existe diferença real e
   });
   </script>
   <script type="application/javascript">
-  window.quartoScrollableRegionsLabels = {"code":"Código deslocável","output":"Saída deslocável"};
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
 </div> <!-- /content -->
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p><strong>RNA bytes</strong> — bioinformática aplicada à imunologia e às doenças infecciosas, para quem quer entender o dado e não só rodar o código.</p>
+<p><strong>RNA bytes</strong> — bioinformatics applied to immunology and infectious diseases, for people who want to understand the data, not just run the code.</p>
 </div>   
     <div class="nav-footer-center">
       &nbsp;

@@ -1,0 +1,322 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss  xmlns:atom="http://www.w3.org/2005/Atom" 
+      xmlns:media="http://search.yahoo.com/mrss/" 
+      xmlns:content="http://purl.org/rss/1.0/modules/content/" 
+      xmlns:dc="http://purl.org/dc/elements/1.1/" 
+      version="2.0">
+<channel>
+<title>RNA bytes</title>
+<link>https://oh-denny.github.io/rna-bytes/pt/</link>
+<atom:link href="https://oh-denny.github.io/rna-bytes/pt/index.xml" rel="self" type="application/rss+xml"/>
+<description>News and analysis on bioinformatics applied to immunology and infectious diseases.</description>
+<image>
+<url>https://oh-denny.github.io/rna-bytes/posts/2026-12-casr-autoantibodies/capa.png</url>
+<title>RNA bytes</title>
+<link>https://oh-denny.github.io/rna-bytes/pt/</link>
+<height>76</height>
+<width>144</width>
+</image>
+<generator>quarto-1.11.10</generator>
+<lastBuildDate>Mon, 21 Dec 2026 03:00:00 GMT</lastBuildDate>
+<item>
+  <title>Anticorpos contra o sensor de cálcio: o que eles têm a ver com o coração de quem faz diálise?</title>
+  <dc:creator>[SEU NOME]</dc:creator>
+  <link>https://oh-denny.github.io/rna-bytes/pt/posts/2026-12-casr-autoanticorpos/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p><a href="../../../posts/2026-12-casr-autoantibodies/index.html">🇬🇧 Read in English</a></p>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Dica</span>Em uma frase
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Pacientes em diálise com doença cardiovascular tinham <strong>menos</strong> anticorpos contra o receptor que sente o cálcio. Mas, no laboratório, esses mesmos anticorpos empurraram células dos vasos para um caminho parecido com o de formar osso.</p>
+</div>
+</div>
+<section id="por-que-estudar-isso" class="level2">
+<h2 class="anchored" data-anchor-id="por-que-estudar-isso">Por que estudar isso</h2>
+<p>Quem tem doença renal crônica avançada, seja em diálise ou depois de um transplante, morre com muita frequência de problemas no coração e nos vasos. Uma parte dessa história é o cálcio: o rim ajuda a manter o cálcio do corpo em equilíbrio e, quando ele falha, o cálcio pode se depositar onde não deveria, como na parede das artérias. A artéria calcificada fica rígida, como um cano endurecido, e isso sobrecarrega o coração.</p>
+<p>A pergunta do estudo é se o sistema imune participa disso. Mais especificamente: anticorpos que o próprio corpo produz contra um “sensor de cálcio” mudam com a doença cardiovascular e afetam as células dos vasos?</p>
+</section>
+<section id="o-tipo-de-molécula-um-receptor-que-sente-o-cálcio" class="level2">
+<h2 class="anchored" data-anchor-id="o-tipo-de-molécula-um-receptor-que-sente-o-cálcio">O tipo de molécula: um receptor que sente o cálcio</h2>
+<p>O <strong>CaSR</strong> (receptor sensor de cálcio) é uma espécie de antena na superfície das células. Ele percebe quanto cálcio há ao redor e avisa a célula, que reage. Ele é famoso nas glândulas paratireoides, que controlam o cálcio do sangue, mas também existe nas células dos vasos.</p>
+<p><strong>Autoanticorpos</strong> são anticorpos que reconhecem algo do próprio corpo. Alguns deles não destroem o alvo: eles se encaixam na antena e a ligam, como se fossem o sinal natural. É esse tipo de anticorpo que o estudo investiga.</p>
+</section>
+<section id="o-tipo-de-estudo" class="level2">
+<h2 class="anchored" data-anchor-id="o-tipo-de-estudo">O tipo de estudo</h2>
+<p>O trabalho tem duas partes.</p>
+<p><strong>1. Observação de pacientes (estudo retrospectivo).</strong> Os pesquisadores usaram amostras de sangue já guardadas no hospital Charité, em Berlim:</p>
+<ul>
+<li>75 pacientes em hemodiálise na fila do transplante, comparados com 25 pessoas saudáveis;</li>
+<li>dois grupos de 25 pacientes transplantados, com e sem complicações cardiovasculares, acompanhados antes do transplante e 1 semana, 1 mês, 3, 6 e 12 meses depois.</li>
+</ul>
+<p>Os anticorpos foram medidos com um teste comercial, em unidades por mililitro (U/ml).</p>
+<p><strong>2. Experimentos de bancada.</strong> Eles purificaram os anticorpos (a fração IgG) do sangue de transplantados e testaram o que esses anticorpos fazem em três sistemas diferentes: leveduras modificadas, células humanas cultivadas com o receptor e células de vaso e células-tronco.</p>
+</section>
+<section id="o-que-eles-encontraram-nos-pacientes" class="level2">
+<h2 class="anchored" data-anchor-id="o-que-eles-encontraram-nos-pacientes">O que eles encontraram nos pacientes</h2>
+<p><strong>Quem faz diálise tem menos desses anticorpos.</strong> Pessoas saudáveis tinham em média cerca de 12 U/ml. Nos pacientes em hemodiálise os valores eram mais baixos, e a diferença foi estatisticamente muito forte (P &lt; 0,0001). A queda acompanhava mais a doença cardiovascular do que o diabetes: diabéticos <em>sem</em> doença cardiovascular ficavam perto de 10 U/ml.</p>
+<p><strong>Quanto mais tempo de diálise, menos anticorpo, mas só em um grupo.</strong> Nos diabéticos com doença cardiovascular, os níveis caíam à medida que aumentava o tempo de diálise. A correlação foi bem forte (R = −0,94; P = 0,006). Sem doença cardiovascular, essa relação não apareceu (P = 0,20).</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Nota</span>Lendo os números com calma
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Uma correlação de −0,94 quer dizer que as duas coisas andam quase juntas, em sentidos opostos. Mas esse cálculo usou cerca de 9 pessoas por subgrupo. Com tão poucos pontos, um ou dois pacientes podem mudar muito o resultado. É um sinal interessante, não uma prova.</p>
+</div>
+</div>
+<p><strong>Depois do transplante, os grupos seguiram caminhos diferentes.</strong> Nos pacientes sem complicações cardiovasculares, os anticorpos caíram de cerca de 9 para 6 U/ml entre 3 e 12 meses. Nos pacientes com complicações, eles ficaram baixos (abaixo de 5 U/ml) antes e durante todo o primeiro ano. O cálcio no sangue também se comportou diferente: no grupo com complicações ele caiu nas primeiras semanas e meses, com a maior diferença entre 1 semana e 1 mês após o transplante.</p>
+</section>
+<section id="o-que-os-anticorpos-fazem-com-as-células" class="level2">
+<h2 class="anchored" data-anchor-id="o-que-os-anticorpos-fazem-com-as-células">O que os anticorpos fazem com as células</h2>
+<p>Aqui está a parte mecanística, testada em três níveis.</p>
+<p><strong>Na levedura.</strong> Os pesquisadores usaram leveduras modificadas que só crescem quando o receptor liga um “interruptor” interno chamado Gq/11. O cálcio fez a levedura crescer, e os anticorpos dos transplantados também. O cinacalcet, um remédio que age no próprio sensor de cálcio, em dose alta reverteu o efeito dos anticorpos.</p>
+<p><strong>Em células humanas.</strong> Em células que tinham o receptor, os anticorpos ligaram uma via de sinalização chamada ERK: o sinal subiu cerca de 2,5 vezes em 5 minutos e voltou ao normal em 45 minutos. Em células sem o receptor, nada aconteceu. Quando os pesquisadores desligaram o interruptor Gq/11, o efeito sumiu. Anticorpos de pessoas saudáveis não fizeram nada.</p>
+<p><strong>Em células de vaso e células-tronco.</strong> Num meio que estimula a formação de osso, os anticorpos dos transplantados aumentaram de 4 a 5 vezes a atividade da <strong>fosfatase alcalina</strong>, uma enzima que indica que a célula está assumindo características de célula de osso, um passo típico da calcificação. O cinacalcet reduziu esse efeito mais ou menos pela metade, e bloquear a via ERK também.</p>
+</section>
+<section id="o-quebra-cabeça" class="level2">
+<h2 class="anchored" data-anchor-id="o-quebra-cabeça">O quebra-cabeça</h2>
+<p>Se os anticorpos empurram as células para a calcificação, por que justamente os pacientes com doença cardiovascular têm <em>menos</em> deles? O estudo não resolve isso, e os autores levantam algumas possibilidades:</p>
+<ul>
+<li><strong>Remédios e imunossupressão</strong> podem baixar os anticorpos e mudar o cálcio no sangue: imunossupressores depois do transplante, bloqueadores de canal de cálcio, inibidores da ECA.</li>
+<li><strong>A doença dos vasos pode mudar a própria produção de anticorpos</strong>, por exemplo liberando restos de células que estimulam o sistema imune.</li>
+<li><strong>A IgG purificada contém muitos anticorpos diferentes.</strong> Como o cinacalcet não bloqueou tudo, outros anticorpos podem estar contribuindo.</li>
+</ul>
+</section>
+<section id="o-que-não-dá-para-concluir" class="level2">
+<h2 class="anchored" data-anchor-id="o-que-não-dá-para-concluir">O que não dá para concluir</h2>
+<ul>
+<li>É um estudo <strong>pequeno, exploratório e retrospectivo</strong>: mostra associações, não causa.</li>
+<li>Há muitos <strong>fatores de confusão</strong>: outras doenças, remédios, tempo e tipo de diálise.</li>
+<li>Parte dos experimentos usou células de <strong>um único doador</strong>, e a quantidade do receptor variou entre as linhagens.</li>
+<li>Os próprios autores pedem <strong>estudos maiores, prospectivos e controlados</strong>.</li>
+</ul>
+</section>
+<section id="por-que-isso-importa" class="level2">
+<h2 class="anchored" data-anchor-id="por-que-isso-importa">Por que isso importa</h2>
+<p>O trabalho reforça uma ideia que vem ganhando espaço: o sistema imune pode “conversar” com o metabolismo por meio de anticorpos que ligam receptores, em vez de destruí-los. Se isso se confirmar, esses anticorpos ou a via que eles ativam podem virar marcadores de risco ou alvos de tratamento em pacientes renais.</p>
+</section>
+<section id="sua-vez" class="level2">
+<h2 class="anchored" data-anchor-id="sua-vez">Sua vez</h2>
+<p>Se você fosse desenhar o próximo estudo, o que mediria junto com os anticorpos para testar se eles têm a ver com a calcificação <em>dentro</em> dos pacientes? E como separaria o efeito dos remédios do efeito da doença? Responda por e-mail ou nos comentários.</p>
+<hr>
+<p><strong>Artigo original:</strong> Moll G, Adu-Gyamfi M, Luecht C <em>et al.</em> Calcium sensing receptor GPCR-autoantibody signaling and mechanistic studies of calcium-homeostasis in hemodialysis and kidney transplant patients. <em>Frontiers in Immunology</em>, 2026. <a href="https://doi.org/10.3389/fimmu.2026.1717199">doi:10.3389/fimmu.2026.1717199</a></p>
+
+
+</section>
+
+ ]]></description>
+  <category>Imunologia</category>
+  <category>Autoanticorpos</category>
+  <guid>https://oh-denny.github.io/rna-bytes/pt/posts/2026-12-casr-autoanticorpos/</guid>
+  <pubDate>Mon, 21 Dec 2026 03:00:00 GMT</pubDate>
+  <media:content url="https://oh-denny.github.io/rna-bytes/pt/posts/2026-12-casr-autoanticorpos/capa.png" medium="image" type="image/png" height="76" width="144"/>
+</item>
+<item>
+  <title>O que o p &lt; 0,05 não diz sobre a sua célula</title>
+  <dc:creator>[SEU NOME]</dc:creator>
+  <link>https://oh-denny.github.io/rna-bytes/pt/posts/2026-12-p-valor/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p><a href="../../../posts/2026-12-p-valor/index.html">🇬🇧 Read in English</a></p>
+<section id="a-pergunta" class="level2">
+<h2 class="anchored" data-anchor-id="a-pergunta">A pergunta</h2>
+<p>Você comparou a expressão de um gene entre infectados e controles e obteve <strong>p = 0,03</strong>. O que exatamente isso quer dizer?</p>
+</section>
+<section id="o-dado" class="level2">
+<h2 class="anchored" data-anchor-id="o-dado">O dado</h2>
+<p>Aqui o dado é simulado de propósito: assim sabemos a verdade. Vamos gerar dois grupos de 5 amostras <strong>sem nenhuma diferença real</strong> entre eles e repetir o experimento 10 000 vezes.</p>
+<div class="cell">
+<details open="" class="code-fold">
+<summary>Código</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">set.seed</span>(<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">42</span>)</span>
+<span id="cb1-2">p <span class="ot" style="color: #003B4F;
+background-color: null;
+font-style: inherit;">&lt;-</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">replicate</span>(<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">10000</span>, {</span>
+<span id="cb1-3">  controle  <span class="ot" style="color: #003B4F;
+background-color: null;
+font-style: inherit;">&lt;-</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">rnorm</span>(<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">5</span>, <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">mean =</span> <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">10</span>, <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">sd =</span> <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2</span>)</span>
+<span id="cb1-4">  infectado <span class="ot" style="color: #003B4F;
+background-color: null;
+font-style: inherit;">&lt;-</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">rnorm</span>(<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">5</span>, <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">mean =</span> <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">10</span>, <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">sd =</span> <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2</span>)   <span class="co" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;"># mesma média: nenhum efeito real</span></span>
+<span id="cb1-5">  <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">t.test</span>(controle, infectado, <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">var.equal =</span> <span class="cn" style="color: #8f5902;
+background-color: null;
+font-style: inherit;">TRUE</span>)<span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">$</span>p.value</span>
+<span id="cb1-6">})</span>
+<span id="cb1-7"></span>
+<span id="cb1-8"><span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">par</span>(<span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">bg =</span> <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"white"</span>, <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">fg =</span> <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"#334155"</span>, <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">col.axis =</span> <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"#334155"</span>, <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">col.lab =</span> <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"#334155"</span>)</span>
+<span id="cb1-9"><span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">hist</span>(p, <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">breaks =</span> <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">20</span>, <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">col =</span> <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"#0E8C7C"</span>, <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">border =</span> <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"white"</span>,</span>
+<span id="cb1-10">     <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">main =</span> <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">""</span>, <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">xlab =</span> <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"p-valor"</span>, <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">ylab =</span> <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Número de experimentos"</span>)</span>
+<span id="cb1-11"><span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">abline</span>(<span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">v =</span> <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0.05</span>, <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">col =</span> <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"#D9472F"</span>, <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">lwd =</span> <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2</span>, <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">lty =</span> <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2</span>)</span>
+<span id="cb1-12"></span>
+<span id="cb1-13"><span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">mean</span>(p <span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">&lt;</span> <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0.05</span>)</span></code></pre></div></div>
+</details>
+<div class="cell-output cell-output-stdout">
+<pre><code>[1] 0.0467</code></pre>
+</div>
+<div class="cell-output-display">
+<div id="fig-nulo" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-nulo-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="https://oh-denny.github.io/rna-bytes/pt/posts/2026-12-p-valor/index_files/figure-html/fig-nulo-1.svg" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-nulo-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figura&nbsp;1: Distribuição dos p-valores quando não existe diferença real entre os grupos.
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</section>
+<section id="a-estatística" class="level2">
+<h2 class="anchored" data-anchor-id="a-estatística">A estatística</h2>
+<p>Sem nenhum efeito real, os p-valores se espalham de forma uniforme entre 0 e 1, e cerca de <strong>5% dos experimentos dão p &lt; 0,05 por puro acaso</strong>. É exatamente isso que o limiar de 0,05 promete: errar 5% das vezes quando não há nada.</p>
+<p>Agora imagine testar <strong>20 000 genes</strong> num experimento de expressão diferencial. Se nenhum deles mudasse de verdade, ainda assim uns 1 000 passariam do p &lt; 0,05. É por isso que corrigimos para testes múltiplos (FDR, Benjamini-Hochberg) e olhamos o tamanho do efeito, não só o p-valor.</p>
+</section>
+<section id="a-biologia" class="level2">
+<h2 class="anchored" data-anchor-id="a-biologia">A biologia</h2>
+<p>Um p-valor pequeno diz que o dado seria improvável <em>se não houvesse efeito</em>. Ele não diz se o efeito é grande, se importa para a resposta imune ou se vai se repetir em outra coorte. Essas perguntas são biológicas, e a estatística sozinha não responde.</p>
+</section>
+<section id="sua-vez" class="level2">
+<h2 class="anchored" data-anchor-id="sua-vez">Sua vez</h2>
+<p>Mude <code>mean = 10</code> do grupo infectado para <code>mean = 12</code> e rode de novo. O que acontece com a distribuição? E se você usar 3 amostras por grupo em vez de 5?</p>
+
+
+</section>
+
+ ]]></description>
+  <category>Estatística</category>
+  <category>Métodos</category>
+  <guid>https://oh-denny.github.io/rna-bytes/pt/posts/2026-12-p-valor/</guid>
+  <pubDate>Sat, 19 Dec 2026 03:00:00 GMT</pubDate>
+  <media:content url="https://oh-denny.github.io/rna-bytes/pt/posts/2026-12-p-valor/capa.png" medium="image" type="image/png" height="76" width="144"/>
+</item>
+</channel>
+</rss>

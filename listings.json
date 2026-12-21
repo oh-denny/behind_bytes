@@ -1,16 +1,16 @@
 [
   {
-    "listing": "/index.html",
+    "listing": "/pt/index.html",
     "items": [
-      "/posts/2026-12-casr-autoanticorpos/index.html",
-      "/posts/2026-12-p-valor/index.html"
+      "/pt/posts/2026-12-casr-autoanticorpos/index.html",
+      "/pt/posts/2026-12-p-valor/index.html"
     ]
   },
   {
-    "listing": "/en/index.html",
+    "listing": "/index.html",
     "items": [
-      "/en/posts/2026-12-casr-autoantibodies/index.html",
-      "/en/posts/2026-12-p-valor/index.html"
+      "/posts/2026-12-casr-autoantibodies/index.html",
+      "/posts/2026-12-p-valor/index.html"
     ]
   }
 ]
