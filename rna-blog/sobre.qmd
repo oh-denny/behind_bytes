@@ -1,0 +1,16 @@
+---
+title: "Sobre o RNA."
+toc: false
+---
+
+O **RNA.** discute achados de bioinformática aplicada à imunologia e às doenças infecciosas, com foco em scRNA-seq.
+
+Aqui ninguém só roda o código. Cada post percorre três passos:
+
+1. **O dado:** de onde veio, como foi gerado e quais vieses carrega.
+2. **A estatística:** por que esse teste, e o que o resultado diz (e não diz).
+3. **A biologia:** o que isso significa para a resposta imune, o que é especulação e o que falta testar.
+
+## Quem escreve
+
+[SEU NOME] é bioinformata, doutor em bioinformática. [Complete com sua trajetória, linhas de pesquisa e contato.]

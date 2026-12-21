@@ -1,0 +1,33 @@
+---
+title: "O que as células bystander revelam sobre a infecção por Leishmania"
+description: "Nem toda célula alterada na lesão está infectada. Como separar, no scRNA-seq, o efeito direto do parasita da resposta do tecido ao redor."
+date: 2026-12-20
+categories: ["scRNA-seq", "Doenças infecciosas"]
+destaque: true
+---
+
+## A pergunta
+
+[Qual pergunta imunológica o estudo queria responder, e por que ela importa?]
+
+## O dado
+
+::: {.callout-note title="De onde vem"}
+- **Accession:** [GSE......]
+- **Tecnologia:** [10x Genomics, Smart-seq2...]
+- **Amostras:** [quantos doadores/animais, quais condições]
+:::
+
+[Explique como o dado foi gerado, o que cada linha e coluna representa e quais vieses ele carrega: batch, profundidade, composição celular.]
+
+## A estatística
+
+[Por que esse teste? O que o p-valor e o fold change dizem, e o que *não* dizem? Qual é a unidade de replicação de verdade?]
+
+## A biologia
+
+[O que o resultado significa para a resposta imune? Separe o que é evidência do que é hipótese.]
+
+## Sua vez
+
+O dado é público. **O que você olharia diferente?** Responda nos comentários ou por e-mail.
