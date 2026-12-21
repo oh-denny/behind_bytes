@@ -1,7 +1,6 @@
 ---
-title: "RNA."
+title: "RNA bytes"
 page-layout: full
-title-block-banner: false
 body-classes: home
 toc: false
 listing:
@@ -10,37 +9,32 @@ listing:
     include:
       destaque: true
     max-items: 1
-    type: default
-    fields: [image, categories, title, description, date]
-    image-placeholder: ../logo.svg
+    template: ../_hero.ejs
   - id: noticias
     contents: "posts/*/index.qmd"
     exclude:
       destaque: true
     sort: "date desc"
-    type: grid
-    grid-columns: 3
+    template: ../_news.ejs
     categories: true
-    fields: [image, categories, title, date]
-    page-size: 12
+    page-size: 9
     feed: true
 ---
 
-::: {#destaque}
+::: {#destaque .column-screen}
 :::
 
-::: {.section-title}
+::: {.rb-section-title .column-page}
 Latest news
 :::
 
-::: {#noticias}
+::: {#noticias .column-page}
 :::
 
+::: {.newsletter .column-page}
+## RNA bytes in your inbox
 
-::: {.newsletter}
-## One finding a week, dissected
-
-The data, the statistics and the immunological reading, straight to your inbox.
+One finding a week, dissected: the data, the statistics and the immunological reading.
 
 <!-- Replace this form with the Buttondown or Substack embed code -->
 <form>
@@ -48,4 +42,3 @@ The data, the statistics and the immunological reading, straight to your inbox.
 <button type="button">Sign me up</button>
 </form>
 :::
-

@@ -1,0 +1,10 @@
+<div class="list rb-grid">
+<% for (const item of items) { %>
+<div class="rb-card" <%= metadataAttrs(item) %>>
+<img class="rb-card-img" src="<%- item.image %>" alt="" loading="lazy">
+<% if (item.categories && item.categories.length) { %><span class="rb-cat"><%= item.categories[0] %></span><% } %>
+<h3 class="rb-card-title"><a href="<%- item.path %>" class="rb-stretch"><%= item.title %></a></h3>
+<time><%= item.date %></time>
+</div>
+<% } %>
+</div>

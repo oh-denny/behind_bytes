@@ -23,10 +23,10 @@ p <- replicate(10000, {
   t.test(controle, infectado, var.equal = TRUE)$p.value
 })
 
-par(bg = "#0A0E13", fg = "#C9D3DD", col.axis = "#C9D3DD", col.lab = "#C9D3DD", col.main = "#E9EEF3")
-hist(p, breaks = 20, col = "#3DD9C1", border = "#0A0E13",
+par(bg = "white", fg = "#334155", col.axis = "#334155", col.lab = "#334155")
+hist(p, breaks = 20, col = "#0E8C7C", border = "white",
      main = "", xlab = "p-valor", ylab = "Número de experimentos")
-abline(v = 0.05, col = "#FF7A66", lwd = 2, lty = 2)
+abline(v = 0.05, col = "#D9472F", lwd = 2, lty = 2)
 
 mean(p < 0.05)
 ```

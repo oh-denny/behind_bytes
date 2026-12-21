@@ -1,9 +1,9 @@
 ---
-title: "Sobre o RNA."
+title: "Sobre o RNA bytes"
 toc: false
 ---
 
-O **RNA.** discute achados de bioinformática aplicada à imunologia e às doenças infecciosas, com foco em scRNA-seq.
+O **RNA bytes** discute achados de bioinformática aplicada à imunologia e às doenças infecciosas, com foco em scRNA-seq.
 
 Aqui ninguém só roda o código. Cada post percorre três passos:
 

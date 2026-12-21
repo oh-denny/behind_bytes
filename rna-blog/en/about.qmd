@@ -1,9 +1,9 @@
 ---
-title: "About RNA."
+title: "About RNA bytes"
 toc: false
 ---
 
-**RNA.** discusses bioinformatics findings applied to immunology and infectious diseases, with a focus on scRNA-seq.
+**RNA bytes** discusses bioinformatics findings applied to immunology and infectious diseases, with a focus on scRNA-seq.
 
 Nobody here just runs the code. Every post walks through three steps:
 

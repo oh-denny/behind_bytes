@@ -3,47 +3,53 @@ project:
   output-dir: _site
 
 website:
-  title: "RNA."
-  description: "Bioinformática aplicada à imunologia e às doenças infecciosas."
-  site-url: "https://oh-denny.github.io/behind_bytes"
-  favicon: logo.svg
+  title: "RNA bytes"
+  description: "Notícias e análises de bioinformática aplicada à imunologia e às doenças infecciosas."
+  site-url: "https://oh-denny.github.io/rna-bytes"
+  favicon: favicon.svg
   open-graph: true
+  search:
+    location: navbar
+    type: textbox
   navbar:
     logo: logo.svg
+    logo-alt: "RNA bytes"
     title: false
     left:
-      - text: "Notícias"
+      - text: "NOTÍCIAS"
         href: index.qmd
-      - text: "scRNA-seq"
+      - text: "SCRNA-SEQ"
         href: "index.qmd#category=scRNA-seq"
-      - text: "Doenças infecciosas"
+      - text: "DOENÇAS INFECCIOSAS"
         href: "index.qmd#category=Doenças infecciosas"
-      - text: "Métodos"
+      - text: "MÉTODOS"
         href: "index.qmd#category=Métodos"
-      - text: "Sobre"
+      - text: "SOBRE"
         href: sobre.qmd
     right:
       - text: "PT"
         href: index.qmd
       - text: "EN"
         href: en/index.qmd
-      - icon: rss
-        href: index.xml
   page-footer:
-    left: "© 2026 RNA. — Bioinformática aplicada à imunologia e às doenças infecciosas."
-    right: "Feito com [Quarto](https://quarto.org)"
+    left: |
+      **RNA bytes** — bioinformática aplicada à imunologia e às doenças infecciosas,
+      para quem quer entender o dado e não só rodar o código.
+    right: "© 2026 RNA bytes · [RSS](/index.xml)"
 
 lang: pt
 
 format:
   html:
-    theme: [darkly, rna.scss]
+    theme: [cosmo, rna.scss]
     toc: true
-    toc-title: "Neste post"
+    toc-title: "Nesta matéria"
     code-copy: true
     code-fold: show
-    highlight-style: github-dark
+    highlight-style: github
     fig-format: svg
+    title-block-banner: "#0B1430"
+    title-block-banner-color: "#FFFFFF"
 
 execute:
   freeze: auto

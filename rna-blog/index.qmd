@@ -1,46 +1,41 @@
 ---
-title: "RNA."
+title: "RNA bytes"
 page-layout: full
-title-block-banner: false
 body-classes: home
 toc: false
+date-format: "D [de] MMMM [de] YYYY"
 listing:
   - id: destaque
     contents: "/posts/*/index.qmd"
     include:
       destaque: true
     max-items: 1
-    type: default
-    fields: [image, categories, title, description, date]
-    image-placeholder: logo.svg
+    template: _hero.ejs
   - id: noticias
     contents: "/posts/*/index.qmd"
     exclude:
       destaque: true
     sort: "date desc"
-    type: grid
-    grid-columns: 3
+    template: _news.ejs
     categories: true
-    fields: [image, categories, title, date]
-    page-size: 12
+    page-size: 9
     feed: true
 ---
 
-::: {#destaque}
+::: {#destaque .column-screen}
 :::
 
-::: {.section-title}
+::: {.rb-section-title .column-page}
 Últimas notícias
 :::
 
-::: {#noticias}
+::: {#noticias .column-page}
 :::
 
+::: {.newsletter .column-page}
+## RNA bytes no seu e-mail
 
-::: {.newsletter}
-## Um achado por semana, dissecado
-
-O dado, a estatística e a interpretação imunológica, direto no seu e-mail.
+Um achado por semana, dissecado: o dado, a estatística e a interpretação imunológica.
 
 <!-- Troque este formulário pelo código de incorporação do Buttondown ou do Substack -->
 <form>
@@ -48,4 +43,3 @@ O dado, a estatística e a interpretação imunológica, direto no seu e-mail.
 <button type="button">Quero receber</button>
 </form>
 :::
-

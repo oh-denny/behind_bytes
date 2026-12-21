@@ -1,0 +1,11 @@
+<% for (const item of items) { %>
+<div class="rb-hero" <%= metadataAttrs(item) %>>
+<img class="rb-hero-img" src="<%- item.image %>" alt="">
+<div class="rb-hero-inner">
+<% if (item.categories && item.categories.length) { %><span class="rb-cat"><%= item.categories[0] %></span><% } %>
+<h2 class="rb-hero-title"><a href="<%- item.path %>" class="rb-stretch"><%= item.title %></a></h2>
+<% if (item.description) { %><p class="rb-hero-desc"><%= item.description %></p><% } %>
+<time><%= item.date %></time>
+</div>
+</div>
+<% } %>

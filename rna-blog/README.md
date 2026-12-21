@@ -1,4 +1,4 @@
-# RNA. — blog
+# RNA bytes — blog
 
 ## Ver no seu computador
 1. Abra esta pasta no VS Code.
@@ -10,7 +10,7 @@
    ```
    git init
    git add .
-   git commit -m "Primeira versão do RNA."
+   git commit -m "Primeira versão do RNA bytes"
    git branch -M main
    git remote add origin https://github.com/SEU-USUARIO/rna-blog.git
    git push -u origin main
